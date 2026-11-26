@@ -88,13 +88,12 @@ WGET_AT_COMMAND = [WGET_AT]
 #
 # Update this each time you make a non-cosmetic change.
 # It will be added to the WARC files and reported to the tracker.
-VERSION = '20261126.02'
+VERSION = '20261126.03'
 #USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36'
 TRACKER_ID = 'urls'
 TRACKER_HOST = 'legacy-api.arpa.li'
 MULTI_ITEM_SIZE = 100
 #MAX_DUPES_LIST_SIZE = 10000
-DNS_SERVERS = ['9.9.9.10', '149.112.112.10' ,'2620:fe::10' ,'2620:fe::fe:10'] #Quad9
 with open('static-filter-discovered.txt', 'r') as f:
     FILTER_PATTERNS = [l.strip() for l in f]
 with open('static-reject-sites.txt', 'r') as f:
@@ -127,7 +126,8 @@ class CheckIP(SimpleTask):
                 '--host-lookups', 'dns',
                 '--hosts-file', '/dev/null',
                 '--resolvconf-file', 'resolv.conf',
-                '--dns-servers', ','.join(DNS_SERVERS),
+                '--dns-servers', '8.8.8.8,8.8.4.4,2001:4860:4860::8888,2001:4860:4860::8844',
+                '--shuffle-dns',
                 '--output-document', '-',
                 '--max-redirect', '0',
                 '--save-headers',
@@ -182,47 +182,6 @@ class CheckIP(SimpleTask):
                     + b': unable to resolve host address'
                 ) in returned.stderr, 'Bad stderr on {}, got {}.'.format(url, repr(returned.stderr))
                 assert returned.returncode == 4, 'Invalid return code {} on {}.'.format(returned.returncode, url)
-
-            url = 'https://on.quad9.net/'
-            returned = subprocess.run(
-                command+[url],
-                **kwargs
-            )
-            assert returned.returncode == 0, 'Invalid return code {} on {}.'.format(returned.returncode, url)
-            assert re.match(
-                b'^HTTP/1\\.1 200 OK\r\n'
-                b'Server: nginx/1\\.22\\.1\r\n'
-                b'Date: [A-Z][a-z]{2}, [0-9]{2} [A-Z][a-z]{2} 202[0-9] [0-9]{2}:[0-9]{2}:[0-9]{2} GMT\r\n'
-                b'Content-Type: text/html\r\n'
-                b'Content-Length: [23][0-9]{3}\r\n'
-                b'Last-Modified: [A-Z][a-z]{2}, [0-9]{2} [A-Z][a-z]{2} 202[0-9] [0-9]{2}:[0-9]{2}:[0-9]{2} GMT\r\n'
-                b'Connection: keep-alive\r\n'
-                b'Keep-Alive: timeout=5\r\n'
-                b'ETag: "[^"]+"\r\n'
-                b'Strict-Transport-Security: max-age=63072000; includeSubdomains; preload\r\n'
-                b'Accept-Ranges: bytes\r\n'
-                b'\r\n',
-                returned.stdout
-            ), 'Bad stdout on {}, got {}.'.format(url, repr(returned.stdout))
-            for b in (
-                b'<title>Yes, you ARE using quad9. | Quad9</title>',
-                b'<h1 id="banner">YES</h1>',
-                b'data-result="yes"'
-            ):
-                assert b in returned.stdout, 'Bad stdout on {}, got {}.'.format(url, repr(returned.stdout))
-
-            #url = 'http://on.quad9.net/'
-            #returned = subprocess.run(
-            #    command+[url],
-            #    **kwargs
-            #)
-            #assert len(returned.stdout) == 0, 'Bad stdout on {}, got {}.'.format(url, repr(returned.stdout))
-            #assert returned.returncode == 8, 'Invalid return code {} on {}.'.format(returned.returncode, url)
-            #assert (
-            #    b'301 Moved Permanently\n'
-            #    b'Location: https://on.quad9.net/ [following]\n'
-            #    b'0 redirections exceeded.\n'
-            #) in returned.stderr, 'Bad stderr on {}, got {}.'.format(url, repr(returned.stderr))
 
         # Check only occasionally
         if self._counter <= 0:
