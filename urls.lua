@@ -154,6 +154,10 @@ local filter_pattern_sets = {
       "/usr/plugins/AiSuite/assets/common/tjim_index%.js",
       "/usr/plugins/activity/js/popup%-lottery%.js"
     }
+  },{
+    ["mirages"]="/usr/themes/Mirages/",
+    ["adapter"]="/usr/plugins/AiSuite/assets/common/ai%-entry%-adapter%.js",
+    ["loader"]="/usr/plugins/AiSuite/assets/common/tjim%-loader%.js"
   }},
   ["^https?://[a-z0-9]+%.[^%./]+%.de/pages/"]={{
     ["pages"]="^https?://[a-z0-9]+%.[^%./]+%.de/pages/.+%.html",
