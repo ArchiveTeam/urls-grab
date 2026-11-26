@@ -69,7 +69,7 @@ WGET_AT = find_executable(
     'Wget+AT',
     HigherVersion(
         r'(GNU Wget 1\.[0-9]{2}\.[0-9]{1}-at\.[0-9]{8}\.[0-9]{2})[^0-9a-zA-Z\.-_]',
-        'GNU Wget 1.21.3-at.20260115.01'
+        'GNU Wget 1.21.3-at.20261126.02'
     ),
     [
         './wget-at',
@@ -88,7 +88,7 @@ WGET_AT_COMMAND = [WGET_AT]
 #
 # Update this each time you make a non-cosmetic change.
 # It will be added to the WARC files and reported to the tracker.
-VERSION = '20261117.01'
+VERSION = '20261126.01'
 #USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36'
 TRACKER_ID = 'urls'
 TRACKER_HOST = 'legacy-api.arpa.li'
@@ -460,7 +460,10 @@ class WgetArgs(object):
             '--host-lookups', 'dns',
             '--hosts-file', '/dev/null',
             '--resolvconf-file', 'resolv.conf',
-            '--dns-servers', ','.join(random.sample(DNS_SERVERS, k=4)),
+            '--dns-bootstrap-servers', '8.8.8.8,8.8.4.4,2001:4860:4860::8888,2001:4860:4860::8844',
+            '--dns-servers', 'https://doughstack.archiveteam.org/dns-query',
+            '--doh-header', 'Authorization: Bearer ' + item['sigs']['doh'],
+            '--shuffle-dns',
             '--reject-reserved-subnets',
             '--content-on-error',
             '--lua-script', 'urls.lua',
