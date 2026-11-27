@@ -1315,7 +1315,7 @@ queue_discordapp = function(url)
   end
 end
 
-queue_services = function(url)
+queue_services = function(url, parenturl)
   if not url then
     return nil
   end
@@ -1328,7 +1328,11 @@ queue_services = function(url)
     queue_mediafire(rest)
   elseif domain == "imgur.com" then
     queue_imgur(rest)
-  elseif domain == "instagram.com" then
+  elseif domain == "instagram.com"
+    and (
+      not parenturl
+      or site_in_bloomfilter(BLOOMACCEPT, parenturl)
+    ) then
     local path = string.match(rest, "^([^%?]+)") .. "/"
     for _, pattern in pairs({
       "^/p/([0-9a-zA-Z_%-]+)/",
@@ -1369,7 +1373,7 @@ wget.callbacks.download_child_p = function(urlpos, parent, depth, start_url_pars
   local same_domain = string.match(parenturl, "^(https?://[^/]+)") == string.match(url, "^(https?://[^/]+)")
 
   queue_rewritten_urls(url)
-  queue_services(url)
+  queue_services(url, parenturl)
 
   if string.match(parenturl, "^https?://[^/]+%.gov%.?[a-z0-9%-]*/")
     and (
