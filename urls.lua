@@ -1329,10 +1329,7 @@ queue_services = function(url, parenturl)
   elseif domain == "imgur.com" then
     queue_imgur(rest)
   elseif domain == "instagram.com"
-    and (
-      not parenturl
-      or site_in_bloomfilter(BLOOMACCEPT, parenturl)
-    ) then
+    and  site_in_bloomfilter(BLOOMACCEPT, parenturl) then
     local path = string.match(rest, "^([^%?]+)") .. "/"
     for _, pattern in pairs({
       "^/p/([0-9a-zA-Z_%-]+)/",
