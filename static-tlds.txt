@@ -522,7 +522,6 @@ hdfcbank
 health
 healthcare
 help
-helsinki
 here
 hermes
 hiphop
@@ -619,7 +618,6 @@ jp
 jpmorgan
 jprs
 juegos
-juniper
 kaufen
 kddi
 ke
@@ -1261,7 +1259,6 @@ wtc
 wtf
 xbox
 xerox
-xihuan
 xin
 xn--11b4c3d
 xn--1ck2e1b
