@@ -88,7 +88,7 @@ WGET_AT_COMMAND = [WGET_AT]
 #
 # Update this each time you make a non-cosmetic change.
 # It will be added to the WARC files and reported to the tracker.
-VERSION = '20261129.04'
+VERSION = '20261129.05'
 #USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36'
 TRACKER_ID = 'urls'
 TRACKER_HOST = 'legacy-api.arpa.li'
@@ -425,9 +425,9 @@ class WgetArgs(object):
                 '2606:4700:4700::1111',
                 '2606:4700:4700::1001'
             ]),
-            '--dns-servers', 'https://doughstack.archiveteam.org/dns-query',
-            '--doh-header', 'Authorization: Bearer ' + item['sigs']['doh'],
-            #'--dns-servers', 'tls://one.one.one.one',
+            #'--dns-servers', 'https://doughstack.archiveteam.org/dns-query',
+            #'--doh-header', 'Authorization: Bearer ' + item['sigs']['doh'],
+            '--dns-servers', 'tls://one.one.one.one',
             #'--warc-dns-request-response',
             '--shuffle-dns',
             '--reject-reserved-subnets',
