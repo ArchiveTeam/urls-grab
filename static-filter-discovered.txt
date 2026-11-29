@@ -96,6 +96,7 @@ UniqueDomainsSessionIdSharingApi
 [%?&;]NONCE_TOKEN=
 [%?&;]OWASP_CSRFTOKEN=
 [%?&;][0-9a-f]+%-cac[0-9]+%-prd[0-9]+%-web[0-9]+
+[%?&;]_?s=17[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]%.[0-9]+
 [%?&;]_cid=.+&_cid=
 [%?&;]action=session_preservation
 [%?&;]add%-to%-cart=
@@ -628,7 +629,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.editorialnigeria%.com/[0-9]+%.html$
 ^https?://www%.elcorteingles%.es/descuentos/[^?]+%%2C%%2C[^?]+%%2C%%2C
 ^https?://www%.elcorteingles%.es/descuentos/[^?]+::[^?]+::[^?]+::
-^https?://www%.elsevier%.es/[a-z]+%-compartir%-
+^https?://[^/]+/[a-z]+%-compartir%-
 ^https?://www%.etsy%.com/mobile%?bid=
 ^https?://www%.falk%-ross%.eu[:/].*[%?&;]stoken=[^&]
 ^https?://www%.gescimenet%.com/HFGESCIMENET211/VisuConcess/

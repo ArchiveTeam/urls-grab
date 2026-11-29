@@ -494,6 +494,11 @@ local filter_pattern_sets = {
     ["bengal"]="bengal",
     ["forensics"]="^https?://[^/]+/js/a9%-tq%-forensics%.min%.js$",
     ["amazon"]="^https?://m%.media%-amazon%.com/"
+  },{
+    ["dated-items"]="^https?://[^/]+/20[0-9][0-9]/[0-9][0-9]/items/[0-9]+$",
+    ["product-detail"]="^https?://[^/]+/shop/category/product/detail/[0-9]+$",
+    ["collection-item"]="^https?://[^/]+/store/browse/collection/item/view/[0-9]+$",
+    ["numeric-search"]="^https?://[^/]+/%?s=[0-9]+$"
   }},
   ["^https?://[^/]+/[a-z]+/[a-z0-9%.]+$"]={{
     ["games"]="^https?://[^/]+/games/[a-z0-9%.]+$",
