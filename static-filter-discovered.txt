@@ -395,6 +395,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+google%.[a-z%.]+/amp/s/.*expertini
 ^https?://[^/]+vokbets%.com/[a-z]*2024[01][0-9][0-3][0-9][^%.]+%.[a-z]+$
 ^https?://[^/]-%.?onlinef[ou][os][ts]ballmanager%.[^%./]+/.-%?tmpId=
+^https?://[^?&]+&title=[^?&]*&utm_source=
 ^https?://[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]?%.[a-z][a-z][a-z][a-z][a-z][a-z][a-z][a-z]?%.cc/ai/[miv][ymi][-ad].*depth=[1-9][0-9]+$
 ^https?://[a-z]+%.[a-z]+%.ru/15%?keyword=[a-z0-9-]+&charset=utf%-8$
 ^https?://[a-z]+%.e%-vent%.online/web/home/.
@@ -411,7 +412,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://ajadataroom%.fr/[^/]+/PAGE_Login/.
 ^https?://aleph%.vkol%.cz/F/
 ^https?://amazingweddings%.net/[^%?]*%?var=0%.[0-9]+
-^https?://analytics%.supplyframe%.com/trackingservlet/impression
 ^https?://app%.jupas%.edu%.hk/JUPAS4_APP/
 ^https?://applode%.net/[a-zA-Z0-9]
 ^https?://archive%.org/compress/
@@ -591,6 +591,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://ventax%.io/[^%?]+%?crumb=
 ^https?://vettabanyo%.com/[a-zA-Z0-9]
 ^https?://visitlink%.net/.*web
+^https?://vk%.com/share%.php
 ^https?://w?w?w?%.?akubateria%.sk/advertise/click%.php%?
 ^https?://w?w?w?%.?asianmatchmate%.com/.*[%?&;]who=r_
 ^https?://w?w?w?%.?krankenkassen%-direkt%.de/.-%.pl%?cb=[0-9]
@@ -604,6 +605,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://world[0-9]+%.spcs%.bio/.
 ^https?://wow%.ya%.ru/posts_add_link%.xml/?
 ^https?://www%.aayyy%.com/%?key=
+^https?://www%.addtoany%.com/add_to/
 ^https?://www%.aietta%.ac%.in/cse%-aiml/.
 ^https?://www%.alcaldiadevalencia%.gob%.ve/[^%?]+%.html%%
 ^https?://www%.alter%-flugplatz%-karlsruhe%.de/printpdf/%d+%?.*&amp
@@ -616,6 +618,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.baoshuwang%.net/book/
 ^https?://www%.bdo%.com/.-;src=sdkpreparse
 ^https?://www%.betfox%.com%.gh/.*[%?&;]referer_redirect=[0-9]
+^https?://www%.blogger%.com/comment/delete/
 ^https?://www%.brushd%.com/blog%?tumbled=[0-9]+%?tumbled=
 ^https?://www%.buscape%.com%.br/
 ^https?://www%.casinotogether%.com/.*/[denfr]*en[denfr]*en[denfr]*en
@@ -625,6 +628,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.editorialnigeria%.com/[0-9]+%.html$
 ^https?://www%.elcorteingles%.es/descuentos/[^?]+%%2C%%2C[^?]+%%2C%%2C
 ^https?://www%.elcorteingles%.es/descuentos/[^?]+::[^?]+::[^?]+::
+^https?://www%.elsevier%.es/[a-z]+%-compartir%-
 ^https?://www%.etsy%.com/mobile%?bid=
 ^https?://www%.falk%-ross%.eu[:/].*[%?&;]stoken=[^&]
 ^https?://www%.gescimenet%.com/HFGESCIMENET211/VisuConcess/
@@ -658,6 +662,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://x%.com/home%?status=
 ^https?://x%.com/intent/[a-z]+[/%?]
 ^https?://x%.com/share%?
+^https?://xsimg%.[^/]+/vod/
 ^https?://zakladki%.yandex%.ru/userarea/links/addfromfav%.asp/?
 _e998d88
 arrFilter.+arrFilter
