@@ -315,6 +315,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]*redd%.it/.*%%5Cu
 ^https?://[^/]*redd%.it/.*\u
 ^https?://[^/]*reddit%.com/submit%?
+^https?://[^/]*rejseplan[^/]*%.dk/bin/
 ^https?://[^/]*retail%-direct%.amazon%.com/
 ^https?://[^/]*rottenrollrex%.com/.+%?x[a-z0-9]+=[a-f0-9]+$
 ^https?://[^/]*royoapps%.com/[^%?]+%?var=[0-9]+$
@@ -396,7 +397,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+google%.[a-z%.]+/amp/s/.*expertini
 ^https?://[^/]+vokbets%.com/[a-z]*2024[01][0-9][0-3][0-9][^%.]+%.[a-z]+$
 ^https?://[^/]-%.?onlinef[ou][os][ts]ballmanager%.[^%./]+/.-%?tmpId=
-^https?://[^?&]+&title=[^?&]*&utm_source=
+^https?://[^?&]+&title=
 ^https?://[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]?%.[a-z][a-z][a-z][a-z][a-z][a-z][a-z][a-z]?%.cc/ai/[miv][ymi][-ad].*depth=[1-9][0-9]+$
 ^https?://[a-z]+%.[a-z]+%.ru/15%?keyword=[a-z0-9-]+&charset=utf%-8$
 ^https?://[a-z]+%.e%-vent%.online/web/home/.
@@ -497,6 +498,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://kuechenplaner%.[^/]+/cloud/
 ^https?://l%.cdn%-fileserver%.com/bping%.php%?
 ^https?://lepeupledesmots%.com/.-[%?&;]cdc=.-%%23c[0-9]+%%23c
+^https?://line%.me/R/msg/text/
 ^https?://lineit%.line%.me/.
 ^https?://lslaoi%.legalserver%.org/modules/matter/extern_intake%.php%?
 ^https?://m%.[^/]+/news/articleView%.html%?idxno=[0-9]+&t=.-&t=
@@ -592,7 +594,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://ventax%.io/[^%?]+%?crumb=
 ^https?://vettabanyo%.com/[a-zA-Z0-9]
 ^https?://visitlink%.net/.*web
-^https?://vk%.com/share%.php
+^https?://vk%.[a-z]+/share%.php
 ^https?://w?w?w?%.?akubateria%.sk/advertise/click%.php%?
 ^https?://w?w?w?%.?asianmatchmate%.com/.*[%?&;]who=r_
 ^https?://w?w?w?%.?krankenkassen%-direkt%.de/.-%.pl%?cb=[0-9]
@@ -663,6 +665,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://x%.com/home%?status=
 ^https?://x%.com/intent/[a-z]+[/%?]
 ^https?://x%.com/share%?
+^https?://[^/]*xing%.com/social
 ^https?://xsimg%.[^/]+/vod/
 ^https?://zakladki%.yandex%.ru/userarea/links/addfromfav%.asp/?
 _e998d88

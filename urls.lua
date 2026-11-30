@@ -163,10 +163,6 @@ local filter_pattern_sets = {
     ["pages"]="^https?://[a-z0-9]+%.[^%./]+%.de/pages/.+%.html",
     --["css"]="%s.*%.css$"
   }},
-  ["^https?://[a-z0-9]+%.[^%./]+%.de/news/"]={{
-    ["news"]="^https?://[a-z0-9]+%.[^%./]+%.de/news/[^&%?/]+$",
-    --["css"]="%.css"
-  }},
   --[[["^https?://[a-z0-9]+%.[^%./]+%.[a-z]+/.*%%20"]={
     ["space"]={
       "^https?://[a-z0-9]+%.[^%./]+%.[a-z]+/.*%s",
