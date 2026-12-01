@@ -1672,6 +1672,7 @@
 1234slottime.capitolrestore.ok.gov
 1234superslot.capitolrestore.ok.gov
 12371.cn
+12371.people.com.cn
 12379.cn
 123aw.ang.af.mil
 123bet.capitolrestore.ok.gov
@@ -8121,6 +8122,7 @@
 826chi.org
 826la.org
 826national.org
+828.people.com.cn
 828newsnow.com
 829xwww.fasab.gov
 82bunka.or.jp
@@ -11478,6 +11480,7 @@ aacfp.org
 aach.de
 aachear.fr
 aachen-melaten.de
+aachen.bsw-vg.nrw
 aachen.ccc.de
 aachen.de
 aachen.dkp.de
@@ -15210,7 +15213,10 @@ abxgames.com
 abxtv.be
 abyan-gov.com
 abyan-gov.org
+abyan-time.net
 abyan-univ.net
+abyanmedia.com
+abyantoday.net
 abyayala.org.ec
 abyc.ca
 abyc.org.za
@@ -16077,6 +16083,7 @@ acambay.gob.mx
 acamc.org
 acamedia.cz
 acamerj.org
+acamh.onlinelibrary.wiley.com
 acamh.org
 acami.es
 acamiens.com
@@ -17321,6 +17328,7 @@ ace-eco.org
 ace-ej.org
 ace-filmeditors.org
 ace-initiative.org
+ace-net.com
 ace-npo.org
 ace-sat.cbp.gov
 ace-submarinecable.com
@@ -18737,6 +18745,7 @@ acquia-test-permits8.dot.gov
 acquia-test-phmsa8.dot.gov
 acquia-test-usmma8.dot.gov
 acquia-test.safetydata.fra.dot.gov
+acquia.com
 acquifera.org
 acquimusei.it
 acquin.org
@@ -21125,6 +21134,7 @@ aden-univ.net
 aden.center
 aden.gov.ye
 aden.org
+aden24.net
 adena.k12.oh.us
 adena.org
 adenahalpern.com
@@ -21147,6 +21157,7 @@ adengov.net
 adeninepress.com
 adenlife.net
 adennil-foundation.co.ke
+adenobserver.com
 adenocarcinoma.imedpub.com
 adenowiny.wordpress.com
 adenpc.gov.ye
@@ -21154,6 +21165,7 @@ adenport.gov.ye
 adenpress.com
 adenradio.net
 adentan.com
+adentodey.net
 adenu.edu.ye
 adenuniversity.edu.pa
 adeom.org.uy
@@ -23021,6 +23033,7 @@ adnews.com.au
 adnfondation.org
 adnfrance.org
 adng.nl
+adngad.net
 adnkronos.com
 adnmundo.com
 adnnecochea.com
@@ -23460,6 +23473,7 @@ adrsj.ro
 adrsv.ro
 adrtgard.com
 adrufaicollege.edu.ng
+adrupalcouple.us
 adry.up.ac.za
 adrz.nl
 ads-dieburg.de
@@ -24169,6 +24183,7 @@ adyemen.com
 adyendrebukarest.ro
 adyfe.eu
 adyg-museum.ru
+adygea.ldpr.ru
 adygei.er.ru
 adygeya-orthodoxia.ru
 adygeya.ru
@@ -26876,6 +26891,7 @@ africanleadershipinc.org
 africanlit.org
 africanlyonfc.com
 africanmanager.com
+africanmaritimecouncil.org
 africanminds.co.za
 africanminifootball.org
 africanmining.com
@@ -28941,6 +28957,7 @@ agilealliance.org
 agileapps-test.dhs.mn.gov
 agileapps.dhs.mn.gov
 agilebio.lbl.gov
+agiledrop.com
 agilefleet.dhs.gov
 agilekickoff.lbl.gov
 agilemind.com
@@ -29184,6 +29201,7 @@ agmp.lu
 agmp.nic.in
 agmp.pe
 agmplantinspection-dev.ny.gov
+agmr.ca
 agmr.hapres.com
 agmr.ru
 agmrcet.ac.in
@@ -33716,6 +33734,7 @@ aiwdrive.com
 aiwdrive.wiki
 aiweb.jpl.nasa.gov
 aiweb.or.jp
+aiweekly.co
 aiwf.org
 aiwg.de
 aiwo-district.nr
@@ -37561,6 +37580,7 @@ albayanjournal.com
 albayanlebanon.com
 albayanmagazine.com
 albayda.gov.ye
+albaydha.net
 albaypnp.com
 albaysffireoffice.com
 albaytourism.ph
@@ -38605,6 +38625,7 @@ aldermoorfarm.eschools.co.uk
 aldermore.co.uk
 alderney.gov.gg
 alderneybirdobservatory.org
+alderneychamber.com
 alderneyfootball.co.uk
 alderneyjournal.com
 alderneylanding.com
@@ -40639,6 +40660,7 @@ aljarida.com.tn
 aljarida24.ma
 aljaridaonline.com
 aljaridapresse.com
+aljawf-gov.com
 aljawf.gov.ye
 aljawharamag.com
 aljazair1.com
@@ -40670,6 +40692,7 @@ aljucen.es
 aljufra.gov.ly
 aljufrah.gov.ly
 aljumhuriya.net
+aljumhuriya.org
 aljumuah.com
 alk.eurekaca.gov
 alk.org.uk
@@ -42266,6 +42289,7 @@ almaguinnews.com
 almahad.org
 almaharees.com
 almaheights.org
+almahweet.net
 almajano.es
 almajardh.com
 almajd.net
@@ -44169,8 +44193,10 @@ altavoz.pe
 altawafoq.org
 altay-seminary.ru
 altay-ust-koksa.ru
+altay.ldpr.ru
 altay.org.tr
 altaynews.kz
+altayrep.ldpr.ru
 altayskaya-mitropolia.ru
 altaz933.com
 altbach.de
@@ -44323,8 +44349,10 @@ alter-info.gr
 alter-leipziger-bahnhof.net
 alter-schlachthof.be
 alter-science.info
+alter-vienne.info
 alter.gr
 alter.univ-pau.fr
+alter1fo.com
 altera.university
 alteracadienb.ca
 alterasia.org
@@ -44348,6 +44376,7 @@ alteritas.it
 altermediterranee.org
 altermedresearch.org
 altermedzentrum.com
+altermidi.org
 altermidya.net
 altermutua.cat
 alterna.co.jp
@@ -45344,6 +45373,7 @@ alyaum.com
 alyaum.com.sa
 alyaumtv.net
 alyearpurup.noakhali.gov.bd
+alyeman.net
 alyemen.news
 alyemenalghad.com
 alyemenione.com
@@ -45681,6 +45711,7 @@ amadershomoy.biz
 amadershomoy.com
 amadersylhet.com
 amadeu-antonio-stiftung.de
+amadeus-ol.de
 amadeus.edu.ng
 amadeusjournal.emnuvens.com.br
 amadeusmagazine.it
@@ -47992,6 +48023,7 @@ amg-igb.de
 amg-koeln.de
 amg-news.com
 amg-regensburg.de
+amg-sachsen-anhalt.de
 amg-trier.de
 amg-viersen.de
 amg-witten.de
@@ -49313,6 +49345,7 @@ amrabondhu.com
 amragachiaup.patuakhali.gov.bd
 amragachiaup.pirojpur.gov.bd
 amran.gov.ye
+amrannet.com
 amrapali.ac.in
 amrapaliindia.org.in
 amrapalimuseum.com
@@ -50260,6 +50293,7 @@ amur.er.ru
 amur.gov.ru
 amur.info
 amur.kp.ru
+amur.ldpr.ru
 amur.life
 amur.newpeople.ru
 amur.spravedlivo.ru
@@ -54812,6 +54846,7 @@ ant.tromik.nl
 ant.ug
 ant1.com.cy
 ant1iwo.com
+ant1live.com
 ant1news.gr
 anta.com
 anta.lrv.lt
@@ -55348,6 +55383,7 @@ antilles.inra.fr
 antilliaansdagblad.com
 antillon.es
 antilopen.nl
+antilopengang.de
 antim1.com
 antimafia.se
 antimafiaduemila.com
@@ -57126,6 +57162,7 @@ aperf.foundation
 aperibe.rj.gov.br
 aperio.cz
 aperio.press
+aperiodical.com
 aperipe.com.br
 aperitif.no
 aperitifmag.se
@@ -57753,6 +57790,7 @@ api.crossfeed.cyber.dhs.gov
 api.crushcovid.ri.gov
 api.cumulus.sit.earthdata.nasa.gov
 api.cv.codot.gov
+api.dailycaller.com
 api.danecounty.gov
 api.dashboard-beta.fr.cloud.gov
 api.dashboard.fr.cloud.gov
@@ -58236,6 +58274,7 @@ api.test.rr.minljmpdd.gov.rs
 api.test.tdot.tn.gov
 api.test1.azda.gov
 api.theathletic.com
+api.theregister.com
 api.tidesandcurrents.noaa.gov
 api.time.com
 api.tnreconnect.gov
@@ -62679,6 +62718,7 @@ arabic.people.com.cn
 arabic.pnn.ps
 arabic.pressbee.net
 arabic.rt.com
+arabic.shanghai.gov.cn
 arabic.sport360.com
 arabic.sputniknews.com
 arabic.translate.nyc.gov
@@ -64594,6 +64634,7 @@ architectureau.com.au
 architecturebois.fr
 architecturedepaysage.umontreal.ca
 architectureforhumanity.org
+architecturehouston.org
 architecturelibrarians.org
 architecturemedia.com
 architecturemps.com
@@ -67913,6 +67954,7 @@ arkhamhouse.com
 arkhane-asylum.fr
 arkhangai.gov.mn
 arkhangelsk.er.ru
+arkhangelsk.ldpr.ru
 arkhangelsk.newpeople.ru
 arkhangelsk.ru
 arkhangelskreg.ru
@@ -69973,6 +70015,7 @@ art.org
 art.org.il
 art.osaka-u.ac.jp
 art.oskol.info
+art.people.com.cn
 art.pr.ac.rs
 art.pref.tochigi.lg.jp
 art.sagepub.com
@@ -70761,6 +70804,7 @@ artiscontemporary.org
 artishock.kz
 artisnaples.org
 artisomnis.sk
+artissima.art
 artist-kunstmagazin.de
 artist-site.jp
 artista-toubu.jp
@@ -71509,6 +71553,7 @@ artuu.it
 artv.am
 artv.cl
 artvalley.org
+artviewer.org
 artvilla.com
 artvillage.gr.jp
 artvin.bel.tr
@@ -73208,6 +73253,7 @@ asfored.org
 asforli.beniculturali.it
 asfougerolles.com
 asfpakistan.org
+asfpodcast.org
 asfprodtea-3891339345.auto.earthdatacloud.nasa.gov
 asfr.journals.ekb.eg
 asfra.fr
@@ -74340,6 +74386,7 @@ asil-fc.com
 asil.no
 asil.org
 asilah.ma
+asilaydying.com
 asilhaber.net
 asilo-fddl.org
 asiloalbissolamarina.it
@@ -77076,6 +77123,7 @@ astrakhan-online.ru
 astrakhan.aif.ru
 astrakhan.er.ru
 astrakhan.kp.ru
+astrakhan.ldpr.ru
 astrakhan.newpeople.ru
 astrakhan.rusplt.ru
 astrakhan.spravedlivo.ru
@@ -77777,6 +77825,7 @@ asyj.es.kr
 asyl.at
 asyl.net
 asylcentervesthimmerland.dk
+asylinfo.sachsen.de
 asylrattscentrum.se
 asylselskapet.no
 asylum-support-tribunal.gov.uk
@@ -78004,6 +78053,7 @@ atariage.com
 atarijabalpur.icar.gov.in
 atarijodhpur.res.in
 atarimagazines.com
+atariteenageriot.world
 atarmishmar.org.il
 atarrapgc.ac.in
 atas.info
@@ -78295,6 +78345,7 @@ atencionalanciano.jap.org.mx
 atencionsanmiguel.org
 atenco.gob.mx
 atende.ts.sp.gov.br
+atendesigngroup.com
 atendimento.al.ba.gov.br
 atene.veleposlanistvo.si
 atenea.udec.cl
@@ -81345,6 +81396,7 @@ auenwald.de
 auenwaldschule-boeklund.de
 auenwaldschule.de
 auenzentrum-neuburg-ingolstadt.de
+auepost.de
 auer-verlag.de
 auer-von-welsbach-museum.at
 auer.gov.ma
@@ -81965,6 +82017,7 @@ aura.gsfc.nasa.gov
 aura.its.rochester.edu
 aura.krakow.pl
 aura.lt
+aura.sachsen-anhalt.de
 aura.wales
 aura.wsdot.wa.gov
 auraavis.no
@@ -83302,6 +83355,7 @@ autismspeaks.org
 autismspectrum.org.au
 autismspectrumnews.org
 autismtestinginstitute.com
+autismtoday.com
 autismtruthnews.com
 autismtt.org
 autismus-owl.de
@@ -86346,6 +86400,7 @@ automatenmarkt.de
 automatenwirtschaft.de
 automates-avenue.fr
 automaticearth.com
+automation-mag.com
 automation-news.jp
 automation-wcms.dhs.gov
 automation.bangordailynews.com
@@ -89233,6 +89288,7 @@ axbridgefirstschool.co.uk
 axbschools.com
 axcessnews.com
 axcis.co.uk
+axcontrol.com
 axd.oauife.edu.ng
 axe-stiftung.de
 axe-sud.fr
@@ -91599,6 +91655,7 @@ b24tv.pl
 b25000.net
 b28.spb.ru
 b2b-abo.nachrichten.at
+b2b-cambodia.com
 b2b-cyber-security.de
 b2b-games.com
 b2b.cityofgolden.gov
@@ -100256,6 +100313,7 @@ bashkiavore.gov.al
 bashkiria.spravedlivo.ru
 bashkortostan.er.ru
 bashkortostan.izbirkom.ru
+bashkortostan.ldpr.ru
 bashkortostan.newpeople.ru
 bashkortostan.org
 bashkortostan.ru
@@ -103187,6 +103245,7 @@ bbs.gov.bd
 bbs.grafana.fr.cloud.gov
 bbs.hupu.com
 bbs.idp.fr.cloud.gov
+bbs.kmt.org.tw
 bbs.lbzh-hi.de
 bbs.llnl.gov
 bbs.login.fr.cloud.gov
@@ -106014,6 +106073,7 @@ beckfordstower.org.uk
 beckham.okcounties.org
 beckhamcave.com
 beckhamcountyrecord.net
+beckhoff.com
 beckingen.de
 beckinghamcumsaundby-pc.gov.uk
 beckinghamschool.co.uk
@@ -107240,6 +107300,7 @@ belarusmini.by
 belaruspartisan.by
 belaruspartisan.org
 belarustoday.info
+belarustourism.by
 belasartes.br
 belasartes.ufba.br
 belasartes.ulisboa.pt
@@ -107515,6 +107576,7 @@ belgiumwi.gov
 belgo.art
 belgoal.com
 belgorod.er.ru
+belgorod.ldpr.ru
 belgorod.newpeople.ru
 belgorod.ru
 belgorod.rusplt.ru
@@ -110818,6 +110880,7 @@ berliner-medizinische-gesellschaft.org
 berliner-mieterverein.de
 berliner-missionswerk.de
 berliner-mozart-chor.de
+berliner-museumsverband.de
 berliner-notdienst-kinderschutz.de
 berliner-oratorienchor.de
 berliner-philatelisten-klub-1888.de
@@ -117882,6 +117945,7 @@ bielbockerzunft.de
 bielcza.diecezja.tarnow.pl
 bield.co.uk
 bielefeld-aktuell.de
+bielefeld.bsw-vg.nrw
 bielefeld.de
 bielefeld.polizei.nrw
 bielefeld.t-online.de
@@ -119643,6 +119707,7 @@ bimkadapa.in
 bimkom.org
 bimm.ac.uk
 bimmerlife.com
+bimmerpost.com
 bimmmaup.com.ua
 bimmpune.com
 bimoehlen.de
@@ -126212,6 +126277,7 @@ blog.helsing.ai
 blog.history.in.gov
 blog.hqp7l14mo14jwdpt.intra.engage.mountainview.gov
 blog.hse-econ.fi
+blog.hubspot.com
 blog.hud.gov
 blog.humblebundle.com
 blog.huntsvilleal.gov
@@ -126368,6 +126434,7 @@ blog.openstreetmap.de
 blog.openstreetmap.org
 blog.openwetware.org
 blog.opslogin.fr.cloud.gov
+blog.opto22.com
 blog.orbapiwfpvkagnqk.magento2.collaborate.mountainview.gov
 blog.oregonlive.com
 blog.osceola.in.gov
@@ -126397,7 +126464,6 @@ blog.prepasbio.org
 blog.press.princeton.edu
 blog.pressan.is
 blog.pridco.pr.gov
-blog.privacyguides.org
 blog.producthype.co
 blog.profesionaldj.es
 blog.prometheus.fr.cloud.gov
@@ -126422,6 +126488,7 @@ blog.rewardscanada.ca
 blog.rfqj3wajbablrvmv.blog.vpn2.collaborate.mountainview.gov
 blog.river.com
 blog.rkk.jp
+blog.robotiq.com
 blog.roodo.com
 blog.router-switch.com
 blog.rust-lang.org
@@ -126461,6 +126528,7 @@ blog.ss80ory2kzptohfn.engage.mountainview.gov
 blog.ssa.gov
 blog.ssh.fr.cloud.gov
 blog.stageing.cwa.mesquitenv.gov
+blog.stageslearning.com
 blog.staging.engage.mountainview.gov
 blog.standrewshastings.org.nz
 blog.statemuseum.nd.gov
@@ -126488,7 +126556,6 @@ blog.test.engage.mountainview.gov
 blog.test.granicus.mesquitenv.gov
 blog.tgtp38uigimtvybb.blog.shop.collaborate.mountainview.gov
 blog.thecurrent.org
-blog.thenewoil.org
 blog.thepensionsregulator.gov.uk
 blog.thissubdomainshouldonlyresolveifwildcard.mesquitenv.gov
 blog.thunderbird.net
@@ -126842,6 +126909,7 @@ blogs.elon.edu
 blogs.elpais.com
 blogs.esa.int
 blogs.evergreen.edu
+blogs.fangraphs.com
 blogs.faz.net
 blogs.fcdo.gov.uk
 blogs.fda.gov
@@ -126901,6 +126969,7 @@ blogs.nessus.fr.cloud.gov
 blogs.news-leader.com
 blogs.nicholas.duke.edu
 blogs.nrcs.usda.gov
+blogs.nvidia.cn
 blogs.nvidia.com
 blogs.oglobo.globo.com
 blogs.openstreetmap.org
@@ -127122,6 +127191,7 @@ bloodygoodperiod.com
 bloodyknockout.com
 bloodyscotland.com
 bloodyslam.com
+bloodywood.net
 blooloop.com
 bloom-carroll.k12.oh.us
 bloom-foundation.ch
@@ -129000,6 +129070,7 @@ bne.co.nz
 bne.es
 bne.eu
 bne.gob.ec
+bne.sachsen-anhalt.de
 bne.uni-osnabrueck.de
 bnec.org.in
 bneder.dz
@@ -132204,6 +132275,7 @@ bonlieu-annecy.com
 bonlieu-sur-roubion.fr
 bonmont.ch
 bonn-is.de
+bonn-ramallah.de
 bonn.de
 bonn.fm
 bonn.leibniz-lib.de
@@ -133370,6 +133442,7 @@ bork-skole.aula.dk
 borkbulletkitakyushu.com
 borkedalen.no
 borken-hessen.de
+borken.bsw-vg.nrw
 borken.de
 borken.dkp.de
 borkena.com
@@ -143870,6 +143943,7 @@ bshp.edu
 bshp.org
 bshs.org.uk
 bshvil.org
+bsi-lagebericht.de
 bsi-web.de
 bsi.ac.id
 bsi.brussels
@@ -144440,14 +144514,21 @@ bsw-ep.eu
 bsw-erzgebirge.de
 bsw-fachschulen.de
 bsw-fotogruppe-osterburken.com
+bsw-fraktion-brandenburg.de
+bsw-fraktion-lichtenberg.de
+bsw-fraktion-sachsen.de
 bsw-ggmbh.de
 bsw-gotha.org
 bsw-hamburg.de
+bsw-herne.de
 bsw-kreis-soest.de
 bsw-kreis-unna.de
 bsw-lausitz.de
 bsw-leer.de
+bsw-los.de
 bsw-m-v.de
+bsw-mol.de
+bsw-mse.de
 bsw-pirna.de
 bsw-reinickendorf.de
 bsw-rhein-erft.de
@@ -144460,6 +144541,7 @@ bsw-th-uhkreis.de
 bsw-th.de
 bsw-thl.de
 bsw-treptow-koepenick.de
+bsw-vg-potsdam.de
 bsw-vg-sachsen.de
 bsw-vg.de
 bsw-vg.nrw
@@ -145248,6 +145330,7 @@ buchkinder.de
 buchkirchen.at
 buchkirchen.bvoe.at
 buchkultur.net
+buchla.com
 buchloe-evangelisch.de
 buchloe.de
 buchlov.cz
@@ -146346,6 +146429,7 @@ buerger.sachsen-anhalt.de
 buergerbahn-statt-boersenbahn.de
 buergerbeauftragter-mv.de
 buergerbeauftragter.bayern
+buergerbeteiligung.sachsen.de
 buergerblick.de
 buergerbuendnis-potsdam.de
 buergerbundbonn.de
@@ -146999,6 +147083,7 @@ bugulmateatr.ru
 bugums.school.gyo6.net
 bugun.com.tr
 bugun.uz
+bugunkibris.com
 bugunkocaeli.com.tr
 bugununhaberi.com
 buguruslan.bezformata.com
@@ -148230,6 +148315,7 @@ bundesstiftung-mutter-und-kind.de
 bundestag.de
 bundestagswahl-2025-bw.swr.de
 bundestagswahl-2025-rlp.swr.de
+bundestagswahl-2029.com
 bundestheater.at
 bundestieraerztekammer.de
 bundestribune.de
@@ -149299,6 +149385,7 @@ burmatoday.net
 burmerange.lu
 burmese.bnionline.net
 burmese.dvb.no
+burmese.kachinnews.com
 burmese.monnews.org
 burmese.shannews.org
 burmese.unfcburma.org
@@ -149759,6 +149846,7 @@ bury.cambs.sch.uk
 bury.gov.uk
 bury.w-sussex.sch.uk
 buryartmuseum.co.uk
+buryatia.ldpr.ru
 buryatia.newpeople.ru
 buryatia.ru
 buryatia.spravedlivo.ru
@@ -150471,6 +150559,7 @@ businessinsider.mx
 businessinsider.my
 businessinsider.nl
 businessinsider.sg
+businessinsider.tw
 businessinsiderbd.com
 businessinstitut.cz
 businessinsurance.com
@@ -152654,6 +152743,7 @@ bzv.ro
 bzvi.org
 bzvs.de
 bzvtc.com
+bzw-weiterdenken.de
 bzw.sg
 bzyc.be
 bzzyjsxy.cn
@@ -154514,6 +154604,7 @@ caesars.co.uk
 caesars.com
 caesarsfoundation.com
 caesarspalace.com
+caesarsreport.com
 caesarssuperdome.com
 caesarswindsor.com
 caesb.df.gov.br
@@ -156234,6 +156325,7 @@ cali.org
 cali939.com
 caliballiance.org
 caliban.ingentaselect.com
+calibanmetal.com
 caliber.az
 caliber.de
 caliber.ucpress.net
@@ -157650,6 +157742,7 @@ cameronartmuseum.org
 cameronbooks.com
 cameronbrooks.org
 cameroncopa.gov
+cameroncounts.wordpress.com
 cameroncountydemocraticparty.com
 cameroncountyecho.net
 cameroncountypa.com
@@ -158841,6 +158934,7 @@ canadianmennonite.org
 canadianmetalworking.com
 canadianmidwives.org
 canadianminingjournal.com
+canadianminingmagazine.com
 canadianminingreport.com
 canadianmortgagetrends.com
 canadianneonatalnetwork.org
@@ -160899,6 +160993,7 @@ capelleferneprimary.co.uk
 capellen.lu
 capellen.public.lu
 capellevandaag.nl
+capellic.com
 capellistyle.it
 capelmanor.enfield.sch.uk
 capelmethodistchurch.org.uk
@@ -175526,6 +175621,7 @@ cdu-halle.de
 cdu-hameln-pyrmont.de
 cdu-hannover-land.de
 cdu-hannover-stadt.de
+cdu-hannover.de
 cdu-hansestadt-stade.de
 cdu-hanstedt.de
 cdu-harburg-land.de
@@ -177826,6 +177922,7 @@ centardomovinskograta.hr
 centarfilm.com
 centariskra.schools.edu.mk
 centarmodernihznanja.com
+centarro.io
 centarsavremenepolitike.rs
 centarzakulturuarandjelovac.rs
 centarzupa.gov.mk
@@ -183436,6 +183533,7 @@ chalkbeat.org
 chalkboardproject.org
 chalkdust.dev.utah.gov
 chalkdust.ugrc.utah.gov
+chalkdustmagazine.com
 chalkfarmclayground.com
 chalkhillprimaryschool.co.uk
 chalkhills.thesharedlearningtrust.org.uk
@@ -184550,6 +184648,7 @@ chaosgroupgames.com
 chaoshan.cn
 chaosium.com
 chaosmen.com
+chaosmentors.events.ccc.de
 chaosmindsgames.com
 chaospin.com
 chaospost.de
@@ -186923,6 +187022,7 @@ chechkofoundation.by
 chechlo.com.pl
 chechnia.rtrs.ru
 chechnya.gov.ru
+chechnya.ldpr.ru
 chechnyafree.ru
 chechnyatoday.com
 chechon-gm.ms.kr
@@ -187381,6 +187481,7 @@ chelva.es
 chelveston-pc.gov.uk
 chelwest.nhs.uk
 chelyabinsk.er.ru
+chelyabinsk.ldpr.ru
 chelyabinsk.newpeople.ru
 chelyabinsk.ru
 chem-bio.kit.edu
@@ -188002,6 +188103,7 @@ chepniers.fr
 chepofc.com
 chepoker.it
 cheppadpanchayat.lsgkerala.gov.in
+cheppers.com
 cheppingviewprimaryacademy.org
 cheps.sdsu.edu
 chepstow-today.co.uk
@@ -190789,6 +190891,7 @@ chinainstitute.org
 chinainternetwatch.com
 chinainursing.net
 chinaipr.com
+chinaipr.mofcom.gov.cn
 chinaislam.net.cn
 chinaiup.kurigram.gov.bd
 chinajiandu.cn
@@ -194173,6 +194276,7 @@ chukong-inc.com
 chukot.er.ru
 chukotavia.ru
 chukotka-museum.ru
+chukotka.ldpr.ru
 chukotka.org
 chukotraion.ru
 chukps.kh.edu.tw
@@ -194682,6 +194786,7 @@ chuv.ch
 chuvalkip.ru
 chuvash.er.ru
 chuvashia.com
+chuvashia.ldpr.ru
 chuvashia.newpeople.ru
 chuvashia.spravedlivo.ru
 chuvashkino.ru
@@ -198562,6 +198667,7 @@ cipaheritagedocumentation.org
 cipaleo.com
 cipamericas.org
 cipapp.sandiego.gov
+ciparliamenttracker.com
 cipas.gov.tw
 cipc.co.za
 cipca.org.bo
@@ -209889,6 +209995,7 @@ club.lanacion.com.ar
 club.lego.com
 club.lottery.nd.gov
 club.quomodo.com
+club.remigration-institute.com
 club.uvic.ca
 club1018.at
 club13paris.fr
@@ -214698,6 +214805,7 @@ coal.okcounties.org
 coal.sbras.ru
 coala.io
 coalaction.org.nz
+coalage.com
 coalarecords.com.br
 coalatur.org
 coalbrookdaleschool.org.uk
@@ -222381,6 +222489,7 @@ computerlectures.pnnl.gov
 computermagazine.com
 computermagazine.it
 computermedia.cz
+computerminds.co.uk
 computermuseum-oldenburg.de
 computermuseum-stuttgart.de
 computermuseum.ir
@@ -234086,6 +234195,7 @@ consul.opslogin.fr.cloud.gov
 consul.prometheus.fr.cloud.gov
 consul.ssh.fr.cloud.gov
 consul86.com.ua
+consulabkhazia.ru
 consulado.pe
 consuladoangolaenuruguay.com
 consuladodeelsalvador.net
@@ -234982,6 +235092,7 @@ controinformazione.info
 control-online.nl
 control-plane.apps.b.aws-ocp.gsa.gov
 control.496.mesquitenv.gov
+control.com
 control.com.au
 control.ibspan.waw.pl
 controlacrisi.org
@@ -235987,6 +236098,7 @@ copperarea.com
 copperascovetx.gov
 copperbeacon.org
 copperbelt.gov.zm
+copperbeltkatangamining.com
 copperboxarena.org.uk
 coppercanyon-tx.org
 coppercanyon.tuhsd.or
@@ -236446,6 +236558,7 @@ core-ed.org
 core-education.co.uk
 core-mag.com
 core-media.org
+core-oldenburg.de
 core-stage.usastaffing.gov
 core-test.usastaffing.gov
 core-ws-test-tmp.dgs.virginia.gov
@@ -238388,6 +238501,7 @@ cosmology.lbl.gov
 cosmologytesting.alcf.anl.gov
 cosmomovies.com
 cosmonautgames.com
+cosmonautmag.com
 cosmopalooza.lbl.gov
 cosmopolense.com.br
 cosmopolis-rev.org
@@ -239946,6 +240060,7 @@ courtneytillia.com
 courtneytrouble.com
 courtnotify.elpasotexas.gov
 courtnotify.louisvilleky.gov
+courtofalderney.gg
 courtofcommonpleas.woodcountyohio.gov
 courtofthelordlyon.scot
 courtois-sur-yonne.fr
@@ -240941,6 +241056,7 @@ cp.dci.sd.gov
 cp.derbund.ch
 cp.diagrams.fr.cloud.gov
 cp.doh.wa.gov
+cp.drunomics.com
 cp.dtop.pr.gov
 cp.edu.pl
 cp.eng.chula.ac.th
@@ -243359,6 +243475,7 @@ cq.gov.cn
 cq.health.qld.gov.au
 cq.lanl.gov
 cq.news.cn
+cq.people.com.cn
 cq.ru
 cq.sina.cn
 cq.uminho.pt
@@ -245607,6 +245724,7 @@ crimea-post.ru
 crimea.comments.ua
 crimea.gov.ru
 crimea.kp.ru
+crimea.ldpr.ru
 crimea.mk.ru
 crimea.newpeople.ru
 crimea.ria.ru
@@ -255089,6 +255207,7 @@ cyberjournal24.in
 cyberjutsu.io
 cyberkendra.com
 cyberlaw.stanford.edu
+cyberleek.org
 cyberleninka.org
 cyberleninka.ru
 cyberllc.army.mil
@@ -255217,6 +255336,7 @@ cybervillageacademy.org
 cybervillagemall.com
 cyberwar.einnews.com
 cyberwar.news
+cyberwehr-bw.de
 cyberwork.defense.gov
 cyberworkforce.mil
 cyberworks.jp
@@ -259900,6 +260020,7 @@ dangiup.faridpur.gov.bd
 dangjeong.es.kr
 dangjian.cn
 dangjian.gmw.cn
+dangjian.people.com.cn
 dangjin-ih.cnehs.kr
 dangjin.cnees.kr
 dangjin.cnehs.kr
@@ -259925,6 +260046,7 @@ dangsan.sen.ms.kr
 dangsanso.ms.kr
 dangseo.es.kr
 dangshan.gov.cn
+dangshi.people.com.cn
 dangsu-e.goesw.kr
 dangtu.gov.cn
 dangu-mairie.com
@@ -262424,6 +262546,7 @@ data.palmbeachpost.com
 data.paloalto.gov
 data.paysdelaloire.fr
 data.peelregion.ca
+data.people.com.cn
 data.pepfar.gov
 data.pepfar.net
 data.permits.performance.gov
@@ -263212,6 +263335,8 @@ dateprod.delaware.gov
 daterhighschool.cps-k12.org
 dates-md.de
 datev-magazin.de
+datev-status.de
+datev.de
 datf.attorneygeneral.gov
 dathe-gymnasium.de
 dati.beniculturali.it
@@ -266200,6 +266325,7 @@ ddemocraticunderground.com
 ddes.hcc.edu.tw
 ddetalentgroup.com
 ddetf.wa.gov
+ddev.com
 ddev.ncosc.gov
 ddeveras.com.mx
 ddex.net
@@ -267054,6 +267180,7 @@ dean.sph.brown.edu
 dean.st
 dean.star.bnl.gov
 dean.usma.edu
+deananddavid.com
 deanandshelton-pc.gov.uk
 deanbank.durham.sch.uk
 deanbarwick.cumbria.sch.uk
@@ -268906,6 +269033,7 @@ deichacht-norden.de
 deichbrand.de
 deichelmaennle.de
 deichelmaus.de
+deichkind.de
 deichman.no
 deichmann-stiftung.org
 deichmuseum-landwursten.de
@@ -270609,6 +270737,7 @@ democratici-svizzeri.ch
 democraticleader.gov
 democraticleader.house.gov
 democraticleader.senate.gov
+democraticleft.dsausa.org
 democraticmayors.org
 democraticmoms.com
 democraticmyanmar.com
@@ -270764,6 +270893,7 @@ demokratie-stiftung-campact.de
 demokratie-wegweiser.de
 demokratie.niedersachsen.de
 demokratiematrix.de
+demokratiestaerkerinnen.de
 demokratiezentrum-bw.de
 demokratigarage.dk
 demokratikmodernite.org
@@ -271537,6 +271667,7 @@ dentonprimaryschool.co.uk
 dentonrc.com
 dentons.co.nz
 dentons.com
+dentonsmininglaw.com
 dentontownshipmi.gov
 dentontx.gov
 dentoukougei.com
@@ -273029,6 +273160,7 @@ desapublications.un.org
 desaqmonitoring.clarkcountynv.gov
 desarc.wmsc.k12.ar.us
 desarcpd.com
+desarmerbollore.net
 desarrollo.org.py
 desarrollo.pr.gov
 desarrolloeconomico.gov.co
@@ -274297,6 +274429,7 @@ deutsche-botanische-gesellschaft.de
 deutsche-briefmarken-zeitung.de
 deutsche-burgen.org
 deutsche-chorjugend.de
+deutsche-cyberwehr.de
 deutsche-debattiergesellschaft.de
 deutsche-depressionshilfe.de
 deutsche-diabetes-gesellschaft.de
@@ -276028,6 +276161,7 @@ devclopcr.usajobs.gov
 devcms.fidesz.hu
 devcmv-aws.dor.ga.gov
 devcmv.dor.ga.gov
+devcollaborative.com
 devcollagetonk.com
 devcom.army.mil
 devcom.edu.ph
@@ -278149,6 +278283,7 @@ dhamar-gov.info
 dhamar-region.gov.ye
 dhamar.gov.ye
 dhamar.info
+dhamarnews.com
 dhamaysnews.com
 dhamgarup.narayanganj.gov.bd
 dhammadayada.org
@@ -279074,6 +279209,7 @@ diablosrugby.com.br
 diablossa8.com
 diabolic.com
 diabolik.it
+diabolo-mox.de
 diaboloediciones.com
 diaboulo.de
 diabsite.de
@@ -279204,6 +279340,7 @@ diakonie-kolleg-wolfsburg.de
 diakonie-kork.de
 diakonie-leipzig.de
 diakonie-mark-ruhr.de
+diakonie-meissen.de
 diakonie-michaelshoven.de
 diakonie-mitteldeutschland.de
 diakonie-mse.de
@@ -279304,6 +279441,7 @@ dialog-pismo.pl
 dialog-ru.ru
 dialog.gov.pl
 dialog.lk
+dialog.sachsen.de
 dialog.srf.ch
 dialog.studentassociation.ca
 dialog.ua
@@ -281552,6 +281690,7 @@ differ.poc.dc.gov
 differdange.lu
 differencebetween.net
 differences.dukejournals.org
+differentbrains.org
 differentemente.info
 differentetcompetent.org
 differential.dev.ececd.nm.gov
@@ -282732,6 +282871,7 @@ dijon.fr
 dijon.inra.fr
 dijon.radio-campus.org
 dijonbeaunemag.fr
+dijoncter.info
 dijonlhebdo.fr
 dijtokyo.org
 dijuf.de
@@ -288634,6 +288774,7 @@ dmcedumoga.com
 dmcg.edu
 dmch.edu
 dmcihomes.com
+dmcinfo.com
 dmcityview.com
 dmckorangi.gos.pk
 dmclinicalresearch.com
@@ -290380,6 +290521,7 @@ dockerapptunnel.tnsos.gov
 dockerhosttunnel.tnsos.gov
 dockerhub.mdot.ms.gov
 dockersfootball.com
+dockerstatus.com
 docket-doe.lanl.gov
 docket.bcohio.gov
 docket.fresno.courts.ca.gov
@@ -292686,6 +292828,7 @@ dominionuniversity.edu.ng
 dominiopublico.com.mx
 dominiopublico.es
 dominiopublico.gov.br
+dominiquedecooman.com
 dominiqueetcompagnie.com
 dominiqueleroy.fr
 dominiqueroger.com
@@ -293062,6 +293205,7 @@ donatetothe.greenparty.org.uk
 donation.healthprofessions.ca.gov
 donation.labour.org.uk
 donation.msa.maryland.gov
+donation.taiwangogo.tw
 donations.caloes.ca.gov
 donations.lacounty.gov
 donations.msa.maryland.gov
@@ -293264,6 +293408,7 @@ donetsk-ro.donland.ru
 donetsk-sob.church.ua
 donetsk.gosuslugi.ru
 donetsk.kp.ru
+donetsk.ldpr.ru
 donetsk.ukrtelecom.ua
 donetskie.com
 donetskmedia.ru
@@ -296294,6 +296439,7 @@ dpp.sa.gov.au
 dpp.sg
 dpp.uconn.edu
 dpp.vi.gov
+dpp40.dpp.org.tw
 dppa.dfs.un.org
 dppa.un.org
 dppb.dk
@@ -297862,6 +298008,7 @@ drhs.pcs.k12.va.us
 drhuhc.org
 drhv06.de
 dri.edu
+dri.es
 dri.ie
 dri.mpn.gov.rs
 dri.ne.jp
@@ -298001,6 +298148,7 @@ dripbydrip.org
 dripinvestor.com
 drippingspringsnews.com
 dripstonemiddle.nt.edu.au
+dripyard.com
 drirelease.com
 drirwinfoundation.com
 driscollbabcock.com
@@ -298602,6 +298750,7 @@ drops.dagstuhl.de
 dropsforum.org
 dropsitenews.com
 dropthecost.org
+droptica.com
 droptudbq4vvbfz.magento2.collaborate.mountainview.gov
 dropzone.santaclarautah.gov
 droregon.org
@@ -299051,6 +299200,7 @@ drupal9-dev.cookcountyil.gov
 drupal9-stage.cookcountyil.gov
 drupal9.cookcountyclerkil.gov
 drupaldev.arb.ca.gov
+drupalmountaincamp.ch
 drupaloverheid.nl
 drupalstage.arb.ca.gov
 drupalstaging.nd.gov
@@ -302372,6 +302522,7 @@ duraznodigital.uy
 duraznodigital.wordpress.com
 duraznohoy.com
 durbach.de
+durban.china-consulate.gov.cn
 durban.gov.za
 durbanbotanicgardens.org.za
 durbancityfc.com
@@ -302659,6 +302810,7 @@ dusniky.cz
 dusnok.hu
 dusp.mit.edu
 dusseldorf-bk.mfa.gov.tr
+dusseldorf.china-consulate.gov.cn
 dussindaleprimary.co.uk
 dusslingen.de
 dust-control.or.jp
@@ -303512,6 +303664,7 @@ dxjh.hcc.edu.tw
 dxlens.com
 dxol.webs.com
 dxp-intb.myhealth.va.gov
+dxpr.com
 dxps.tc.edu.tw
 dxs.gov.cn
 dxsandbox.iowa.gov
@@ -304385,6 +304538,7 @@ e-gov.am
 e-gov.az
 e-gov.bg
 e-gov.go.jp
+e-government.hannover-stadt.de
 e-government.steiermark.at
 e-grammes.gr
 e-gubong.es.kr
@@ -305100,6 +305254,7 @@ ea.nebraska.gov
 ea.oit.va.gov
 ea.org.ua
 ea.pnnl.gov
+ea.sachsen-anhalt.de
 ea.scio.nc.gov
 ea.seosan.go.kr
 ea.sinica.edu.tw
@@ -305730,6 +305885,7 @@ eao.er.ru
 eao.eu
 eao.gov.ru
 eao.kp.ru
+eao.ldpr.ru
 eao.ru
 eaobservatory.org
 eaog.org
@@ -310459,6 +310615,7 @@ ecoledulouvre.fr
 ecoledulouvrejuniorconseil.com
 ecoledumontgargan.com
 ecoleduspectacle.blog.lemonde.fr
+ecoleemancipee.org
 ecolefi.com
 ecoleforestou.net
 ecolefrancaise-bobodioulasso.com
@@ -310646,6 +310803,7 @@ ecommercemag.fr
 ecommercenews.asia
 ecommercenews.co.nz
 ecommercenews.com.au
+ecommercenews.eu
 ecommercenews.nl
 ecommercenews.uk
 ecommercetimes.com
@@ -311182,6 +311340,7 @@ economypost.in
 economysicilia.it
 economytalk.kr
 economytimes.kr
+economytoday.com.cy
 economytoday.sigmalive.com
 economyup.it
 economywatch.com
@@ -318006,6 +318165,7 @@ egovernment.bn
 egovernment.de
 egovernment.miamibeachfl.gov
 egovernment.saccounty.gov
+egovernment.sachsen.de
 egovlabdels.com
 egovlink.com
 egovonline.gegov.gov.gh
@@ -319328,6 +319488,7 @@ einerd.com
 einerd.com.br
 einert-krink.de
 einestadtwirdbunt.app
+einewelt-sachsen.de
 einewelt-stmagdalena.at
 eineweltstadt.berlin
 einfach-kochen.odulp.com
@@ -319340,6 +319501,7 @@ einform.com.ua
 einforma.com
 einformazione.it
 eingedi.co.il
+eingeloggt.net
 eingev.co.il
 einhaemek.org.il
 einhard-gymnasium.de
@@ -319742,6 +319904,7 @@ eitc.nj.gov
 eitc.perf.irs.gov
 eitc.perfstaging.irs.gov
 eitcha.org
+eitco.de
 eitdigital.eu
 eite.edit.eitc.irs.gov
 eite.edit.irs.gov
@@ -322838,10 +323001,12 @@ electricballroom.co.uk
 electricbikereport.com
 electricbloomwebzine.com
 electricbookworks.com
+electriccallboy.com
 electriccars.einnews.com
 electriccarsreport.com
 electricchoice.com
 electriccinema.co.uk
+electriccitizen.com
 electriccity.us
 electriccitymagazine.ca
 electriccityshock.com
@@ -323276,6 +323441,7 @@ elevancehealth.foundation
 elevantio.nl
 elevarmagazine.com
 elevate-aesthetic.de
+elevate.at
 elevate.fkep.unand.ac.id
 elevate.fm
 elevate.nd.gov
@@ -329372,6 +329538,7 @@ en.fcl.com.br
 en.federalist-proxy.app.cloud.gov
 en.ferghana.uz
 en.fh-wien.ac.at
+en.fhr.ru
 en.fil.ug.edu.pl
 en.fio.org.cn
 en.fjjxu.edu.cn
@@ -329553,6 +329720,7 @@ en.juwp.edu.cn
 en.kabar.kg
 en.kalashnikovgroup.ru
 en.kamogawa-odori.com
+en.kampucheathmey.com
 en.kataeb.org
 en.kcg.edu
 en.kdu.cz
@@ -329831,6 +329999,7 @@ en.royanews.tv
 en.rtdoc.tv
 en.rti.org.tw
 en.rusmuseum.ru
+en.s.kmt.org.tw
 en.s4c.news
 en.sae-china.org
 en.sahos24.com
@@ -331653,6 +331822,7 @@ eng.fsu.edu
 eng.gam.go.kr
 eng.gbmg.go.kr
 eng.gd.gov.cn
+eng.gdd.gov.cn
 eng.genetika.ru
 eng.geus.dk
 eng.ggkorea.or.kr
@@ -332516,6 +332686,7 @@ english.ckgsb.edu.cn
 english.clas.cas.cn
 english.clonline.org
 english.cnic.cas.cn
+english.cnipa.gov.cn
 english.cnstock.com
 english.cntv.cn
 english.counsellor.gov.cn
@@ -332772,6 +332943,7 @@ english.moa.gov.cn
 english.mod.gov.il
 english.moe.gov.tw
 english.moef.go.kr
+english.mofcom.gov.cn
 english.mofe.go.kr
 english.msip.go.kr
 english.msu.edu
@@ -339312,6 +339484,7 @@ error.login.lbl.gov
 error.vba.va.gov
 error500.net
 errori.net
+errorinstruments.com
 errorlogging.loc.gov
 errorpage.aljazeera.net
 errors.bnl.gov
@@ -340354,6 +340527,7 @@ esc-saint-etienne.fr
 esc-sec.ca
 esc-shooting.org
 esc-ulm.de
+esc-wedemark-scorpions.de
 esc.ac.uk
 esc.army.mil
 esc.biu.ac.il
@@ -341981,6 +342155,7 @@ esp.usdoj.gov
 esp.voicesinmovement.org
 esp.watech.wa.gov
 esp.xcatalunya.cat
+esp.yidaiyilu.gov.cn
 esp2000.org
 espa-aguazul.gov.co
 espa-bg.com
@@ -344086,6 +344261,7 @@ esv-wuppertal-west.de
 esv.ch
 esv.de
 esv.info
+esv.sachsen.de
 esv.se
 esv1390.de
 esv1916.de
@@ -346601,6 +346777,7 @@ eurobuildcee.com
 eurobull.it
 eurocadres.eu
 eurocae.net
+eurocamp-agsa.eu
 eurocampus-zagreb.org
 eurocampus.ph
 eurocapital.gr
@@ -347697,6 +347874,7 @@ ev.nmu.org.ua
 ev.reactos.org
 ev.se
 ev.tsguas.edu.cn
+ev1.tv
 ev100.postimees.ee
 ev100ru.postimees.ee
 ev101.postimees.ee
@@ -348191,6 +348369,7 @@ event.teenvogue.com
 event.tempo.co
 event.ttl-eshop.com.tw
 event1o1.com
+event2.assemblee-nationale.fr
 eventaddicted.com
 eventadmin.gss.anl.gov
 eventail.be
@@ -348369,6 +348548,7 @@ events.grotonsd.gov
 events.gulfnews.com
 events.gwdg.de
 events.hackeriet.no
+events.haecksen.org
 events.haverhillma.gov
 events.hertfordshire.gov.uk
 events.hk24.de
@@ -348612,6 +348792,7 @@ everetttransit.org
 everettwa.gov
 evereven.tech
 evergabe-online.de
+evergabe.sachsen-anhalt.de
 evergem.be
 everglade.fcc.gov
 everglade.school.nz
@@ -349266,6 +349447,7 @@ evsgeoportal.evs.anl.gov
 evsgoldschlagstrasse.at
 evsites.shelbycountytn.gov
 evsp.venturacounty.gov
+evspecifications.com
 evsreportexporter.nci.nih.gov
 evsrestapi.nci.nih.gov
 evst.yale.edu
@@ -350765,6 +350947,7 @@ exponentafilm.ru
 exponentialgamesinc.com
 exponentialinvestor.com
 exponentialview.co
+exponentii.org
 exponentnews.com
 exponentphilanthropy.org
 expontt.com
@@ -351547,7 +351730,6 @@ eyeoninglewood.com
 eyeonlobbying.wi.gov
 eyeonohio.com
 eyeonohio.org
-eyeonprivacy.com
 eyeonsunvalley.com
 eyeontaiwan.com
 eyeontheeast.org
@@ -351926,7 +352108,6 @@ f1actu.com
 f1aldia.com
 f1analisitecnica.com
 f1analytic.com
-f1chronicle.com
 f1chronicles.com
 f1cms.f1-net.co.jp
 f1fanatic.co.uk
@@ -355311,6 +355492,7 @@ fanfarefanfare.nl
 fanfaremag.com
 fanfarenzugpotsdam.de
 fanfest.com
+fanfu.people.com.cn
 fanfun.jaxa.jp
 fang.com
 fangamer.com
@@ -355318,6 +355500,7 @@ fangchanu.ac.th
 fangcheng.gov.cn
 fangelkirke.dk
 fangelsi.is
+fangfei.people.com.cn
 fangfosswithbolton-pc.gov.uk
 fangoria.com
 fangoriacomics.com
@@ -360799,6 +360982,7 @@ fdipacifico.org
 fdiportugal.pt
 fdis.dk
 fdisd.com
+fdiv.net
 fdj.de
 fdj.fr
 fdj.iums.ac.ir
@@ -362096,6 +362280,7 @@ feed.koreatimes.co.kr
 feed.lastampa.it
 feed.liputan6.com
 feed.perfplanet.com
+feed.podbean.com
 feed.sportskeeda.com
 feed.theepochtimes.com
 feed.theregister.com
@@ -362193,6 +362378,7 @@ feeds.as.com
 feeds.bbci.co.uk
 feeds.beijingbulletin.com
 feeds.bizjournals.com
+feeds.bleacherreport.com
 feeds.bloomberg.com
 feeds.bmj.com
 feeds.breakingnews.ie
@@ -362220,7 +362406,9 @@ feeds.fortworthtexas.gov
 feeds.foxnews.com
 feeds.government.nl
 feeds.hbr.org
+feeds.highgearmedia.com
 feeds.hwupgrade.it
+feeds.ibtimes.co.uk
 feeds.idg.se
 feeds.ign.com
 feeds.insider.com
@@ -362927,6 +363115,7 @@ feministgenderequality.network
 feministhuset.no
 feministinenpuolue.fi
 feministing.com
+feministische-fakultaet.org
 feministische-studien.de
 feministischepartei.de
 feministisktinitiativ.se
@@ -363971,6 +364160,7 @@ festivalatsandpoint.com
 festivalbar.it
 festivalchopin.com
 festivalcirquebayeux.fr
+festivaldeipopoli.org
 festivaldelcirc.com
 festivaldemalaga.com
 festivaldesarts.ca
@@ -376367,6 +376557,7 @@ focusmidsouth.com
 focusmidtenn.com
 focusmm.co.uk
 focusmohona.com
+focusna.org
 focusnews.com
 focusnews.info
 focusnewsgabon.com
@@ -380670,6 +380861,7 @@ formulakino.ru
 formulamentis.it
 formulamoto.es
 formulapassion.it
+formularace.it
 formularapida.net
 formulare.haz.de
 formulare.landeszeitung.de
@@ -381037,6 +381229,7 @@ fortbertholdcc.edu
 fortbijedam.nl
 fortbild.se
 fortbildung-kronenburg.nrw.de
+fortbildung-lja.sachsen-anhalt.de
 fortbildungsakademie.nrw.de
 fortblissbugle.com
 fortboonesboroughlivinghistory.org
@@ -381796,6 +381989,7 @@ forums.account.fr.cloud.gov
 forums.admin.fr.cloud.gov
 forums.africanewsonline.net
 forums.alertmanager.fr.cloud.gov
+forums.anandtech.com
 forums.api.fr.cloud.gov
 forums.appleinsider.com
 forums.ci.fr.cloud.gov
@@ -384247,6 +384441,7 @@ fraktalfalusteatar.com
 fraktion-die-linke-kreistag-vorpommern-ruegen.de
 fraktion-gruene-os.de
 fraktion-gruene-treptow-koepenick.de
+fraktion.gruene-niedersachsen.de
 fraktionsprotokolle.de
 fralitafilms.com
 fralsningsarmen.se
@@ -384891,6 +385086,7 @@ frankfortstation.com
 frankfurt-airport.com
 frankfurt-athletics.de
 frankfurt-bk.mfa.gov.tr
+frankfurt-for-ukraine.de
 frankfurt-galaxy.eu
 frankfurt-holm.de
 frankfurt-im-wandel.de
@@ -386181,6 +386377,7 @@ freelinemediaorlando.com
 freelingps.sa.edu.au
 freelives.net
 freelocalnews.com.au
+freelock.com
 freemag.net
 freemagazine.fi
 freemagazinearticles.com
@@ -386802,6 +386999,8 @@ freital.de
 freitasbastos.com
 freitext.com
 freiwillige-feuerwehr-niederwerrn.de
+freiwilligenagentur-halle.de
+freiwilligenagentur-magdeburg.de
 freiwilligenagentur.landkreis.neu-ulm.de
 freiwilligendienste-integriert.de
 freiwilligenzentrum-hannover.de
@@ -386951,6 +387150,7 @@ french.people.com.cn
 french.peopledaily.com.cn
 french.pnn.ps
 french.presstv.com
+french.shanghai.gov.cn
 french.translate.nyc.gov
 french.ucla.edu
 french.utoronto.ca
@@ -391922,6 +392122,7 @@ fund-issled-intern.esrae.ru
 fund-romuloraggio.org.ar
 fund.cnfol.com
 fund.gov.tw
+fund.greenparty.org.tw
 fund.shimane-u.ac.jp
 fund.tinakarol.com
 fund.udn.com
@@ -398338,6 +398539,7 @@ garage-codd.ru
 garage-sb.de
 garage-tv.es
 garage.co.jp
+garage.ericasynths.lv
 garage.no
 garage.vice.com
 garage29-offestival.be
@@ -402268,6 +402470,7 @@ gdcwsrikalahasti.org
 gdcxxy.net
 gdcyeleswaram.ac.in
 gdd.de
+gdd.gov.cn
 gddaveducationknl.org
 gddc.guam.gov
 gddca.org
@@ -404899,6 +405102,7 @@ genderhealth.org
 genderindetail.org.ua
 genderjustice.org.za
 genderkingen.de
+genderkompetenz-sachsen.de
 genderlib.org
 genderlinks.org.za
 genderminorities.com
@@ -405202,6 +405406,7 @@ genesis.jpl.nasa.gov
 genesis.montgomerytn.gov
 genesis.nu
 genesis.qld.edu.au
+genesis.sachsen-anhalt.de
 genesis.soc.texas.gov
 genesis24.net
 genesis4c.mx
@@ -408470,6 +408675,7 @@ gew.de
 gewa.ch
 gewa.gsfc.nasa.gov
 gewaltigernieser.de
+gewaltschutz-niedersachsen.de
 gewandhaus-inneringen.de
 gewandhausorchester.de
 gewebe.com.br
@@ -409457,6 +409663,7 @@ ggzfriesland.nl
 ggzingeest.nl
 ggzoostbrabant.nl
 ggzx.net
+ggzyjy.xuancheng.gov.cn
 gh-boogok.es.kr
 gh-cf.org
 gh-daeseo.es.kr
@@ -409926,6 +410133,7 @@ ghoshongrid.com
 ghoshpurup.faridpurlg.gov.bd
 ghost.org
 ghost.report
+ghost.thenewoil.org
 ghostarchive.org
 ghostbed.com
 ghostbreakerstv.com
@@ -409936,6 +410144,7 @@ ghostcultmag.com
 ghostfiregames.com
 ghosthill.norfolk.sch.uk
 ghostit.co
+ghostix-labors.com
 ghostlake.ca
 ghostlight.uk.com
 ghostly.com
@@ -411043,6 +411252,7 @@ gilinavoghana.org
 gilioli.blogautore.espresso.repubblica.it
 gilju.icees.kr
 gilju.school.gyo6.net
+gilkalai.wordpress.com
 gill.co.za
 gill.house.gov
 gill.ie
@@ -414751,6 +414961,7 @@ glam0.gsfc.nasa.gov
 glam1.gsfc.nasa.gov
 glam1n1.gsfc.nasa.gov
 glamadelaide.com.au
+glamanate.com
 glamarchives.gov.uk
 glamfhs.org.uk
 glamis-castle.co.uk
@@ -415232,6 +415443,7 @@ gleis21.ch
 gleisbergschule.de
 gleisdorf.at
 gleisercom.com
+gleispark-oldenburg.de
 gleissenberg.de
 gleisslutz.com
 gleisweiler.de
@@ -416192,6 +416404,7 @@ globallives.org
 globallymealliance.org
 globalmalayalam.com
 globalmaritimeforum.org
+globalmaritimehub.com
 globalmayorsforum.org
 globalmbwatch.com
 globalmeatnews.com
@@ -420212,6 +420425,7 @@ goldwin.co.jp
 goldwoerth.at
 goldwoerth.bvoe.at
 gole.de
+gole.ms
 goleader.com
 goleafs.net
 goleaner.nl
@@ -420848,6 +421062,7 @@ gongdo.es.kr
 gongdo.ms.kr
 gongensan-mito-toshogu.jp
 gongfm.de
+gonggao.people.com.cn
 gonggeom.school.gyo6.net
 gonggeomms.school.gyo6.net
 gonggeun.ms.kr
@@ -423957,6 +424172,7 @@ gowdallvillage.org.uk
 gowdy.house.gov
 goweb.cz
 goweho.com
+gowers.wordpress.com
 gowerton.swansea.sch.uk
 gowerunited.com
 gowesleyathletics.com
@@ -426415,6 +426631,7 @@ granteatrogeox.com
 grantee.fema.gov
 grantees-cancercontrol-sg.ha2.cancer.gov
 grantees-cancercontrol.cancer.gov
+grantek.com
 grantesd.k12.or.us
 grantforkil.gov
 grantforward.com
@@ -426714,6 +426931,7 @@ graphicclassics.com
 graphicmag.kr
 graphicnet.se
 graphicnews.com
+graphicnews.people.com.cn
 graphicnovelcollection.com
 graphicpolicy.com
 graphicrepro.co.za
@@ -431240,6 +431458,7 @@ gruene-muenster.de
 gruene-munster.de
 gruene-mv.de
 gruene-myk.de
+gruene-nbg.de
 gruene-neckar-bergstrasse.de
 gruene-nenndorf.de
 gruene-neu-ulm.de
@@ -431381,6 +431600,7 @@ gruene-spandau.de
 gruene-speyer.de
 gruene-spree-neisse.de
 gruene-springe.de
+gruene-stadt-kitzingen.de
 gruene-stadthagen.de
 gruene-starnberg.de
 gruene-staufenberg.de
@@ -431560,6 +431780,7 @@ grundig-akademie.de
 grundisburghprimaryschool.co.uk
 grundislavgames.com
 grundlsee.at
+grundrecht-kdv.de
 grundrechtekomitee.de
 grundrisse.net
 grundschule-8-leipzig.de
@@ -437237,6 +437458,7 @@ guernseygazette.com
 guernseypistolclub.com
 guernseypress.com
 guernseyrangers.com
+guernseyroyalcourt.gg
 guernseysheriff.com
 guernseysoftball.com
 guernseysunrise.org
@@ -442848,6 +443070,7 @@ hadotiexpress.com
 hadramout-gov.com
 hadramout-peace.org
 hadramout.gov.ye
+hadramout.news
 hadravovarosicka.cz
 hadres.at
 hadrian.newcastle.sch.uk
@@ -443650,6 +443873,8 @@ hajj.gov.iq
 hajjah-gov.com
 hajjah-gov.net
 hajjah-gov.org
+hajjah.info
+hajjahprss.com
 hajl.gov.jm
 hajmas.hu
 hajmasker.hu
@@ -444871,6 +445096,7 @@ hamburg.adfc.de
 hamburg.buendnis-c.de
 hamburg.bwkrankenhaus.de
 hamburg.ccc.de
+hamburg.china-consulate.gov.cn
 hamburg.china-consulate.org
 hamburg.com
 hamburg.de
@@ -445169,6 +445395,7 @@ hamiltonsda.school.nz
 hamiltonsds.vic.edu.au
 hamiltonsfuneralhome.com
 hamiltonspectator.com
+hamiltonspectator.com.au
 hamiltonss.eq.edu.au
 hamiltontechcollege.edu
 hamiltontemple.ca
@@ -446366,6 +446593,7 @@ hannover-bk.mfa.gov.tr
 hannover-concerts.de
 hannover-entdecken.de
 hannover-gastro.neuepresse.de
+hannover-indians.de
 hannover-kolleg.de
 hannover-pathologie.de
 hannover-united.de
@@ -447368,6 +447596,7 @@ hardwarecooking.fr
 hardwareinside.de
 hardwareluxx.de
 hardwareluxx.ru
+hardwareretailing.com
 hardwaresfera.com
 hardwaretimes.com
 hardwarezone.com.sg
@@ -448921,6 +449150,7 @@ hashaberim.com
 hashaiti.org
 hasharaup.munshiganj.gov.bd
 hashbane.com
+hashbangcode.com
 hashcashhcx.com
 hashd-ahali.com
 hashd-ahali.org
@@ -453411,6 +453641,7 @@ healthhb.co.nz
 healthhelp.ca.gov
 healthhub.pa.gov
 healthi-life.com
+healthier.stanfordchildrens.org
 healthiergeneration.org
 healthierhearts.org
 healthierlives.co.nz
@@ -454319,6 +454550,7 @@ heavensentgaming.com
 heavensenthomecarellc.com
 heavensfamily.org
 heavensgate.com
+heavenshallburn.com
 heaversfarm.com
 heaviermetal.net
 heavitreeparish.co.uk
@@ -465083,6 +465315,7 @@ hivedigitaltechnologies.com
 hivedmonton.com
 hivelocitymedia.com
 hivemind.apache.org
+hivemq.com
 hiver.abondance-tourisme.com
 hives.federalregister.gov
 hiveworkscomics.com
@@ -465429,6 +465662,7 @@ hkapa.edu
 hkas.edu.hk
 hkatv.com
 hkatvnews.com
+hkb-idr.ch
 hkb.bfh.ch
 hkb.lu
 hkbad.com.ua
@@ -466607,6 +466841,7 @@ hn.emb-japan.go.jp
 hn.hnonline.sk
 hn.k12.oh.us
 hn.ks.edu.tw
+hn.people.com.cn
 hn.rednet.cn
 hn.school.gyo6.net
 hn.se
@@ -467437,6 +467672,7 @@ hoddomcastle.co.uk
 hodeida-gov.com
 hodeida-portal.com
 hodeida.gov.ye
+hodeidah24.com
 hodejice.cz
 hodejovec.sk
 hodeng-hodenger.fr
@@ -467476,6 +467712,7 @@ hodnav.house.virginia.gov
 hodnet-pc.gov.uk
 hodnetparish.org
 hodnetschool.com
+hodnews.com
 hodogaya-h.pen-kanagawa.ed.jp
 hodogaya.jcho.go.jp
 hodoin.net
@@ -467658,6 +467895,7 @@ hoerde.info
 hoerdersc.de
 hoerdt.fr
 hoereforeningen.dk
+hoerer-helfen-kindern.de
 hoergeschaedigt.de
 hoergeschaedigt.lu
 hoeri.ch
@@ -468142,6 +468380,7 @@ hojoster.dk
 hojsik.blog.sme.sk
 hojskolenmarielyst.dk
 hojstric.blog.sme.sk
+hojtsy.hu
 hojuin.nara.jp
 hojukai.or.jp
 hojvangskolen.aula.dk
@@ -470982,6 +471221,7 @@ hoogvliet.nl
 hoogzorg.nl
 hooh.ed.jp
 hooilina.org
+hook-dev-alter.com
 hook-jun.hants.sch.uk
 hook-net.jp
 hook-norton.org.uk
@@ -482801,6 +483041,7 @@ iaaspace.org
 iaass.space-safety.org
 iaassyriology.com
 iaat.org.in
+iaata.info
 iaath.gr
 iaati.org
 iaau.edu.kg
@@ -491195,6 +491436,7 @@ igmetall-salzgitter-peine.de
 igmetall-schliersee.de
 igmetall-siegen.de
 igmetall-sprockhoevel.de
+igmetall-sued-niedersachsen-harz.de
 igmetall.de
 igmg.org
 igmh.de
@@ -491305,6 +491547,7 @@ igorkupcok.blog.sme.sk
 igormiranda.com.br
 igormudry.blog.sme.sk
 igorobolensky.com
+igorpak.wordpress.com
 igorre.net
 igorville.gov
 igosexy.collaborate.mountainview.gov
@@ -491796,6 +492039,7 @@ iheartnjparks.nj.gov
 iheartnoise.com
 iheartradio.ca
 iheartrhody.com
+iheartrss.com
 iheartrving.com
 iheas.edu.ru
 ihec.iq
@@ -496717,6 +496961,7 @@ im-foundation.com
 im-ierissou.gr
 im-ka.gr
 im-leka.gr
+im-mining.com
 im-muenchen.de
 im-news.com
 im-philippon.gr
@@ -497113,6 +497358,7 @@ imagetrust-edpp-prod.sdcounty.ca.gov
 imageuploader.geoplatform.gov
 imageviewer.tdot.tn.gov
 imageworks.com
+imagexmedia.com
 imaghana.org
 imagi.de
 imagic-prod.lhcaws.nlm.nih.gov
@@ -498919,6 +499165,7 @@ impn.ru
 impo.com.uy
 impo.imp.uran.ru
 impopen.com
+impoppy.com
 import.ecfr.gov
 importantcontext.news
 importantia.com
@@ -501919,6 +502166,7 @@ industrieelerfgoed.be
 industrieelerfgoedzeeland.nl
 industrieelmuseumzeeland.nl
 industriekultur-duesseldorf.de
+industriekultur-leipzig.de
 industriekultur-niedersachsen.de
 industriemagazin.at
 industriemuseum-blaahaus.de
@@ -502580,6 +502828,7 @@ info.bwc.ohio.gov
 info.calbar.ca.gov
 info.cambridgeshire.gov.uk
 info.catho.be
+info.cec.gov.tw
 info.chattanooga.gov
 info.che.sc.gov
 info.ci.eureka.ca.gov
@@ -502708,6 +502957,7 @@ info.phd5.id.gov
 info.pnnl.gov
 info.policja.pl
 info.politeka.net
+info.polytron.com
 info.portaldasfinancas.gov.pt
 info.pref.fukui.jp
 info.pressandjournal.com
@@ -503817,6 +504067,7 @@ infosumut.id
 infosurdiario.com.ar
 infosuroit.com
 infosys.ars.usda.gov
+infosys.beckhoff.com
 infosys.com
 infosystem.inselstadt-malchow.de
 infosyvelines.fr
@@ -504304,6 +504555,7 @@ ingurugela-a.berritzeguneak.net
 ingurugela-b.berritzeguneak.net
 ingurugiroetxea.org
 ingush.er.ru
+ingushetia.ldpr.ru
 ingushetia.org
 ingushetia.ru
 ingv.it
@@ -507280,6 +507532,7 @@ instrumentalistmagazine.com
 instrumentation.lanl.gov
 instrumentation2006.lbl.gov
 instrumentationcolloquium.lbl.gov
+instrumentationtools.com
 instrumentenbauschule.eu
 instrumentmakere.org
 instruments.cwmd.pnnl.gov
@@ -508082,6 +508335,7 @@ interenvironment.org
 intereri.org
 interesargesean.ro
 interescaldes.com
+intereses.pp.es
 interesjournals.org
 interespublic.ro
 interest.co.nz
@@ -509744,6 +509998,7 @@ invest.com.cn
 invest.exame.com
 invest.gov
 invest.gov.karelia.ru
+invest.gov.krd
 invest.gov.kz
 invest.gov.pk
 invest.gov.tr
@@ -513667,6 +513922,7 @@ irkuck.msz.gov.pl
 irkut.com
 irkutsk.er.ru
 irkutsk.fas.gov.ru
+irkutsk.ldpr.ru
 irkutsk.mid.ru
 irkutsk.newpeople.ru
 irkutsk.news
@@ -515267,6 +515523,7 @@ iserlohn-kangaroos.de
 iserlohn.de
 isernepal.org.np
 isernhagen.de
+isernhagen.news
 isernia.corriere.it
 isernia.eu
 isernia.provincia.it
@@ -515794,6 +516051,7 @@ isj.gorj.edu.ro
 isj.iasi.edu.ro
 isj.id
 isj.ies.edu.ro
+isj.org.uk
 isj.ph.edu.ro
 isj.sanu.ac.rs
 isj.sibiu.ro
@@ -518107,6 +518365,8 @@ it-blogger.net
 it-boltwise.de
 it-business.de
 it-careers.mo.gov
+it-center.berlin
+it-center.nrw
 it-chiba.ac.jp
 it-college.ac.jp
 it-connect.fr
@@ -520992,6 +521252,7 @@ ivanovo.bekovo.pnzreg.ru
 ivanovo.bg
 ivanovo.brest-region.gov.by
 ivanovo.er.ru
+ivanovo.ldpr.ru
 ivanovo.newpeople.ru
 ivanovo.ru
 ivanovo.rusplt.ru
@@ -522024,6 +522285,7 @@ izfk.uni-trier.de
 izfp.fraunhofer.de
 izg-mannheim.de
 izg.be
+izg.sachsen-anhalt.de
 izgazete.net
 izgrevou.com
 izgundemi.net
@@ -528272,6 +528534,7 @@ jdgpgcollegekanpur.org
 jdgs.es.jne.kr
 jdgsas.ac.in
 jdh.adha.org
+jdh.hamkins.org
 jdh.oxfordjournals.org
 jdha.or.jp
 jdhc.or.jp
@@ -528956,6 +529219,7 @@ jehdra.go.jp
 jehe.abzums.ac.ir
 jehe.ir
 jehnedi.cz
+jehovaszeugen.de
 jehp.net
 jehps.net
 jehr-online.org
@@ -533680,6 +533944,7 @@ jksvc.gov.in
 jksw.de
 jkswm.or.kr
 jksww.or.kr
+jkt-sachsen-anhalt.de
 jkt.poltekkes-mataram.ac.id
 jkt48.com
 jkta.journals.ekb.eg
@@ -533709,6 +533974,7 @@ jl.gov.cn
 jl.lv
 jl.news.163.com
 jl.penta.nl
+jl.people.com.cn
 jl.school.gyo6.net
 jl.xinhuanet.com
 jl2es.tnc.edu.tw
@@ -535514,6 +535780,7 @@ jobs.mmsonline.com
 jobs.mnccc.gov
 jobs.mo.gov
 jobs.modbee.com
+jobs.moderndenken.de
 jobs.modernhealthcare.com
 jobs.monroenews.com
 jobs.montgomeryadvertiser.com
@@ -536198,6 +536465,7 @@ joernal.umsb.ac.id
 joerogan.com
 joersfelder-segel-club.de
 joes.or.jp
+joesaward.wordpress.com
 joeschmick.houserepublicans.wa.gov
 joescott3.com
 joese.journals.ekb.eg
@@ -536575,6 +536843,7 @@ johncurwen.coop
 johncwaugh.com
 johndaufoundation.org
 johndavidson.org
+johndcook.com
 johnderian.com
 johndeweyhighschool.org
 johndoe.nysenate.gov
@@ -538628,6 +538897,7 @@ joshi-spa.jp
 joshibi.ac.jp
 joshibi.net
 joshibi.repo.nii.ac.jp
+joshics.in
 joshigakuin.ed.jp
 joshihospital.in
 joshin-e.ed.jp
@@ -538769,6 +539039,7 @@ jouer.golf
 jouesurerdre.fr
 jouetsu-tk.nein.ed.jp
 jouetsusougi-h.nein.ed.jp
+joufh.com
 joufukuji.net
 jouhe.fr
 jouhoku-hosp.com
@@ -541739,6 +542010,7 @@ jrobio.com
 jroc.jpl.nasa.gov
 jrocket.org
 jrocknews.com
+jrockowitz.com
 jrodev1.lbl.gov
 jroi.org
 jrorangebowl.org
@@ -543581,6 +543853,7 @@ jugendkulturen.de
 jugendkulturservice.de
 jugendliteratur.org
 jugendmarke.de
+jugendmigrationsdienste.de
 jugendmuseum.de
 jugendmusikschule.hamburg.de
 jugendopposition.de
@@ -544299,6 +544572,7 @@ junior.24sata.hr
 junior.cat
 junior.ch
 junior.cronachemaceratesi.it
+junior.fhr.ru
 junior.i-nisshinkan.com
 junior.org.ar
 junior.rozhlas.cz
@@ -549040,6 +549314,7 @@ kalinin-adm.ru
 kalininckoe.ru
 kaliningrad.er.ru
 kaliningrad.kp.ru
+kaliningrad.ldpr.ru
 kaliningrad.msz.gov.pl
 kaliningrad.newpeople.ru
 kaliningrad.plus.rbc.ru
@@ -549238,6 +549513,7 @@ kalmsu.ru
 kalmteatr.ru
 kalmthout.be
 kalmyk.er.ru
+kalmykia.ldpr.ru
 kalmykia.spravedlivo.ru
 kalna.eu
 kalna.katolik.bielsko.pl
@@ -549401,6 +549677,7 @@ kaluga-pokrov.cerkov.ru
 kaluga.aif.ru
 kaluga.er.ru
 kaluga.kp.ru
+kaluga.ldpr.ru
 kaluga.newpeople.ru
 kaluga.reg.ru
 kaluga.ru
@@ -549656,6 +549933,7 @@ kamchatka.aif.ru
 kamchatka.er.ru
 kamchatka.gov.ru
 kamchatka.kp.ru
+kamchatka.ldpr.ru
 kamchatka.newpeople.ru
 kamchatka.omsu.ru
 kamchatka.ru
@@ -551912,6 +552190,7 @@ kareleykmanschool.nl
 kareli.gov.ge
 karelia-zs.ru
 karelia.fi
+karelia.ldpr.ru
 karelia.newpeople.ru
 karelia.news
 karelia.rbc.ru
@@ -551926,6 +552205,7 @@ karelvanzweden.nl
 karen-blixen.dk
 karen-horney-institut.de
 karen.hh.se
+karen.kicnews.org
 karenannquinlanhospice.org
 karendevlieghere.wix.com
 karenga.go.ug
@@ -552497,6 +552777,7 @@ karriere.krh.de
 karriere.niedersachsen.de
 karriere.rhein-zeitung.de
 karriere.sachsen-anhalt.de
+karriere.sachsen.de
 karriere.sn.at
 karriere.vinzenzkrankenhaus.de
 karrieremesse.kit.edu
@@ -554694,6 +554975,7 @@ kazak.chinabroadcast.cn
 kazakcnr.com
 kazakh-tv.kz
 kazakh-zerno.kz
+kazakh.people.com.cn
 kazakhamericanassociation.org
 kazakhembus.com
 kazakhfilmstudios.kz
@@ -555241,6 +555523,7 @@ kbn.co.za
 kbn.com
 kbn.icm.edu.pl
 kbn.ky.gov
+kbn.news
 kbn.university
 kbna975.univision.com
 kbnce.org
@@ -555307,6 +555590,7 @@ kbr-kprf.ru
 kbr.be
 kbr.com
 kbr.id
+kbr.ldpr.ru
 kbr.ru
 kbra.com
 kbrbradio.com
@@ -556078,6 +556362,7 @@ kcpublicschools.org
 kcpw.org
 kcr.ac.in
 kcr.fm
+kcr.ldpr.ru
 kcr.pl
 kcr.sdsu.edu
 kcra.com
@@ -556711,6 +556996,7 @@ keats-shelley-house.org
 keats-shelley.org
 keatscommunitylibrary.org.uk
 keatsmuseum.frl
+keb-automation.com
 keb-de.org
 keb-deutschland.de
 keb-erlangen.de
@@ -557342,6 +557628,7 @@ keinanderesevangelium.de
 keinbockaufnazis.de
 keine-gentechnik.de
 keinedelikatessen.at
+keinefaschistenindieparlamente.de
 keinet.com
 keinraumderafd.info
 keinrembrandt.de
@@ -560258,6 +560545,7 @@ kevinmcsports.com
 kevinmd.com
 kevinmullin.house.gov
 kevinparker.houserepublicans.wa.gov
+kevinquillen.com
 kevinsabet.com
 kevinspocket.com
 kevinw.engage.mountainview.gov
@@ -561618,6 +561906,7 @@ khabarnama.net
 khabarnonstop.com
 khabaronline.ir
 khabarovsk.er.ru
+khabarovsk.ldpr.ru
 khabarovsk.md
 khabarovsk.newpeople.ru
 khabarovsk.ru.emb-japan.go.jp
@@ -561691,6 +561980,7 @@ khajuraup.natore.gov.bd
 khak.com
 khakas.er.ru
 khakaschiry.ru
+khakasia.ldpr.ru
 khakassia.newpeople.ru
 khakassia.spravedlivo.ru
 khakasskaya-eparchy.ru
@@ -562018,6 +562308,7 @@ kherson-news.net
 kherson-news.ru
 kherson-rada.gov.ua
 kherson.archives.gov.ua
+kherson.ldpr.ru
 kherson.life
 kherson.net.ua
 kherson.oblast.gov.ua
@@ -562790,6 +563081,7 @@ kibprimary.leics.sch.uk
 kibrisdiyalogtv.com
 kibrisgazetesi.com
 kibrisgenctv.com
+kibrisgercek.com
 kibrishaberci.com
 kibrismanset.com
 kibrisnehaber.com
@@ -564060,6 +564352,7 @@ kimihiapreschool.co.nz
 kimiidera-park.com
 kimiidera.com
 kimika.philippinechem.org
+kimiko-festival.de
 kimililiboys.ac.ke
 kimin.cnems.kr
 kimini.online
@@ -564259,6 +564552,7 @@ kinder-jemens-ev.com
 kinder-jugendhilfe.de
 kinder-komponieren.de
 kinder-radiologie.org
+kinder-und-jugendbeauftragter.sachsen-anhalt.de
 kinder-undjugendarzt.de
 kinder-zukunft.ch
 kinder.aoyama.ed.jp
@@ -566799,6 +567093,7 @@ kirov.aif.ru
 kirov.bezformata.com
 kirov.er.ru
 kirov.kp.ru
+kirov.ldpr.ru
 kirov.mkala.ru
 kirov.newpeople.ru
 kirov.online
@@ -570701,6 +570996,7 @@ kmfa.gov.tw
 kmfa.org
 kmfc.com
 kmfdeus.rs
+kmfdm.net
 kmfile.rrc.texas.gov
 kmflyingtiger.com
 kmfm.co.uk
@@ -572095,6 +572391,7 @@ knowledge.e.southern.edu
 knowledge.energyinst.org
 knowledge.hket.com
 knowledge.insead.edu
+knowledge.kmt.org.tw
 knowledge.luskin.ucla.edu
 knowledge.nyserda.ny.gov
 knowledge.pepfar.state.gov
@@ -572429,6 +572726,7 @@ knwwxdeclh7uliqx.blog.old.engage.mountainview.gov
 knwwxdeclh7uliqx.deathshop.php.old.engage.mountainview.gov
 knwwxdeclh7uliqx.deathshophold.engage.mountainview.gov
 knwwxdeclh7uliqx.old.engage.mountainview.gov
+knx.org
 knx1070.radio.com
 knxt.tv
 knyagininovskiylyceum.org.ua
@@ -574930,6 +575228,7 @@ kompetenznetz-ahf.de
 kompetenznetz-vorhofflimmern.de
 kompetenzz.de
 kompetenzzentrum-hanf.org
+kompetenzzentrum-nk.de
 kompetenzzentrum-wasser-hessen.de
 kompetif.com
 kompetisi.brin.go.id
@@ -575546,6 +575845,7 @@ kontekstyspoleczne.umcs.lublin.pl
 konten.co.id
 kontenjateng.com
 kontenjatim.com
+kontext-pressedienst.red
 kontext-tv.de
 kontextverlag.de
 kontextwochenzeitung.de
@@ -576236,7 +576536,9 @@ korean.cntv.cn
 korean.cri.cn
 korean.go.kr
 korean.jeonnam.go.kr
+korean.people.com.cn
 korean.ruvr.ru
+korean.shanghai.gov.cn
 korean.translate.nyc.gov
 korean.visitkorea.or.kr
 korean.visitseoul.net
@@ -577205,6 +577507,7 @@ kostroma.aif.ru
 kostroma.avo.ru
 kostroma.er.ru
 kostroma.kp.ru
+kostroma.ldpr.ru
 kostroma.mk.ru
 kostroma.newpeople.ru
 kostroma.ru
@@ -577301,6 +577604,7 @@ kotake-kouminkan.no-blog.jp
 kotakecreate.com
 kotakediri.go.id
 kotakgame.com
+kotakinabalu.china-consulate.gov.cn
 kotakinabalu.my.emb-japan.go.jp
 kotaku.co.id
 kotaku.co.uk
@@ -578554,6 +578858,7 @@ kpyk.com
 kpyn.net
 kpz.nl
 kpzafm.com
+kpzg.people.com.cn
 kpzk.pan.pl
 kpzpn.pl
 kpzss.nl
@@ -579202,6 +579507,7 @@ krasnoyarsk-gorsovet.ru
 krasnoyarsk.dk.ru
 krasnoyarsk.er.ru
 krasnoyarsk.kray.ru
+krasnoyarsk.ldpr.ru
 krasnoyarsk.mts.ru
 krasnoyarsk.newpeople.ru
 krasnoyarsk.rfn.ru
@@ -583239,6 +583545,7 @@ kuchikita-e.hiroshima-c.ed.jp
 kuchinarai-municipality.go.th
 kuchindacollege.in
 kuchindacollege.org
+kuching.china-consulate.gov.cn
 kuchingcatholic.org.my
 kuchinoerabujima.com
 kuchipattiup.shariatpur.gov.bd
@@ -583961,6 +584268,7 @@ kulturenshus.com
 kulturerbe-eifel-mosel.de
 kulturerbe-mv.de
 kulturerbebayern.de
+kulturetage.de
 kulturfabrik-kassel.de
 kulturfabrik-meda.de
 kulturfabrik.ch
@@ -583993,6 +584301,7 @@ kulturhaus-berlstedt.de
 kulturhaus-bitterfeld-wolfen.de
 kulturhaus-boehlen.de
 kulturhaus-caserne.de
+kulturhaus-eidelstedt.de
 kulturhaus-fischer.de
 kulturhaus-frankfurt.de
 kulturhaus-freital.de
@@ -584137,6 +584446,7 @@ kultursjukhuset.se
 kulturskolanraketen.se
 kulturskoleradet.no
 kulturskoleradet.se
+kultursommer-oldenburg.de
 kulturspeicher.de
 kulturspycher.ch
 kulturstaatsminister.de
@@ -584182,6 +584492,7 @@ kulturvereinigung.com
 kulturverlag-kadmos.de
 kulturvern.no
 kulturvernetzung.at
+kulturviertel.com
 kulturviertel.deggendorf.de
 kulturvillan.ax
 kulturvision-salzkammergut.at
@@ -585341,6 +585652,7 @@ kurgan-city.ru
 kurgan-mechet.ru
 kurgan-mosque.ru
 kurgan.er.ru
+kurgan.ldpr.ru
 kurgan.newpeople.ru
 kurgan.reg.ru
 kurgan.ru
@@ -585589,6 +585901,7 @@ kursk.com
 kursk.er.ru
 kursk.kinoafisha.info
 kursk.kp.ru
+kursk.ldpr.ru
 kursk.newpeople.ru
 kursk.reg.ru
 kursk.rusplt.ru
@@ -589018,6 +589331,7 @@ laatmijgaan.nl
 laatsch.bangordailynews.com
 laatzen.de
 laatzen.krh.de
+laatzen.news
 laautenticadefensa.net
 laavenbarnehage.no
 laaventuradelahistoria.es
@@ -589366,6 +589680,7 @@ laboequiteclimat.ca
 labofoudre.com
 labogabon.net
 labogonnhs.webs.com
+labogue.info
 laboheme.moscluster.com
 labohope.edu.ml
 laboissiere-en-thelle.fr
@@ -589526,6 +589841,7 @@ laborpachmann.de
 laborpains.org
 laborpakistan.org
 laborparty.kr
+laborparty.tw
 laborplus.co.kr
 laborportal.iwd.iowa.gov
 laborpraxis.de
@@ -591468,6 +591784,7 @@ lagazzettasiracusana.it
 lagazzettatorinese.it
 lagazzettatrapanese.it
 lagazzettaweb.it
+lagb-onlineanzeige.sachsen-anhalt.de
 lagb.org.uk
 lagb.sachsen-anhalt.de
 lagcc.cuny.edu
@@ -591971,6 +592288,7 @@ lahistory.org
 lahitapiola.fi
 lahitieto.fi
 lahiton.com
+lahj-gov.com
 lahj-gov.org
 lahjnews.net
 lahn-dill-kliniken.de
@@ -592007,6 +592325,7 @@ lahoradigital.com
 lahoranacional.gob.mx
 lahoraverde.com
 lahorcajada.org
+lahorde.info
 lahore-mc.punjab.gov.pk
 lahore-rheumatology.com
 lahore.comsats.edu.pk
@@ -592517,6 +592836,7 @@ lakedeltonwi.gov
 lakedemocrats.com
 lakedems.com
 lakedistrict.gov.uk
+lakedrops.com
 lakeellenbaptist.org
 lakeelmo.gov
 lakeelmo.org
@@ -593790,6 +594110,7 @@ lamilesse.fr
 lamim.mg.gov.br
 laminarresearch.com
 laminebleue.com
+lamington.wordpress.com
 lamingtonpcusa.org
 laminoterie.ch
 lamintang.org
@@ -595242,6 +595563,7 @@ landwen.de
 landwirt.com
 landwirtschaft-mv.de
 landwirtschaft.hessen.de
+landwirtschaft.sachsen.de
 landwirtschaft.steiermark.at
 landwirtschaftskammer.de
 landwirtschaftskammern.de
@@ -598535,6 +598857,7 @@ laszczow.zamojskolubaczowska.pl
 laszki.itl.pl
 laszlogyulagimnazium.hu
 lasztonya.hu
+lat.bb.lv
 lat.egemen.kz
 lat.fpac.usda.gov
 lat.lt
@@ -605433,6 +605756,7 @@ lehre.de
 lehren.com
 lehrensteinsfeld.de
 lehrer-news.de
+lehrer-werden-in-sachsen.de
 lehrerfortbildung-bw.de
 lehrerhaus-friemersheim.de
 lehrerservice.at
@@ -605442,6 +605766,7 @@ lehrkraefteakademie.hessen.de
 lehrlingshaus-eidmatt.ch
 lehrte.de
 lehrte.krh.de
+lehrte.news
 lehs.org.uk
 leht.com
 leht.postimees.ee
@@ -606477,6 +606802,7 @@ lenart.si
 lenartov.sk
 lenartovce.sk
 lenasia-times.co.za
+lenastoehrfaktor.de
 lenatheplug.com
 lenational.org
 lenau.hu
@@ -606708,6 +607034,7 @@ lenqueteur-niger.com
 lenra.zp.ua
 lenrada.kharkov.ua
 lenreactiv.ru
+lenregion.ldpr.ru
 lenreynoldstrust.co.nz
 lens-stage.test.uscourts.gov
 lens-test.test.uscourts.gov
@@ -607840,6 +608167,7 @@ lesaudois.free.fr
 lesauthieux.evreuxportesdenormandie.fr
 lesauthieuxsurcalonne.fr
 lesauthieuxsurleportsaintouen.fr
+lesautrespossibles.fr
 lesauvage.org
 lesauvergnats.com
 lesauxiliairesdesaveugles.asso.fr
@@ -611078,6 +611406,7 @@ liancourt-fosse-fr.webnode.fr
 liancourt-saint-pierre.fr
 liandu.gov.cn
 lianga.gov.ph
+lianghui.people.com.cn
 liangjiang.gov.cn
 liangqing.gov.cn
 liangshan.gov.cn
@@ -615790,6 +616119,7 @@ lightsinthecity.be
 lightsoflibertytheater.com
 lightsource.ca
 lightsourcebp.com
+lightsoutblog.com
 lightspeedmagazine.com
 lightsquare.org
 lightstalkers.org
@@ -618541,6 +618871,7 @@ liperinseurakunta.fi
 lipetsk.er.ru
 lipetsk.izbirkom.ru
 lipetsk.kp.ru
+lipetsk.ldpr.ru
 lipetsk.newpeople.ru
 lipetsk.ru
 lipetsk.rusplt.ru
@@ -620255,6 +620586,7 @@ liusmed.com
 liutenska-rada.gov.ua
 liuteriadebonis.com
 liuteronai.lt
+liuyan.people.com.cn
 liuyang.gov.cn
 liuyangbwg.com
 liuyemen.com
@@ -620516,6 +620848,7 @@ livehelp.wv.gov
 livehillspankojyo.com
 livehindustan.com
 livehindustansamachar.com
+livehod.com
 liveincostarica.com
 liveindia.live
 liveindia.tv
@@ -621364,6 +621697,7 @@ lkdsb.net
 lkee.de
 lkes.mlc.edu.tw
 lkes.ntpc.edu.tw
+lkfl.portal.nalog.gov.by
 lkfound.org
 lkg-hof.de
 lkgi.de
@@ -622285,6 +622619,7 @@ ln.edu.hk
 ln.gov.ao
 ln.gov.cn
 ln.news.cn
+ln.people.com.cn
 ln.wikibooks.org
 ln.wikipedia.org
 ln.wiktionary.org
@@ -625397,6 +625732,7 @@ longgroveil.gov
 longhai.gov.cn
 longham.org.uk
 longhamparishcouncil.gov.uk
+longhaulmag.com
 longhill.brighton-hove.sch.uk
 longhill.org.uk
 longhillnj.gov
@@ -626546,6 +626882,7 @@ lostaszic.pl
 lostat.no
 lostboys-studios.com
 lostboysmusical.com
+lostcarpark.com
 lostcatsbrighton.org.uk
 lostcitymuseum.org
 lostcoastoutpost.com
@@ -629379,6 +629716,7 @@ lsg2.nlm.nih.gov
 lsg3.nlm.nih.gov
 lsgalilei.org
 lsgalileipz.edu.it
+lsgbayern.de
 lsgerbsloeh.de
 lsgh.edu.ph
 lsgi.eu
@@ -631184,6 +631522,7 @@ luganolac.ch
 luganorebels.ch
 luganoregion.com
 lugansk.kp.ru
+lugansk.ldpr.ru
 luganskua.com
 lugaradudas.org
 lugarcomum.com
@@ -636012,6 +636351,7 @@ ma.acl.gov
 ma.amalia.manhi.org.il
 ma.ambafrance.org
 ma.beersheva.biz
+ma.china-embassy.gov.cn
 ma.consulfrance.org
 ma.ecsdl.org
 ma.edit.usembassy.gov
@@ -636780,6 +637120,7 @@ machinegames.com
 machinelearning.fnal.gov
 machinelearning.ru
 machinelearningmastery.com
+machinemetrics.com
 machineproject.com
 machinery-market.co.uk
 machinery.co.uk
@@ -638436,6 +638777,7 @@ magadan-eparchy.ru
 magadan.er.ru
 magadan.gov.ru
 magadan.kp.ru
+magadan.ldpr.ru
 magadan.newpeople.ru
 magadan.reg.ru
 magadan.ru
@@ -638561,6 +638903,7 @@ magazin.pluska.sk
 magazin.querdenker.de
 magazin.reisemax.de
 magazin.spiegel.de
+magazin.tu-braunschweig.de
 magazin.uni-leipzig.de
 magazin.vhs.or.at
 magazin24.se
@@ -638933,6 +639276,7 @@ maghrebemergent.com
 maghrebemergent.net
 maghrebemergent.news
 maghrebleaks.com
+maghrebmaritime.com
 maghrebnaute.com
 maghrebreview.com
 maghull-tc.gov.uk
@@ -648241,6 +648585,7 @@ mandaukaserne.de
 mandaup.dhaka.gov.bd
 mandava.ac.in
 mandawacollege.org
+mandclu.com
 manddsobhann.org
 mandegaralborz.sch.ir
 mandegardaily.com
@@ -649064,6 +649409,7 @@ manokwarikab.go.id
 manola.org
 manoli.org
 manolofortich.com.ph
+manomama.de
 manomet.org
 manometcurrent.com
 manomio.com
@@ -651317,6 +651663,7 @@ mareatlantica.org
 mareauauxpres.com
 mareb-gov.net
 marebpress.net
+marebtoday.net
 marecentre.nl
 marechalcandidorondon.atende.net
 marechaldeodoro.al.gov.br
@@ -651941,6 +652288,7 @@ marib-gov.org
 marib-gov.ye
 maribe.ca
 mariblock.com
+maribnews.net
 maribo-gym.dk
 maribobk.dk
 maribodomkirke.dk
@@ -652038,6 +652386,7 @@ mariehamnsmuseet.hembygd.fi
 mariehoejsogn.dk
 mariekall.scout.se
 mariel.fss.ru
+mariel.ldpr.ru
 marielaurencin.jp
 mariellaromano.it
 marielouisegardens.org.uk
@@ -652402,6 +652751,7 @@ marine.usgs.gov
 marine.weather.gov
 marineacademy.edu.pk
 marineacademy.org.uk
+marineandmaritime.com
 marineandports.bm
 marineanimalrescue.org
 marineband.marines.mil
@@ -652410,6 +652760,7 @@ marinebio.pknu.ac.kr
 marinebiology.uw.edu
 marinebusiness.com.au
 marinebusinessnews.com.au
+marinebusinessworld.com
 marinecadastre.chs.coast.noaa.gov
 marinecadastre.chs.qa.coast.noaa.gov
 marinecadastre.dev.coast.noaa.gov
@@ -652576,6 +652927,7 @@ marintransit.gov
 marinusyohanes.org
 marinvent.com
 marinwater.org
+mario-barth.de
 mario62.wixsite.com
 marioadolfo.com
 mariobadescu.com
@@ -652821,6 +653173,7 @@ maritim.go.id
 maritima.fr
 maritima.info
 maritimafm.blogspot.com.ar
+maritimafrica.com
 maritiman.se
 maritimbarcelona.org
 maritime-erlebniswelt.de
@@ -652847,6 +653200,7 @@ maritimeacademytrust.org
 maritimeanchor.ca
 maritimeaquarium.org
 maritimeathletics.com
+maritimebell.com
 maritimeberck.aphp.fr
 maritimebergen.no
 maritimeblue.org
@@ -652869,6 +653223,7 @@ maritimeindustries.org
 maritimejournal.com
 maritimelaunch.com
 maritimelegalaid.com
+maritimemag.com
 maritimemodernquiltguild.ca
 maritimemuseum.co.nz
 maritimemuseum.com.au
@@ -652877,6 +653232,7 @@ maritimemuseum.is
 maritimemuseum.novascotia.ca
 maritimemuseum.org
 maritimemusicandtraditionsociety.org
+maritimenews.ma
 maritimenz.govt.nz
 maritimepolice.kr
 maritimeprofessional.com
@@ -652936,6 +653292,7 @@ mark-magazine.com
 mark-oconnell.com
 mark-pc.gov.uk
 mark-twain-schule.de
+mark.ie
 mark.se
 mark16.sib.swiss
 mark4sun.jpl.nasa.gov
@@ -653531,6 +653888,7 @@ marktoberdorf.de
 marktoffingen.de
 marktplatz-deutschland.gov.de
 marktplatz.bild.de
+marktplatz.sachsen-anhalt.de
 marktplatz.zeit.de
 marktrail.fws.gov
 marktredwitz.de
@@ -655061,6 +655419,7 @@ marxist.ca
 marxist.com
 marxist.pk
 marxist.se
+marxist.tw
 marxista.cat
 marxiste.be
 marxiste.qc.ca
@@ -655092,6 +655451,7 @@ maryannochota.com
 marybakereddylibrary.org
 marybaldwin.edu
 marybaldwinathletics.com
+marybarbera.com
 marybassett.co.uk
 marybeve.se
 marybird.org
@@ -657132,6 +657492,7 @@ maths.warwick.ac.uk
 maths.whu.edu.cn
 maths.york.ac.uk
 mathsamodeler.ujf-grenoble.fr
+mathscholar.org
 mathsci.info
 mathscience.kiau.ac.ir
 mathscifound.org
@@ -657154,6 +657515,7 @@ mathuradeviitm.com
 mathureshpurup.satkhira.gov.bd
 mathurin.com
 mathurpanchayat.lsgkerala.gov.in
+mathvoices.ams.org
 mati.gov.ph
 mati.ru
 matiaburjcollege.org
@@ -657582,6 +657944,7 @@ mattawan.ca
 mattawanmi.com
 mattawanmi.org
 mattawanschools.org
+mattbaker.blog
 mattboehnke.houserepublicans.wa.gov
 mattburgess.co
 mattcalvert.com.au
@@ -663987,7 +664350,6 @@ media.sosmt.gov
 media.sportspro.com
 media.srbija.gov.rs
 media.ssh.fr.cloud.gov
-media.stellantis.com
 media.streamingvideo.extglb.tn.gov
 media.streamingvideo.tn.gov
 media.subaru.com
@@ -665311,6 +665673,7 @@ medienschule-hamburg-wandsbek.de
 medienscout.info
 medienscouts-nrw.de
 medienscouts.rlp.de
+medienservice.sachsen.de
 mediente.com
 medienundrecht24.de
 medienundzeit.at
@@ -670713,6 +671076,7 @@ metadataservice-ui.dev.arm.gov
 metadataservice-ui.stg.arm.gov
 metadataservice-ui.svcs.arm.gov
 metadot.vigoco.k12.in.us
+metadrop.net
 metafetish.com
 metafilm.dk
 metafilms.ca
@@ -675486,6 +675850,7 @@ mid-murray.sa.gov.au
 mid-norway.no
 mid-pen.org
 mid-southlcms.com
+mid.apsny.land
 mid.gospmr.org
 mid.gov.mg
 mid.journals.ekb.eg
@@ -679392,6 +679757,7 @@ mineralien-welt.de
 mineralienmuseum-teis.it
 mineraljournal.org.ua
 minerallake.com
+minerallawblog.com
 mineralmountains.utah.gov
 mineralmuseum.gr
 mineralmuseum.org
@@ -679744,6 +680110,7 @@ mining-ic.com
 mining-journal.com
 mining-landscapes.org
 mining-media.ru
+mining-outlook.com
 mining-report.de
 mining-science.ru
 mining-technology.com
@@ -683345,6 +683712,7 @@ mj.shueisha.co.jp
 mj.tbzmed.ac.ir
 mj06official.com
 mj1787.com
+mj551.taiwangogo.tw
 mja.com.au
 mja.dk
 mjab.journals.ekb.eg
@@ -687181,6 +687549,7 @@ moderncompetition.ru
 modernconservationist.com
 moderncpt.com
 modernday.org
+moderndenken.de
 moderndenken.sachsen-anhalt.de
 moderndiplomacy.eu
 moderndogmagazine.com
@@ -687267,6 +687636,7 @@ modernreaders.com
 modernrecordings.de
 modernreformation.org
 modernrestaurantmanagement.com
+modernretail.co.uk
 modernretina.com
 modernrock987.com
 modernsalon.com
@@ -689746,6 +690116,7 @@ mondadorieducation.it
 mondadorigroup.com
 mondafest.net
 mondafrique.com
+mondafutura.org
 mondai.sc.gov.br
 mondaino.com
 mondalehs.co.za
@@ -690146,6 +690517,7 @@ mongodb.usajobs.gov
 mongohto.vanino.org
 mongol.cctv.com
 mongol.cri.cn
+mongol.people.com.cn
 mongolartgallery.mn
 mongolaspiration.edu.mn
 mongolbank.mn
@@ -694417,6 +694789,7 @@ moscow.dni.ru
 moscow.embassy.mn
 moscow.embassy.qa
 moscow.er.ru
+moscow.ldpr.ru
 moscow.mchs.gov.ru
 moscow.mfa.ee
 moscow.mfa.gov.rs
@@ -694663,6 +695036,7 @@ mosoy.org
 mosp.gba.gov.ar
 mosparks.ru
 mospat.ru
+mospatusa.com
 mospi.gov.in
 mospi.nic.in
 mospodvorie.ru
@@ -694718,6 +695092,7 @@ mosr.sk
 mosreg.newpeople.ru
 mosreg.ru
 mosregion.info
+mosregion.ldpr.ru
 mosregtoday.ru
 moss-avis.no
 moss-citistatsmart.baltimorecity.gov
@@ -695157,6 +695532,7 @@ motional.com
 motionbank.org
 motionbeweegcollege.nl
 motionblur.com
+motioncontroltips.com
 motiondesign.school
 motionera.stockholm
 motionmiracles.com
@@ -695530,6 +695906,7 @@ motorsports.porsche.com
 motorsportshalloffame.com
 motorsportsnews.net
 motorsportsnewswire.com
+motorsportstribune.com
 motorsportswire-eu.usatoday.com
 motorsportswire.usatoday.com
 motorsportuk.org
@@ -705096,6 +705473,7 @@ murmansk.aif.ru
 murmansk.er.ru
 murmansk.gov.ru
 murmansk.kp.ru
+murmansk.ldpr.ru
 murmansk.mk.ru
 murmansk.newpeople.ru
 murmansk.plus.rbc.ru
@@ -713491,6 +713869,7 @@ my.casperwy.gov
 my.catawbacountync.gov
 my.chat.mymilitary.health.mil
 my.chattanooga.gov
+my.china-embassy.gov.cn
 my.china-embassy.org
 my.christchurchcitylibraries.com
 my.cityofplattsburgh-ny.gov
@@ -713930,6 +714309,7 @@ myanmar.um.dk
 myanmar.un.org
 myanmarbsb.org
 myanmarembvienna.at
+myanmargazette.com
 myanmargazette.net
 myanmargov.mm
 myanmarinternationaltv.com
@@ -730675,6 +731055,7 @@ netzwerk-ebd.de
 netzwerk-energiewende-jetzt.de
 netzwerk-erinnerungundzukunft.de
 netzwerk-esn.de
+netzwerk-friedenssteuer.de
 netzwerk-gruene-bibliothek.de
 netzwerk-haltung.org
 netzwerk-homoeopathie.eu
@@ -733132,6 +733513,7 @@ newktra.org
 newkuban.ru
 newlaborforum.cuny.edu
 newlaborforum.org
+newlaborpress.org
 newlaighkirk.com
 newlaithes.co.uk
 newlaithes.com
@@ -734069,6 +734451,7 @@ news.brunei.fm
 news.brusho.io
 news.bryant.edu
 news.bsi.ac.id
+news.buaa.edu.cn
 news.budderfly.com
 news.buxartopnews.com
 news.bvf.ru
@@ -740432,6 +740815,7 @@ nicholspointps.com
 nicholsschool.org
 nichq.org
 nichs.org.uk
+nicht-wegschieben.de
 nicic.gov
 nicie.org
 nicinskoe.ru
@@ -742169,6 +742553,7 @@ nikozi.ge
 nikpravda.com.ua
 nikpuppetteatr.org
 nikrailup.tangail.gov.bd
+nikro.me
 niks.larc.nasa.gov
 niks.nasa.gov
 niksar.bel.tr
@@ -745886,6 +746271,7 @@ nnov.dixinews.ru
 nnov.er.ru
 nnov.hse.ru
 nnov.kp.ru
+nnov.ldpr.ru
 nnov.newpeople.ru
 nnov.org
 nnovcons.ru
@@ -746876,6 +747262,7 @@ noisepublishing.com
 noisetaskforce.pittsburghpa.gov
 noisey.vice.com
 noisiel-agglo-pvm.opendata.arcgis.com
+noisio.de
 noisseville.fr
 noistatus.deq.utah.gov
 noistranieri.it
@@ -746973,6 +747360,7 @@ nokomispl.org
 nokomisweb.com
 nokomiswi.gov
 nokonoshima-museum.or.jp
+nokorwatnews.com
 nokoslo.no
 noks.azk.gov.rs
 noks.dualnok.gov.rs
@@ -748238,6 +748626,7 @@ nordwestmecklenburg.bsw-m-v.de
 nordwestmecklenburg.de
 nordwestuckermark.de
 nordwincollege.nl
+nordwind-festival.de
 nore-og-uvdal.kommune.no
 noreast.com
 noreasverige.se
@@ -748247,6 +748636,7 @@ nored.no
 noredstudies.org
 noref.no
 norefjell.com
+noreiko.com
 noremarsh.wilts.sch.uk
 noremslegat.no
 norenkai.net
@@ -750021,6 +750411,7 @@ northsealink.com
 northsealteam.be
 northseaport.com
 northseaportal.eu
+northsearegion.eu
 northseattle.edu
 northseattleprogressives.org
 northsfvtoday.com
@@ -753091,6 +753482,7 @@ novgazeta.by
 novgorod-22.cerkov.ru
 novgorod-tv.ru
 novgorod.er.ru
+novgorod.ldpr.ru
 novgorod.newpeople.ru
 novgorod.rfn.ru
 novgorodka.rada.org.ua
@@ -753395,6 +753787,7 @@ novoshakhtinsk.org
 novosheshminsk.tatarstan.ru
 novoshishminsk.ru
 novosibirsk.er.ru
+novosibirsk.ldpr.ru
 novosibirsk.newpeople.ru
 novosibirsk.ru
 novosibirsk.rusplt.ru
@@ -753948,6 +754341,7 @@ np.rs.ba
 np.scout.se
 np.usembassy.gov
 np107.arsnet.usda.gov
+np123.org
 np2.cloud.navy.mil
 np2.opm.gov
 np2c.edu.hk
@@ -754134,6 +754528,7 @@ npexpresso.com.br
 npf.gov.ng
 npf.no
 npf.or.jp
+npf.org.tw
 npfarah.in
 npfc.int
 npfc.uscg.mil
@@ -758998,6 +759393,7 @@ nvic.nl
 nvic.org
 nvidentity.nv.gov
 nvidentitytst.nv.gov
+nvidia.cn
 nvidia.com
 nvidianews.nvidia.com
 nvigate.gov
@@ -759739,6 +760135,7 @@ nwzg.de
 nwzonline.de
 nx.gov.cn
 nx.news.cn
+nx.people.com.cn
 nx.sdcc.bnl.gov
 nx.xinhuanet.com
 nx1.com.br
@@ -770549,6 +770946,7 @@ ogbourne-st-george.wilts.sch.uk
 ogbournestgeorge.org.uk
 ogburnonlineschool.com
 ogbus.ru
+ogc-api.geodatenportal.sachsen-anhalt.de
 ogc-docs.commerce.alaska.gov
 ogc.altess.army.mil
 ogc.commerce.gov
@@ -776072,6 +776470,7 @@ omegadeltasigma.com
 omegaeuropeanmasters.com
 omegaforensic.com
 omegagroup.cz
+omegalive.com.cy
 omegalpha.zizioulas.org
 omegamart.com
 omegamedias.info
@@ -776573,6 +776972,7 @@ omsk.aif.ru
 omsk.dixinews.ru
 omsk.er.ru
 omsk.kp.ru
+omsk.ldpr.ru
 omsk.mk.ru
 omsk.newpeople.ru
 omsk.plus.rbc.ru
@@ -779887,6 +780287,7 @@ opencrypto.org
 opencsp.sandia.gov
 openculture.com
 opencuracao.com
+opencv.org
 opendap-dev.cr.usgs.gov
 opendap.co-ops.nos.noaa.gov
 opendap.cr.usgs.gov
@@ -780561,6 +780962,7 @@ opensourcepharma.net
 opensourcerover.jpl.nasa.gov
 opensourcesanjose.org
 opensourceshakespeare.org
+opensourceweek.eu
 opensourcewerken.nl
 openspace.hawaiicounty.gov
 openspace.mit.edu
@@ -783185,6 +783587,7 @@ orel-region.ru
 orel.cz
 orel.er.ru
 orel.kp.ru
+orel.ldpr.ru
 orel.newpeople.ru
 orel.rusplt.ru
 orelap-admin.oha.oregon.gov
@@ -783565,6 +783968,7 @@ organisation.uni-mainz.de
 organisation.univ-pau.fr
 organiser.org
 organiseyourtemple.com
+organisiert-euch.de
 organistforeningen.dk
 organistsreview.com
 organizacija.fov.uni-mb.si
@@ -784946,6 +785350,7 @@ orthocarolinaresearch.org
 orthocasereports.com
 orthocenterofnj.com
 orthocentervb.com
+orthochristian.com
 orthodb.org
 orthodonticproductsonline.com
 orthodontics-endodontics.imedpub.com
@@ -785043,6 +785448,7 @@ orthodoxy.ch
 orthodoxy.hk
 orthodoxy.lt
 orthodoxy.wanex.net
+orthodoxyindialogue.com
 orthofeet.com
 orthofocos.org
 orthofootankle.com
@@ -787163,6 +787569,7 @@ ostblog.hypotheses.org
 ostbv.de
 ostc.marines.mil
 ostdeutscheallgemeine.com
+ostdeutscheswirtschaftsforum.de
 ostds.floridadep.gov
 ostds.miamidade.gov
 oste-grundschule.de
@@ -790043,6 +790450,7 @@ ourinhos.sp.gov.br
 ourinhos.unesp.br
 ourinhosnoticias.com.br
 ourish.com
+ourisland.pts.org.tw
 ourj.uoregon.edu
 ourjerusalem.com
 ourjesta.com
@@ -792434,7 +792842,9 @@ ozgon-fc.kg
 ozgrav.org
 ozgunkocaeli.com.tr
 ozgur-gundem.com
+ozgurder.org
 ozgurdersim.com
+ozgurgazetekibris.com
 ozgurkocaeli.com.tr
 ozgurlukcudemokrasi.com
 ozgurlukgucleri.org
@@ -800550,6 +800960,7 @@ paris-idf.fff.fr
 paris-iea.fr
 paris-international.blogs.la-croix.com
 paris-lavillette.archi.fr
+paris-luttes.info
 paris-malaquais.archi.fr
 paris-match.ch
 paris-move.com
@@ -803875,6 +804286,7 @@ partirewmi.com
 partisaani.com
 partisadi.net
 partisanhack.people.msnbc.com
+partisanmagazine.org
 partiscollege.com
 partisocialiste.tn
 partisocialiste92.fr
@@ -804110,6 +804522,7 @@ partuspress.com
 partutovice.cz
 party-san.de
 party.coop
+party.moi.gov.tw
 party.pl
 party105.com
 partyadela.ru
@@ -805746,6 +806159,7 @@ pattec.au.int
 patten.edu
 patten.lib.me.us
 pattensen.de
+pattensen.news
 pattenserbad.de
 patterdale-pc.gov.uk
 patterdale-pc.org.uk
@@ -809006,6 +809420,7 @@ pdpermits.sandiego.gov
 pdpgb.org.uk
 pdphftp.phila.gov
 pdpinfo.net
+pdplaban.org.ph
 pdplaban.ph
 pdpmcc.co.in
 pdpnigeria.org
@@ -809940,6 +810355,7 @@ pediatrics.stanford.edu
 pediatrics.vumc.org
 pediatricsciences.com
 pediatricsgenetics.com
+pediatricsnationwide.org
 pediatricspecialtyclinics.hhs.mt.gov
 pediatricsresearchjournal.com
 pediatrictraumasociety.org
@@ -810840,6 +811256,7 @@ penandbrush.org
 penandpencil.org
 penanews.id
 penanews.net
+penang.china-consulate.gov.cn
 penang.chinapress.com.my
 penang.gov.my
 penang.my
@@ -811074,6 +811491,7 @@ penguinrandomhouse.de
 penguinrandomhouseaudio.com
 penguinrandomhousegrupoeditorial.com
 pengurusan.istananegara.gov.my
+pengutronix.de
 pengxi.gov.cn
 pengyang.gov.cn
 pengze.gov.cn
@@ -811674,6 +812092,7 @@ penza-radiozavod.ru
 penza.aif.ru
 penza.er.ru
 penza.kp.ru
+penza.ldpr.ru
 penza.newpeople.ru
 penza.press
 penza.regreestr.ru
@@ -815689,6 +816108,7 @@ pflaster14.weinstadt.info
 pflasterpass.de
 pflege-mv.de
 pflege.de
+pflege.sachsen-anhalt.de
 pflegeakademie-papenburg.de
 pflegeakademie-ruh.de
 pflegeberufe-weserbergland.de
@@ -819470,6 +819890,7 @@ pic.gov
 pic.hud.gov
 pic.lafayettela.gov
 pic.nypl.org
+pic.people.com.cn
 pic.sagepub.com
 pic01.madisoncounty.in.gov
 pica.army.mil
@@ -822326,6 +822747,7 @@ pitajanuutiset.fi
 pitambara.org
 pitambracollegepaota.com
 pitandbalconytheatre.com
+pitandquarry.com
 pitane.blue
 pitanga.pr.gov.br
 pitanglican.org
@@ -825380,6 +825802,7 @@ plcbplus.pa.gov
 plchov.cz
 plchovice.cz
 plcmc.org.sg
+plcnext-community.net
 plcntu.org
 plco.cancer.gov
 plcschools.org
@@ -831309,6 +831732,7 @@ polizei.steiermark.gv.at
 polizei.sz.ch
 polizei.thueringen.de
 polizeiakademie.niedersachsen.de
+polizeifuerdich.de
 polizeimuseum-stuttgart.de
 polizeimuseum.ch
 polizeimuseum.hamburg
@@ -831973,6 +832397,7 @@ polyclinique-saint-laurent.fr
 polycrunch.games
 polycultural.org
 polydor.co.uk
+polyester-klub.de
 polyforumsiqueiros.com
 polygamia.pl
 polygeist.scripts.mit.edu
@@ -835680,6 +836105,7 @@ portlandmuseumofmodernart.com
 portlandnews.net
 portlandnorthps.vic.edu.au
 portlandobserver.com
+portlandobserver.com.au
 portlandoic.org
 portlandoldies.com
 portlandontario.com
@@ -836083,6 +836509,7 @@ portuguese-american-journal.com
 portuguese.cri.cn
 portuguese.news.cn
 portuguese.people.com.cn
+portuguese.shanghai.gov.cn
 portuguese.xinhuanet.com
 portugueseinmanitoba.com
 portuguesejournalofdermatology.com
@@ -836217,6 +836644,7 @@ poshargatiup.gopalganj.gov.bd
 poshproperty.dailymail.co.uk
 poshstar.lt
 poshyvailo-potters.gov.ua
+posibleegin.ehbildu.eus
 posicuarta.org
 posid.or.kr
 posidoniaeditions.fr
@@ -836754,6 +837182,7 @@ postvillehearld.com
 postvilleherald.com
 postvilleschools.com
 postvoiceonline.com
+postwachstum.de
 postwatchmagazine.com
 postwegschule.de
 postwesternworld.com
@@ -838161,6 +838590,7 @@ ppg-college-gadag.com
 ppg-schulen.de
 ppg.com
 ppg.hr
+ppg.ly.gov.tw
 ppg.revistas.uema.br
 ppg.sagepub.com
 ppgaa.ufscar.br
@@ -841308,6 +841738,7 @@ presidence-comores.km
 presidence-francaise.consilium.europa.eu
 presidence-publique.dj
 presidence-republicdemaligov.net
+presidence.assemblee-nationale.fr
 presidence.bj
 presidence.cd
 presidence.ci
@@ -841798,6 +842229,7 @@ presse-fotos.dk
 presse-francophone.org
 presse-kostenlos.de
 presse-oebb.at
+presse-service.de
 presse.adac.de
 presse.altarea.com
 presse.bayer.de
@@ -841822,8 +842254,10 @@ presse.ref.ch
 presse.reiseland-brandenburg.de
 presse.renault.de
 presse.ruhr-tourismus.de
+presse.sachsen-anhalt.de
 presse.salk.at
 presse.sidaction.org
+presse.strauss.com
 presse.tv5monde.com
 presse.viaplaygroup.no
 presse.vorarlberg.at
@@ -844554,6 +844988,7 @@ primorac.me
 primordialradio.com
 primorka.city
 primorsk.er.ru
+primorsk.ldpr.ru
 primorsk.vbglenobl.ru
 primorske.si
 primorski.bg
@@ -847542,6 +847977,7 @@ projekte.hu-berlin.de
 projekte.sueddeutsche.de
 projekti.zdravstvo.vojvodina.gov.rs
 projektlightspeed.de
+projektm1llion.de
 projektmagazin.de
 projektnord.de
 projektoveriadenie.sk
@@ -848534,6 +848970,7 @@ prosthodontics.org
 prostija-ptuj.si
 prostiniki.gr
 prostir.gov.ua
+prostituiertenschutzgesetz-niedersachsen.de
 prostitutionetsociete.fr
 prostitutionresearch.com
 prostki.pl
@@ -850090,6 +850527,7 @@ prznouvsetina.cz
 przodkowo.pl
 przqaawmdm-1v.llnl.gov
 przrf.ru
+przspb.ru
 przybyslawice.diecezja.tarnow.pl
 przychowa.scinawa.eu
 przydonica.org
@@ -853749,6 +854187,8 @@ publikasi.polije.ac.id
 publikasi.stkippgri-bkl.ac.id
 publikasiilmiah.unwahas.ac.id
 publikasionline.id
+publikationen-bundesregierung.de
+publikationen.sachsen-anhalt.de
 publikationen.sachsen.de
 publikationen.ub.uni-frankfurt.de
 publikationen.uni-tuebingen.de
@@ -858309,6 +858749,7 @@ qguild.co.uk
 qgxy.heut.edu.cn
 qgy.sdx.js.cn
 qh.gov.cn
+qh.people.com.cn
 qha.com.tr
 qha.com.ua
 qhalloffame.ca
@@ -858506,6 +858947,7 @@ qiscet.edu.in
 qiscp.edu.in
 qisd.net
 qishan.gov.cn
+qishnpress.com
 qisit.edu.in
 qiss.org.cn
 qist.lanl.gov
@@ -861188,6 +861630,7 @@ rabapordany.hu
 rabarijk.nl
 rabasebes.hu
 rabasgallery.cz
+rabasse.info
 rabassembly.org
 rabastensdebigorre.fr
 rabaszentandras.hu
@@ -862438,6 +862881,7 @@ radio316.no
 radio32.ch
 radio357.pl
 radio36.com.uy
+radio38.de
 radio3bodo.no
 radio3cadenapatagonia.com
 radio3cadenapatagonia.com.ar
@@ -863180,6 +863624,7 @@ radiogaga.ro
 radiogalas.com.ar
 radiogalaxiehaiti.com
 radiogalaxy.de
+radiogalere.org
 radiogalgaduud.com
 radiogalilee.com
 radiogalileo.it
@@ -865458,6 +865903,7 @@ railworld.net
 railyardsantafe.com
 raimai.go.th
 raimbeaucourt.fr
+raimhpost.com
 raimondi.edu.hk
 raimondi.edu.pe
 raimonster.com
@@ -868148,6 +868594,7 @@ rationshed.com.au
 ratiopharmulm.com
 ratiskovice.com
 ratka.hu
+ratkoeln.bsw-vg.nrw
 ratkovce.sk
 ratkovo.sk
 ratkovskalehota.sk
@@ -872227,6 +872674,7 @@ rechnungshof.sachsen.de
 recht.be.ch
 recht.bund.de
 recht.nrw.de
+recht.sachsen.de
 rechtaufstadt-freiburg.de
 rechtbanken-tribunaux.be
 rechtegewalt-hamburg.de
@@ -875511,6 +875959,7 @@ regionalbiomassresourcehub.dev.inl.gov
 regionalbiomassresourcehub.inl.gov
 regionalbiomassresourcehub.scan.inl.gov
 regionalbonddealers.com
+regionalbuero-nk.rlp.de
 regionalbus.de
 regionalcallao.gob.pe
 regionalchannels.vic.gov.au
@@ -877196,6 +877645,7 @@ remigiushs.de
 remigiusschule-viersen.de
 remigiusschule.de
 remigny.fr
+remigration-institute.com
 remilly-sur-tille.fr
 remilly.fr
 remillysurlozon.fr
@@ -878157,6 +878607,7 @@ renseignementeconomique.net
 renseikai.com
 rensentheater.nl
 renshan.e-land.gov.tw
+renshi.people.com.cn
 rensho-ji.jp
 renshouji.jp
 rensit.ru
@@ -879902,6 +880353,7 @@ reservoirhs.vic.edu.au
 reservoirkiamika.org
 reservoirps.vic.edu.au
 reservoirviewsps.vic.edu.au
+reset-network.eu
 reset-reiniciopolitico.es
 reset-uat.mcc.gov
 reset.az.gov
@@ -880431,6 +880883,7 @@ responsiblecitizens.org
 responsibledisclosure.hhs.gov
 responsiblegambling.org
 responsiblegambling.vic.gov.au
+responsiblemining.net
 responsibleminingfoundation.org
 responsibleplay.pa.gov
 responsiblerobotics.org
@@ -880773,6 +881226,7 @@ retablo.eu
 retail-business-review.com
 retail-digital.com
 retail-fmcg.ro
+retail-focus.co.uk
 retail-insider.com
 retail-insight-network.com
 retail-jeweller.com
@@ -883171,6 +883625,7 @@ revolverwarholgallery.com
 revolving-doors.org.uk
 revoroot.co.jp
 revos.be
+revosax.sachsen.de
 revosoc.dk
 revotechpress.com
 revpanorama.sld.cu
@@ -887430,6 +887885,7 @@ riposte-catholique.fr
 ripostealimentaire.fr
 ripostecreativepedagogique.xyz
 ripostelaique.com
+ripostes.org
 ripp.sinopec.com
 rippa.com
 rippehealth.com
@@ -890467,6 +890923,7 @@ roads.udot.utah.gov
 roads.utah.gov
 roadsafeamerica.org
 roadsafety.co.za
+roadsafety.taiwangogo.tw
 roadsafetyfoundation.org
 roadsafetyinfocenter.dps.mn.gov
 roadsafetyinfocenter.mn.gov
@@ -892189,6 +892646,7 @@ rodrecords.wake.gov
 rodret.nu
 rodrigomattos.blogosfera.uol.com.br
 rodrigoportari.com.br
+rodrigoroaduterte.com
 rodrigues.govmu.org
 rodriguesalves.ac.gov.br
 rodriguesia.jbrj.gov.br
@@ -892203,6 +892661,7 @@ rodvinov.cz
 rodweb.arenaccountymi.gov
 rodweb.dconc.gov
 rodyaz.ru
+rodyduterte.com
 rodzajmeski.onet.pl
 rodzice.pl
 rodzicezastepczy.pl
@@ -894784,6 +895243,7 @@ rostov.dk.ru
 rostov.er.ru
 rostov.europaplus.ru
 rostov.kp.ru
+rostov.ldpr.ru
 rostov.mk.ru
 rostov.myhistorypark.ru
 rostov.newpeople.ru
@@ -900721,6 +901181,7 @@ rus.rv.lv
 rus.theater
 rus.tvnet.lv
 rus.ucf.edu.cu
+rus.yidaiyilu.gov.cn
 rusa.fm
 rusabkhazia.ru
 rusacademedu.ru
@@ -901167,6 +901628,7 @@ russian.or.kr
 russian.palinfo.com
 russian.people.com.cn
 russian.rt.com
+russian.shanghai.gov.cn
 russian.translate.nyc.gov
 russian.ts.cn
 russian.ucdavis.edu
@@ -902148,6 +902610,7 @@ ryazadm.ru
 ryazan.er.ru
 ryazan.gov.ru
 ryazan.kp.ru
+ryazan.ldpr.ru
 ryazan.life
 ryazan.newpeople.ru
 ryazan.spravedlivo.ru
@@ -902871,6 +903334,7 @@ s.joinhoney.com
 s.kabutan.jp
 s.kaiyodai.ac.jp
 s.kawasaki-m.ac.jp
+s.kmt.org.tw
 s.le.utah.gov
 s.lst.se
 s.magazineworld.jp
@@ -903202,6 +903666,7 @@ saadah-gov.com
 saadah.gov.ye
 saadahgov.com
 saadahgov.org
+saadahnews.com
 saadahpress.net
 saadatbu.ir
 saadatcollege.gov.bd
@@ -904332,6 +904797,7 @@ sacsewer.com
 sacsheriff.com
 sacsis.org.za
 sacssu.com.ng
+sacstudio.libsyn.com
 sacsun.smugmug.com
 sacsurge.com
 sact-astb.be
@@ -909706,6 +910172,7 @@ sakhalin.gov.ru
 sakhalin.info
 sakhalin.kp.media
 sakhalin.kp.ru
+sakhalin.ldpr.ru
 sakhalin.meo.ru
 sakhalin.newpeople.ru
 sakhalin.ru.emb-japan.go.jp
@@ -910887,6 +911354,7 @@ sals.edu
 salsa-tanzschule-stuttgart.de
 salsa-tipiti.org
 salsa-und-tango.de
+salsa.digital
 salsa981.com
 salsacate.gob.ar
 salsacircuit.com
@@ -911552,6 +912020,7 @@ samara.dixinews.ru
 samara.er.ru
 samara.fr
 samara.kp.ru
+samara.ldpr.ru
 samara.mk.ru
 samara.newpeople.ru
 samara.orthodoxy.ru
@@ -918420,6 +918889,7 @@ sariyersporkulubu.com.tr
 sarjakuvaseura.fi
 sarjeant.org.nz
 sarjournal.com
+sark.co.uk
 sarka-rosova-vanova.cz
 sarka.fi
 sarkad.hu
@@ -918442,6 +918912,7 @@ sarkeresztes.hu
 sarkeresztur.hu
 sarkeszi.hu
 sarkeys.org
+sarkgov.co.uk
 sarkhejroza.org
 sarkiaseura.net
 sarkisalo.fi
@@ -919778,6 +920249,7 @@ saussines.fr
 saussurea.net
 saut.ac.tz
 sautacave.fws.gov
+sautaldalea.com
 sautdeauhaiti.com
 sautech.edu
 sautens.bvoe.at
@@ -920372,6 +920844,7 @@ sawater.com.au
 sawauniversity.edu.iq
 sawbones.simplecast.com
 sawbridgeworth-tc.gov.uk
+sawcuengh.people.com.cn
 sawdemocrats.com
 sawdeshbarta.webs.com
 sawdf.org
@@ -923537,6 +924010,7 @@ schaumayerstiftung.net
 schaumburg-lippischer-heimatverein.de
 schaumburg-review.com
 schaumburg.de
+schaumburger-nachrichten.de
 schaumburger-wochenblatt.de
 schaumburger-zeitung.de
 schaumburgerbuehne.de
@@ -926291,6 +926765,7 @@ schule.glueckstadt.de
 schule.koelln-reisiek.de
 schule.niederfrohna.de
 schule.otterstadt.de
+schule.sachsen.de
 schule.waldsee.de
 schule5-leipzig.de
 schule8.org.ua
@@ -930192,6 +930667,7 @@ sd.ng.mil
 sd.nichd.nih.gov
 sd.nrcs.usda.gov
 sd.pan.pl
+sd.people.com.cn
 sd.pl
 sd.polyu.edu.hk
 sd.pref.kanagawa.jp
@@ -935165,6 +935641,7 @@ sehm.es
 sehmatal.de
 sehnde-news.de
 sehnde.de
+sehnde.news
 sehome.bellinghamschools.org
 sehore.nic.in
 sehorecollegsehore.com
@@ -938776,6 +939253,7 @@ seppyo.org
 sepr.edu
 sepr.es
 sepr.ru
+seprelad.gov.py
 seprep.no
 sepreus.ro
 seprf.ru
@@ -938830,6 +939308,7 @@ septmoncel-les-molunes.fr
 septmonts.fr
 sepulcrohilario.es
 sepulkralmuseum.de
+sepultura.com.br
 sepulveda.es
 sepulveda.nysenate.gov
 sepung.es.jne.kr
@@ -940641,6 +941120,7 @@ sesvetedanas.com
 seswbridges.ddot.dc.gov
 set-pps-nj.schoolloop.com
 set.com.br
+set.de
 set.ethno.by
 set.gov.py
 set.hs.kr
@@ -943773,6 +944253,7 @@ shabwa-gov.com
 shabwa.gov.ye
 shabwa.mosawat.com
 shabwah.info
+shabwahportal.com
 shac.ct.gov
 shac.net.cn
 shac.org.cn
@@ -955973,6 +956454,7 @@ site4.usmarshals.gov
 site813.com
 siteaccess.fnal.gov
 sitealle.wordpress.com
+siteapi.sports.gov.tw
 sitearacruz.com.br
 sitearchief.nl
 sitearthdataaccess-851379841.auto.earthdatacloud.nasa.gov
@@ -960577,6 +961059,7 @@ slawomirkaminski.natemat.pl
 slawyanka.info
 slayage.ejournals.una.edu
 slayed.com
+slayer.net
 slayersclub.bethesda.net
 slaynews.com
 slayradio.org
@@ -964177,6 +964660,7 @@ smolensk-i.ru
 smolensk-museum.ru
 smolensk.er.ru
 smolensk.gov.ru
+smolensk.ldpr.ru
 smolensk.msz.gov.pl
 smolensk.newpeople.ru
 smolensk.radiology.ru
@@ -966926,6 +967410,7 @@ socialistasdelcongreso.es
 socialistasdesalamanca.es
 socialistasparalavictoria.blogspot.com.ar
 socialistasvascos.com
+socialistcall.com
 socialistcnt.com
 socialistcurrents.org
 socialisteducationalassociation.org
@@ -967586,6 +968071,7 @@ socosvita.kiev.ua
 socota-boyaca.gov.co
 socotech.edu.ph
 socotimes.com
+socotranews.net
 socourt.fr
 socovce.sk
 socovos.es
@@ -970866,6 +971352,7 @@ soogok.caees.kr
 soogut.at
 sook.org
 sooke.ca
+sookee.de
 sookenewsmirror.com
 sookeregionmuseum.ca
 sookmyung.ac.kr
@@ -975160,6 +975647,7 @@ spaconline.org
 spacv.org
 spad.gov.my
 spadbarnsfonden.se
+spade-work.org
 spade.niaid.nih.gov
 spadoreen.catholic.edu.au
 spadshchyna.org
@@ -975330,6 +975818,7 @@ spanish.peopledaily.com.cn
 spanish.pu.edu.tw
 spanish.sbcountyatc.gov
 spanish.sdsu.edu
+spanish.shanghai.gov.cn
 spanish.translate.nyc.gov
 spanish.ucdavis.edu
 spanish.wenatcheewa.gov
@@ -976605,6 +977094,7 @@ spd-potsdam.de
 spd-quedlinburg.de
 spd-rastede.de
 spd-rathenow.de
+spd-ratsfraktion-hannover.de
 spd-ratsfraktion-salzgitter.de
 spd-region-hannover.de
 spd-regionsfraktion-hannover.de
@@ -977169,6 +977659,7 @@ spectra.edu.sg
 spectra.mhi.com
 spectrajournal.org
 spectralcalculator.pnnl.gov
+spectrejournal.com
 spectrevision.com
 spectrographies.org
 spectroscopyeurope.com
@@ -988548,6 +989039,7 @@ stadtinfo-usedom.de
 stadtinfo.com
 stadtkapelle-baernbach.at
 stadtkapelle-perg.at
+stadtkind-hannover.de
 stadtkind.de
 stadtkino-trostberg.de
 stadtkino.ch
@@ -993268,6 +993760,7 @@ statebillnews.com
 stateboard.education.pa.gov
 stateboard.ncpublicschools.gov
 statebroadcastnews.com
+statebuilding.oen.tw
 statebuilding.tw
 statebuildingdivision-planroom.nebraska.gov
 statecancerprofiles.cancer.gov
@@ -994032,6 +994525,7 @@ statistik.omc.se
 statistik.rlp.de
 statistik.saarland.de
 statistik.sachsen-anhalt.de
+statistik.sachsen.de
 statistik.salzburg.gv.at
 statistik.steiermark.at
 statistik.thueringen.de
@@ -994194,6 +994688,7 @@ status.bigstonecounty.gov
 status.boonecsdia.gov
 status.burtonmi.gov
 status.c3nav.de
+status.camunda.io
 status.chptap.ornl.gov
 status.cityofchino.gov
 status.cityofpleasantonca.gov
@@ -994213,6 +994708,7 @@ status.harriscountyesd11.gov
 status.healthcare.gov
 status.idahofalls.gov
 status.iedr.nyserda.ny.gov
+status.ionos.cloud
 status.iop.ohio.gov
 status.itebo.de
 status.kdgoe.de
@@ -994222,7 +994718,9 @@ status.library.ohio.gov
 status.library.yale.edu
 status.login.gov
 status.lynnwoodwa.gov
+status.mainframe.io
 status.manitu.de
+status.matrix.org
 status.max.gov
 status.mcassessor.maricopa.gov
 status.merrillanwi.gov
@@ -994263,6 +994761,7 @@ status.systemausfall.org
 status.tamarac.gov
 status.technologyservices.ncdpi.gov
 status.tools.oc.cms.gov
+status.tpp.org.tw
 status.troyal.gov
 status.uat.earthdata.nasa.gov
 status.ustaxcourt.gov
@@ -994482,6 +994981,7 @@ stavro.se
 stavropigiainua.org
 stavropol-eparhia.ru
 stavropol.er.ru
+stavropol.ldpr.ru
 stavropol.media
 stavropol.newpeople.ru
 stavropol.rtrs.ru
@@ -996971,6 +997471,7 @@ steuerberater-local.de
 steuerberg.at
 steuerkonferenz.ch
 steuermuseum.at
+steuern.sachsen.de
 steuerportal-mv.de
 steuerrecht.uni-koeln.de
 steuerrevue.ch
@@ -997017,6 +997518,7 @@ stevejobsarchive.com
 stevejobsschoolsneek.nl
 stevekenson.com
 steveking.house.gov
+stevemunro.ca
 stevenage-esc.herts.sch.uk
 stevenage-rpc.co.uk
 stevenage.gov.uk
@@ -1003914,6 +1004416,7 @@ stopcensor.net
 stopcensura.info
 stopchildrenscancer.com
 stopcor.org
+stopcorporateimpunity.org
 stopcorruption.people.msnbc.com
 stopcovid19.metro.tokyo.lg.jp
 stopcovid19.today
@@ -1003989,6 +1004492,7 @@ stopptdierechten.at
 stopraceala.stirileprotv.ro
 stopransomware.gov
 stopreikan.com
+stoprussianrecruiters.org
 stopsahel.org
 stopsarcoidosis.org
 stopscams.ky.gov
@@ -1006433,6 +1006937,7 @@ straupitz-im-spreewald.de
 strausbergereisenbahn.de
 strausnews.com
 strauss-museum.at
+strauss.com
 strauss.music.coocan.jp
 strauss.seattle.gov
 straussborrelli.com
@@ -1009560,6 +1010065,7 @@ styleguide.lacity.gov
 styleguide.matsu.gov
 styleguide.militaryonesource.mil
 styleguide.pre.militaryonesource.mil
+styleguide.sachsen.de
 styleguide.seattle.gov
 styleicons.com.au
 styleite.com
@@ -1013385,6 +1013891,7 @@ sunstar-foundation.org
 sunstar.com
 sunstar.com.ph
 sunstatepost.com
+sunstone.org
 sunstonemagazine.com
 sunstonepress.com
 sunstormgames.com
@@ -1013710,6 +1014217,7 @@ superbock.pt
 superbockarena.pt
 superbockcasadacerveja.pt
 superbockgroup.com
+superbooth.com
 superbotentertainment.com
 superbowl.einnews.com
 superbowl.faa.gov
@@ -1017578,6 +1018086,7 @@ sverak.sk
 sverd.se
 sverdlaws.ru
 sverdlovsk.er.ru
+sverdlovsk.ldpr.ru
 sverdlovskfilmstudios.com
 sverdzm.ru
 sverepec.sk
@@ -1024180,6 +1024689,7 @@ tag.unclaimedproperty.delaware.gov
 tag.unclaimedproperty.ks.gov
 tag.unclaimedproperty.nd.gov
 tag.w3.org
+tag1.com
 tag24.com
 tag24.de
 tag24.it
@@ -1024751,6 +1025261,7 @@ taiwan-panorama.com
 taiwan-salt.com.tw
 taiwan.cn
 taiwan.gov.tw
+taiwan.md
 taiwan.minex.gob.gt
 taiwan.nccu.edu.tw
 taiwan.net.tw
@@ -1024774,6 +1025285,7 @@ taiwanheute.tw
 taiwanhot.net
 taiwaninfo.nat.gov.tw
 taiwaninsight.org
+taiwanjobs.gov.tw
 taiwanjustice.net
 taiwanlaborparty.com
 taiwanlung.org.tw
@@ -1024803,6 +1025315,7 @@ taiyuan.gov.cn
 taiyuji.net
 taiz.edu.ye
 taiz.gov.ye
+taiz24.net
 taizabritomundoafora.ne10.uol.com.br
 taizcity.gov.ye
 taize.fr
@@ -1024812,6 +1025325,8 @@ taizi-artmuseum.jp
 taizihe.gov.cn
 taizoin.com
 taizradio.net
+taiztime.com
+taiztoday.net
 taizz.gov.ye
 taizzgov.com
 taj.akn.tj
@@ -1026160,6 +1026675,7 @@ tambov.bezformata.com
 tambov.er.ru
 tambov.gov.ru
 tambov.kp.ru
+tambov.ldpr.ru
 tambov.mk.ru
 tambov.newpeople.ru
 tambov.reg.ru
@@ -1028361,6 +1028877,7 @@ tatarradio.ru
 tatarstan-symphony.com
 tatarstan.arbitr.ru
 tatarstan.er.ru
+tatarstan.ldpr.ru
 tatarstan.newpeople.ru
 tatarstan.ru
 tatarstan.spravedlivo.ru
@@ -1030782,6 +1031299,7 @@ tds.aula.dk
 tds.bie.edu
 tds.dot.ct.gov
 tds.net
+tds.sachsen.de
 tdsa.info
 tdsaarau.ch
 tdsalta.com
@@ -1031305,6 +1031823,7 @@ teamstronach.at
 teamsurge.net
 teamsurvivor.org
 teamsurvivornw.org
+teamtaiwan.dpp.org.tw
 teamtalk.com
 teamtalkmag.com
 teamtangoaircraft.com
@@ -1032746,6 +1033265,7 @@ technologianews.com
 technological-systems.com
 technologie.deutschland-stack.gov.de
 technologie.gazeta.pl
+technologiepark-weinberg-campus.de
 technologieparkdortmund.de
 technologieplauscherl.at
 technologiestiftung-berlin.de
@@ -1034978,6 +1035498,7 @@ tellmuseum.ch
 tello-huila.gov.co
 tellotellez.com
 tellspiele.ch
+telltaiwan.org
 telltale.com
 telltale.tv
 telltaletv.com
@@ -1037027,6 +1037548,7 @@ terryotooletheatre.org.uk
 terrypeak.com
 terrypratchettbooks.com
 terryspicer.show
+terrytao.wordpress.com
 terrytribune.com
 terryvilleconnecticut.com
 ters.dcfs.illinois.gov
@@ -1040957,6 +1041479,7 @@ thatslife.co.uk
 thatslife.com.au
 thatslife.gr
 thatsmags.com
+thatsmaths.com
 thatsnomoon.com
 thatsnonsense.com
 thatsprettygoodscience.com
@@ -1041851,6 +1042374,7 @@ theater-altenburg-gera.de
 theater-alzgern.jimdofree.com
 theater-am-aegi.de
 theater-am-bach.de
+theater-am-gleis.ch
 theater-am-hofgarten.de
 theater-am-meer.de
 theater-am-ring.saarlouis.de
@@ -1042750,6 +1043274,7 @@ theaustraliantribune.com.au
 theaustraliatimes.com
 theaustraliatoday.com.au
 theauthoritynj.com
+theautismdad.com
 theautismresearchfoundation.org
 theautochannel.com
 theautogear.com
@@ -1044977,6 +1045502,7 @@ thedroidguy.com
 thedronegirl.com
 thedrop.fm
 thedrop1047.org
+thedroptimes.com
 thedruidcircle.org
 thedrum.com
 thedrumbeat.com
@@ -1047767,6 +1048293,7 @@ thememorypalace.us
 thememphisbridge.com
 thememusic.in
 themen-der-zeit.de
+themen.sachsen.de
 themennonite.org
 themenportal.de
 themenspecials.nachrichten.at
@@ -1048929,6 +1049456,7 @@ theory.esm.rochester.edu
 theory.fnal.gov
 theory.gmw.cn
 theory.lbl.gov
+theory.people.com.cn
 theory.pppl.gov
 theoryandpractice.citizenscienceassociation.org
 theoryandscience.icaap.org
@@ -1052586,6 +1053114,7 @@ thinkhauora.nz
 thinkhemel.com
 thinkhk.com
 thinkil.co.il
+thinkingautismguide.com
 thinkinghumanity.com
 thinkinglean.com
 thinkingmomsrevolution.com
@@ -1054472,6 +1055001,7 @@ tibet.dl.itc.u-tokyo.ac.jp
 tibet.fr
 tibet.net
 tibet.news.cn
+tibet.people.com.cn
 tibetan-calligraphy.com
 tibetanjournal.com
 tibetanlanguage.org
@@ -1055357,6 +1055887,7 @@ tigy.fr
 tih.sagepub.com
 tihad-sale.com
 tihae.org
+tihama24.com
 tihany.hu
 tihek.gov.tr
 tiheparh.ru
@@ -1055909,6 +1056440,7 @@ times-gazette.com
 times-georgian.com
 times-herald.com
 times-journal.com
+times-movement.eu
 times-news.com
 times-online.com
 times-press.com
@@ -1055942,6 +1056474,7 @@ times.zt.ua
 times2.org
 timesacademic.com
 timesaerospace.aero
+timesandseasons.org
 timesandstar.co.uk
 timesarchives.online
 timesargus.com
@@ -1061459,6 +1061992,7 @@ tomsk.bfm.ru
 tomsk.er.ru
 tomsk.gov.ru
 tomsk.kp.ru
+tomsk.ldpr.ru
 tomsk.mk.ru
 tomsk.newpeople.ru
 tomsk.omsu.ru
@@ -1063706,6 +1064240,7 @@ toubu.yaotsu.jp
 touch.kane.utah.gov
 touch.org.sg
 touch.prattvilleal.gov
+touch.shio.gov.cn
 touch2.franklincountypa.gov
 touchalpha.com
 toucharcade.com
@@ -1069670,6 +1070205,7 @@ transformations.episciences.org
 transformations.knf.vu.lt
 transformations.univ-lille.fr
 transformationsjournal.org
+transformationsregion-mitteldeutschland.com
 transformationwatch.com
 transformativemedia.swinburne.edu.au
 transformativestudies.org
@@ -1071847,6 +1072383,7 @@ tres.gov.tw
 tres.ntpc.edu.tw
 tresa.ch
 tresarroyos.gov.ar
+tresbien.tech
 tresboeuf.fr
 tresbonneannee.org
 trescachoeiras.rs.gov.br
@@ -1075062,6 +1075599,7 @@ truthmagazine.com
 truthnet.org
 truthnetwork.com
 truthnigeria.com
+truthonly.tpp.org.tw
 truthorfiction.com
 truthout.org
 truthpress.com
@@ -1078266,6 +1078804,7 @@ tula.aif.ru
 tula.er.ru
 tula.gob.mx
 tula.kp.ru
+tula.ldpr.ru
 tula.mk.ru
 tula.newpeople.ru
 tula.org
@@ -1080265,6 +1080804,7 @@ tuyenquang.vietnam.gov.vn
 tuyensinh.dantri.com.vn
 tuyensinh.nld.com.vn
 tuyensinh.tuoitre.vn
+tuyou.people.com.cn
 tuyutenjin.com
 tuz-saratov.ru
 tuz-tomsk.ru
@@ -1081127,6 +1081667,7 @@ tver.co.jp
 tver.er.ru
 tver.jp
 tver.kp.ru
+tver.ldpr.ru
 tver.mk.ru
 tver.rfn.ru
 tver.ru
@@ -1081882,6 +1082423,7 @@ tw.nextapple.com
 tw.nixe.co.jp
 tw.nl
 tw.on.cc
+tw.people.com.cn
 tw.rpi.edu
 tw.school.uschoolnet.com
 tw.sports.yahoo.com
@@ -1082171,6 +1082713,7 @@ twinkietown.com
 twinkl.co.uk
 twinkle.be
 twinkle.repo.nii.ac.jp
+twinkleai.tw
 twinklestarschool.com
 twinklus.com
 twinktrade.com
@@ -1082234,6 +1082777,7 @@ twita.gov.uk
 twitcasting.tv
 twitcelebgossip.com
 twitch.tv
+twitchcon.com
 twitchfilm.com
 twitchy.com
 twitpic.com
@@ -1083127,6 +1083671,7 @@ typewriter-muzeum.pl
 typhoon-g.com
 typhoon.alcf.anl.gov
 typhoon.pub.alcf.anl.gov
+typhoon.taiwangogo.tw
 typhoonstudios.com
 typical-moscow.ru
 typical.if.ua
@@ -1083275,6 +1083820,7 @@ tyumen-technopark.ru
 tyumen-time.ru
 tyumen.er.ru
 tyumen.izbirkom.ru
+tyumen.ldpr.ru
 tyumen.newpeople.ru
 tyumen.spravedlivo.ru
 tyumenniigiprogaz.gazprom.ru
@@ -1083290,6 +1083836,7 @@ tyuz.uz
 tyv.wikipedia.org
 tyva.er.ru
 tyva.government.ru
+tyva.ldpr.ru
 tyva.ru
 tyva24.ru
 tyvh.gov.tw
@@ -1085727,6 +1086274,7 @@ uckange-mairie.fr
 uckerland.de
 uckermark-barnim.vvn-bda.de
 uckermark-region.de
+uckermark.bb.bsw-vg.de
 uckermark.de
 uckermarkkurier.de
 uckfield.college
@@ -1086455,6 +1087003,7 @@ udmtv.ru
 udmunicipal.ru
 udmurt.er.ru
 udmurt.ru
+udmurtia.ldpr.ru
 udmurtia.newpeople.ru
 udmurtia.ru
 udmurtia.spravedlivo.ru
@@ -1088458,6 +1089007,7 @@ uisr.org.ua
 uisrael.edu.ec
 uist.edu.mk
 uisu.ac.id
+uisuite.net
 uisuliit.ee
 uisvolley.no
 uit-ci.org
@@ -1089258,6 +1089808,7 @@ ukraine-legion.org.ua
 ukraine-nachrichten.de
 ukraine-office.eu
 ukraine-vietnam.org.ua
+ukraine-wiederaufbauen.de
 ukraine.admission.center
 ukraine.blogs.la-croix.com
 ukraine.diplo.de
@@ -1090194,6 +1090745,7 @@ ulw.afis.in.gov
 ulyanovsk.er.ru
 ulyanovsk.europaplus.ru
 ulyanovsk.express
+ulyanovsk.ldpr.ru
 ulyanovsk.newpeople.ru
 ulyanovsk.rtrs.ru
 ulyanovskcity.ru
@@ -1090454,6 +1091006,7 @@ umbalk.org
 umbalpleven.com
 umbandung.ac.id
 umbauba.se.gov.br
+umbaubar.net
 umbc.edu
 umbccd.umbc.edu
 umbcretrievers.com
@@ -1091232,6 +1091785,7 @@ umwelt.niedersachsen.de
 umwelt.noe.gv.at
 umwelt.nrw.de
 umwelt.saarland.de
+umwelt.sachsen-anhalt.de
 umwelt.sachsen.de
 umwelt.steiermark.at
 umwelt.thueringen.de
@@ -1091890,6 +1092444,7 @@ undoujou.ashikaga-mbs.or.jp
 undova.ac.id
 undp.org
 undp.org.fj
+undpaul.de
 undpfrance.free.fr
 undpress.nd.edu
 undr-tchad.org
@@ -1095611,6 +1096166,7 @@ unn.edu.cn
 unn.edu.ng
 unn.net
 unn.no
+unn.people.com.cn
 unn.ru
 unn.ua
 unna-luenern.de
@@ -1098240,6 +1098796,7 @@ urbanstudies.stanford.edu
 urbantallahassee.com
 urbantecno.com
 urbantilth.org
+urbantoronto.ca
 urbantransformations.biomedcentral.com
 urbantransportnews.com
 urbantreemusic.de
@@ -1103278,6 +1103835,7 @@ uyench.kho.gov.mn
 uyfa.co.ug
 uyghur-j.org
 uyghur.news.cn
+uyghur.people.com.cn
 uyghuramerican.org
 uyghurcongress.org
 uyghurhjelp.org
@@ -1105136,6 +1105694,7 @@ valkenswaard.nl
 valkenswaard24.nl
 valkenswaardlokaal.nl
 valkerice.cz
+valkey.io
 valko.hu
 valkompass.svt.se
 valkonya.hu
@@ -1105311,6 +1105870,7 @@ vallees-orne-odon.fr
 valleesduclain.fr
 valleesduhautanjou.fr
 valleesenchampagne.fr
+valleesenlutte.org
 valleesetchateaux-cc77.fr
 valleesud.fr
 vallegrande.org
@@ -1109754,6 +1110314,7 @@ velocevannetais.com
 velochrono.fr
 velocitas1897.nl
 velocite-montpellier.fr
+velocitymagazine.com.au
 velocitynews.co.nz
 velocitynovena.com
 velocityokc.com
@@ -1113716,6 +1114277,7 @@ vgthal.de
 vgtheres.de
 vgtifl.org
 vgtime.com
+vgtimes.com
 vgtimes.ru
 vgtk.by
 vgtr.justiz.rlp.de
@@ -1120758,6 +1121320,7 @@ vip.dgs.virginia.gov
 vip.gatech.edu
 vip.hr
 vip.org.rs
+vip.people.com.cn
 vip.pt
 vip.qa.uscourts.gov
 vip.scdhhs.gov
@@ -1122807,6 +1123370,7 @@ vitamind.news
 vitaminde.de
 vitamindsociety.org
 vitaminrecords.com
+vitaminretailer.com
 vitanje.eu
 vitanje.si
 vitanov.cz
@@ -1123776,6 +1124340,7 @@ vladimir.er.ru
 vladimir.europaplus.ru
 vladimir.gks.ru
 vladimir.kp.ru
+vladimir.ldpr.ru
 vladimir.mk.ru
 vladimir.newpeople.ru
 vladimir.regreestr.ru
@@ -1124371,6 +1124936,7 @@ vmware.com
 vmwaretest.iot.in.gov
 vmweblesia-site.obspm.fr
 vmwj.de
+vmz-niedersachsen.de
 vmz.bremen.de
 vmzvrn.ru
 vn-borisogleb.ru
@@ -1125948,6 +1126514,7 @@ vologda-portal.ru
 vologda-uni.ru
 vologda.aif.ru
 vologda.kp.ru
+vologda.ldpr.ru
 vologda.mk.ru
 vologda.newpeople.ru
 vologda.ru
@@ -1126356,6 +1126923,7 @@ vontobel.com
 vontrappresort.com
 vonvobfgou0nv3lw.blog.autodiscover.collaborate.mountainview.gov
 vonvobfgou0nv3lw.blog.collaborate.mountainview.gov
+vonwegenlisbeth.de
 vonyarcvashegy.hu
 voo.be
 voo.fi
@@ -1126548,6 +1127116,7 @@ voronej.bezformata.com
 voronezh-city.ru
 voronezh-times.ru
 voronezh.er.ru
+voronezh.ldpr.ru
 voronezh.newpeople.ru
 voronezh.reg.ru
 voronezh.rusplt.ru
@@ -1126763,6 +1127332,7 @@ vote.baltimorecountymd.gov
 vote.bentoncountyar.gov
 vote.bigstonecounty.gov
 vote.ca.gov
+vote.cec.gov.tw
 vote.charlestoncounty.gov
 vote.ctnewsjunkie.com
 vote.cvindependent.com
@@ -1130912,6 +1131482,7 @@ w2sa.ca
 w2ww.chinesebiznews.com
 w2ww.rosmedportal.com
 w2ww.silverseek.com
+w3-hamburg.de
 w3-news.com
 w3-public.piercecountywa.gov
 w3.aichi-tsushima-ed.ed.jp
@@ -1143347,6 +1143918,7 @@ weipatownauthority.com.au
 weippe.com
 weippelibrary.org
 weiqiaocy.com
+weiquan.people.com.cn
 weir1430.com
 weird-bielefeld.de
 weird.org
@@ -1143579,6 +1144151,7 @@ welcomehome.tdhca.texas.gov
 welcomekyushu.jp
 welcomenepal.com
 welcomeqatar.com
+welcomesaxony.de
 welcomesensesostre.org
 welcometimes.ru
 welcometobricktown.com
@@ -1148030,6 +1148603,7 @@ whatifbitcoin.com
 whatifgaming.com
 whatifthe.com
 whatinvestment.co.uk
+whatis.remigration.eu
 whatisforex.co.uk
 whatisisa.com
 whatismyip.ornl.gov
@@ -1148499,6 +1149073,7 @@ whirlpool.co.jp
 whirlpoolcorp.com
 whiskey-soda.de
 whiskeyraiders.com
+whiskeyrap.de
 whiskeyriff.com
 whiskyadvocate.com
 whiskyagogo.com
@@ -1152250,6 +1152825,7 @@ willitonrbltargetshootingclub.org
 willitsnews.com
 willitsweekly.com
 willkie.com
+willkommen-in-magdeburg.de
 willmarafs.org
 willmarmn.gov
 willmarradio.com
@@ -1154060,6 +1154636,7 @@ wirrigirrips.vic.edu.au
 wirsberg-gymnasium.de
 wirsberg.de
 wirsiegen.de
+wirsindderosten.de
 wirsindfarbe.de
 wirtcounty.wv.gov
 wirtcountywvsheriff.gov
@@ -1157086,6 +1157663,7 @@ wolfsburg-ag.com
 wolfsburg-unkeroda.de
 wolfsburg.de
 wolfsburg.vvn-bda.de
+wolfsburger-allgemeine.de
 wolfsburger-nachrichten.de
 wolfsburger-oberschule.de
 wolfschlugen.de
@@ -1161135,6 +1161713,7 @@ wrcr.radiohistory.net
 wrcs.nsw.edu.au
 wrcsuriname.org
 wrct.org
+wrcwings.tech
 wrcxtv40.com
 wrd.clermontcountyohio.gov
 wrd.policja.waw.pl
@@ -1163338,6 +1163917,7 @@ wunolo.de
 wunschbaby.at
 wunschliste.de
 wunsiedel.de
+wunstorf.citynews-online.de
 wunstorf.de
 wunt.org
 wunu.edu.ua
@@ -1168834,6 +1169414,7 @@ xemttc.at.ua
 xen.cc.nih.gov
 xen.madisoncounty.in.gov
 xenapp.rockfordil.gov
+xenaproject.wordpress.com
 xenarthrans.org
 xengamers.com
 xenia.it
@@ -1169289,6 +1169870,7 @@ xiyu.gov.tw
 xizang.chinadaily.com.cn
 xizang.gov.cn
 xizang.news.cn
+xizang.people.com.cn
 xizangzx.gov.cn
 xizhi.ntpc.gov.tw
 xizi-ih.gov.az
@@ -1169356,6 +1169938,7 @@ xjkz.gov.cn
 xjlt.gov.cn
 xjltp.china-vo.org
 xjmd.gov.cn
+xjmdrupal.org
 xjmu.edu.cn
 xjnews.com.cn
 xjnt.com.cn
@@ -1171652,6 +1172235,7 @@ xn--wierzbwek-b7a.pl
 xn--wiesbhlschule-0ob.de
 xn--wilhelm-busch-schule-mlheim-33c.de
 xn--wilhelm-ophls-schule-velbert-c7c.de
+xn--wirknnenauchanders-g3b.de
 xn--www-6o0a.ecfr.gov
 xn--www-cs6e.chinesebiznews.com
 xn--www-ofd.diapazon.kz
@@ -1172209,6 +1172793,7 @@ xyznews.com.ng
 xyzrevue.com
 xz.gov.cn
 xz.hyxnews.com
+xz.people.com.cn
 xz315.gov.cn
 xz3z.com
 xza.edu.cn
@@ -1172803,6 +1173388,7 @@ yakutia-daily.ru
 yakutia.aif.ru
 yakutia.info
 yakutia.kp.ru
+yakutia.ldpr.ru
 yakutia.mk.ru
 yakutia.newpeople.ru
 yakutia.science
@@ -1174356,6 +1174942,7 @@ ydjh.hcc.edu.tw
 ydlywood.bham.sch.uk
 ydmt.org
 ydn.com.tw
+ydn.news
 ydnhistorical.library.yale.edu
 ydo.oregon.gov
 ydp.go.kr
@@ -1175525,6 +1176112,7 @@ yi.ovs.ny.gov
 yi.paidfamilyleave.ny.gov
 yi.parks.ny.gov
 yi.pcfb.ny.gov
+yi.people.com.cn
 yi.perb.ny.gov
 yi.policereform.ny.gov
 yi.regionalcouncils.ny.gov
@@ -1176188,6 +1176776,7 @@ ynaija.com
 ynanp.gr
 ynao.ac.cn
 ynao.er.ru
+ynao.ldpr.ru
 ynap.com
 ynart.edu.cn
 ynau.edu.cn
@@ -1177593,6 +1178182,7 @@ yourharlow.com
 yourharrogate.co.uk
 yourhcu.com
 yourhealthidaho.org
+yourhealthmagazine.net
 yourherald.ca
 yourherefordshire.co.uk
 yourholyfamilyradio.com
@@ -1178498,6 +1179088,7 @@ ysvision.co.jp
 ysx.gov.cn
 ysxb.csu.edu.cn
 ysxts.com
+ysxw.cctv.cn
 ysxy.cslg.cn
 ysyangji.es.jne.kr
 ysyk-kol.gov.kg
@@ -1180836,6 +1181427,7 @@ zapopan.gob.mx
 zaporeak.eus
 zaporizhzhia.city
 zaporogiekam.moy.su
+zaporozh.ldpr.ru
 zaporozhe.politeka.net
 zaporuka.org.ua
 zapos.trezor.gov.rs
@@ -1184486,6 +1185078,7 @@ zj.lsz.gov.cn
 zj.mca.gov.cn
 zj.news.163.com
 zj.njust.edu.cn
+zj.people.com.cn
 zj.sina.cn
 zj.xinhuanet.com
 zj43n6privhje9ou.blog.3751d9ed794b.engage.mountainview.gov
@@ -1186175,6 +1186768,7 @@ zscm.cz
 zscmst.edu.ph
 zscollege.com
 zscom.zhoushan.gov.cn
+zscqj.beijing.gov.cn
 zscr.cz
 zscs.cz
 zscurie.cz
@@ -1187653,6 +1188247,7 @@ zwbhxb.cn
 zwbonline.org
 zwd.info
 zwdelta.nl
+zwdt.sh.gov.cn
 zweckverband-gvm.de
 zweckverband-lsb.de
 zweckverband-ostharz.de
