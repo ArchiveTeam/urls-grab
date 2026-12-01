@@ -653,14 +653,17 @@ load_bloomfilters = function()
   }) do
     local filename = "data/bloomfilter_" .. action .. ".bin"
     local exists = io.open(filename)
-    if not exists then
+    if exists then
+      exists:close()
+    else
       print("Creating bloom filter to " .. action .. " sites.")
+      local temporary = item_dir .. "/bloomfilter_" .. action .. ".bin"
       local domains = io.open(siteslist, "r")
       local count = 0
       for line in domains:lines() do
         count = count + 1
       end
-      local bfile = minibloom.make(filename, count, 1/100000000)
+      local bfile = minibloom.make(temporary, count, 1/100000000)
       local bfilter = minibloom.bloom(bfile)
       domains:seek("set")
       for line in domains:lines() do
@@ -670,6 +673,7 @@ load_bloomfilters = function()
       end
       domains:close()
       minibloom.close(bfile)
+      assert(os.rename(temporary, filename))
     end
     bloomfile[action] = minibloom.open(filename)
     bloomfilter[action] = minibloom.bloom(bloomfile[action])
@@ -2138,8 +2142,9 @@ wget.callbacks.get_urls = function(file, url, is_css, iri)
     end
     if is_sitemap then
       html = read_file(file)
-      for xmlns_url in string.gmatch(html, 'xmlns:[a-z]+="([^"]+)"') do
-        if string.match(xmlns_url, "sitemap%-news") then
+      for prefix, xmlns_url in string.gmatch(html, 'xmlns:([a-z]+)="([^"]+)"') do
+        if string.match(xmlns_url, "sitemap%-news")
+          and string.match(html, "<" .. prefix .. ":news[%s>]") then
           urls_sitemap_news[""][url] = current_url
           for tag, url in string.gmatch(html, "<([^>]+)>%s*(https?://[^%s<]+)%s*<") do
             if tag and url and tag ~= "sitemap" then
