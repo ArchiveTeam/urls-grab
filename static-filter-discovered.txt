@@ -278,6 +278,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]*gemini%.yahoo%.com/.
 ^https?://[^/]*google%-analytics%.com/collect.
 ^https?://[^/]*google%.[^/]+/maps/
+^https?://[^/]*google%.[^/]+/sorry/
 ^https?://[^/]*google%.[a-z%.]+/amp/s/[^/]+jobs%.info/
 ^https?://[^/]*google%.com/share%.google%?
 ^https?://[^/]*googleadservices%.com/.
@@ -555,6 +556,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://sas%.bpsecure%.com/[sS]as/.*[%?&;]token=
 ^https?://saunamo%.fr/[a-z]+/cn/
 ^https?://sb%.scorecardresearch%.com/.
+^https?://scholar%.google%.[^/]+/scholar_setlang
 ^https?://search%.mileskimball%.com/buy/
 ^https?://sec%.windcave%.com/pxmi3/.
 ^https?://sfile%.mobi/download/
