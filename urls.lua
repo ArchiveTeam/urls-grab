@@ -2379,6 +2379,10 @@ wget.callbacks.httploop_result = function(url, err, http_stat)
       or is_filtered(newloc) then
       return wget.actions.EXIT
     end
+    if status_code == 302 or status_code == 307 then
+      queue_url(newloc, "copy")
+      return wget.actions.EXIT
+    end
     local should_continue = false
     for _, pattern in pairs(nothing_on_3xx) do
       if string.match(url["url"], pattern) then
