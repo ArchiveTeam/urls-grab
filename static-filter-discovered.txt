@@ -77,7 +77,7 @@
 /login!usuarioLogado%.action%?
 /mpcount0a%.php
 /oauth/badges/login%?
-/oauth2/authorize%?
+/oauth2?/authorize%?
 /oauth2callback%?
 /obrare?q?%.cgi%?cksum=
 /site/[Ss][Ss]?urvey.*NONCE_TOKEN=
@@ -454,6 +454,8 @@ UniqueDomainsSessionIdSharingApi
 ^https?://eb2%.3lift%.com/xuid.
 ^https?://edn%-sap%.daihatsu%.astra%.co%.id/index%.php%?t=.
 ^https?://edv%-sps%.de/.*[%?&;]ITServ=
+^https?://eref%.thieme%.de/.-oauth2/
+^https?://eref%.thieme%.de/session%-refresh
 ^https?://etsy%.app%.link/[0-9a-zA-Z]+%?bid=
 ^https?://extranet%.oga%-as%.fr/doc/_affiche_doc%.php
 ^https?://extranet%.ogaloirevelay%.fr/doc/_affiche_doc%.php%?a=
@@ -482,6 +484,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://icon[eo]?s8%.[^/]+/.*%-%-fran%%C3%%A7ais%-%-fran%%C3%%A7ais%-%-
 ^https?://id%.atlassian%.com/login%?
 ^https?://id%.google%.com/.
+^https?://idp%.nature%.com/
 ^https?://iligan%.gov%.ph/.+%?[0-9]+$
 ^https?://image%.minne%.com/minne/mobile_app_product/
 ^https?://imageserver%.ebscohost%.com/branding/
