@@ -437,6 +437,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://clk%.tradedoubler%.com/click%?
 ^https?://colecoes%.abcd%.usp%.br/
 ^https?://connect%.mail%.ru/share/?%?
+^https?://connect%.ok%.ru/
 ^https?://consensus%.app/sitemaps/
 ^https?://consents%.prismamedia%.com/[^%?]+%?authId=
 ^https?://cse%.google%.com/cse%?cx=83d95a11b393b4737&
