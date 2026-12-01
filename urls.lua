@@ -1741,6 +1741,9 @@ end
 
 wget.callbacks.get_urls = function(file, url, is_css, iri)
   local html = nil
+  local is_sitemap = url
+    and string.match(url, "^https?://[^/]+/.*%.[xX][mM][lL]")
+    and string.match(string.lower(read_file(file, 200)), "sitemap")
 
   queue_rewritten_urls(url)
   queue_services(url)
@@ -1810,8 +1813,10 @@ wget.callbacks.get_urls = function(file, url, is_css, iri)
     end
   end
 
-  if (status_code == 200 and current_settings and current_settings["deep_extract"])
-    or not url then
+  if not is_sitemap and (
+    (status_code == 200 and current_settings and current_settings["deep_extract"])
+    or not url
+  ) then
     html = read_file(file)
     if not url then
       html = string.gsub(html, "&#160;", " ")
@@ -2114,22 +2119,24 @@ wget.callbacks.get_urls = function(file, url, is_css, iri)
         end
       end
     end
-    if string.match(url, "sitemap.*%.gz$")
-      or string.match(url, "%.xml%.gz") then
+    local url_path, query = string.match(url, "^([^%?]+)(.*)$")
+    if string.match(url_path, "sitemap.*%.gz$")
+      or string.match(url_path, "%.xml%.gz$") then
       local temp_file = file .. ".uncompressed"
       io.stdout:write("Attempting to decompress sitemap to " .. temp_file .. ".\n")
       io.stdout:flush()
-      os.execute("gzip -kdc " .. file .. " > " .. temp_file)
-      local check_file = io.open(temp_file)
-      if check_file then
+      local success = os.execute("gzip -kdc " .. file .. " > " .. temp_file)
+      if success == true or success == 0 then
         io.stdout:write("Extracting sitemaps from decompressed sitemap.\n")
         io.stdout:flush()
-        check_file:close()
-        wget.callbacks.get_urls(temp_file, string.match(url, "^(.-)%.gz$"), nil, nil)
+        wget.callbacks.get_urls(temp_file, string.gsub(url_path, "%.gz$", "") .. query, nil, nil)
+      else
+        io.stdout:write("Could not decompress sitemap " .. url .. ".\n")
+        io.stdout:flush()
       end
+      os.remove(temp_file)
     end
-    if string.match(url, "^https?://[^/]+/.*%.[xX][mM][lL]")
-      and string.match(string.lower(read_file(file, 200)), "sitemap") then
+    if is_sitemap then
       html = read_file(file)
       for xmlns_url in string.gmatch(html, 'xmlns:[a-z]+="([^"]+)"') do
         if string.match(xmlns_url, "sitemap%-news") then
