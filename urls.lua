@@ -2262,7 +2262,7 @@ wget.callbacks.httploop_result = function(url, err, http_stat)
   set_current_url(url["url"])
 
   if not timestamp then
-    local body, code, headers, status = http.request("https://legacy-api.arpa.li/now")
+    local body, code, headers, status = http.request("https://v1.api.tracker.archiveteam.org/now")
     assert(code == 200)
     timestamp = tonumber(string.match(body, "^([0-9]+)"))
   end
@@ -2444,7 +2444,7 @@ wget.callbacks.finish = function(start_time, end_time, wall_time, numurls, total
         return false
       end
       local body, code, headers, status = http.request(
-        "https://legacy-api.arpa.li/backfeed/legacy/" .. key .. "?" .. parameters,
+        "https://v1.api.tracker.archiveteam.org/backfeed/legacy/" .. key .. "?" .. parameters,
         newurls .. "\0"
       )
       print(body)
