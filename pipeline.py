@@ -88,7 +88,7 @@ WGET_AT_COMMAND = [WGET_AT]
 #
 # Update this each time you make a non-cosmetic change.
 # It will be added to the WARC files and reported to the tracker.
-VERSION = '20261201.04'
+VERSION = '20261201.05'
 #USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36'
 TRACKER_ID = 'urls'
 TRACKER_HOST = 'v1.api.tracker.archiveteam.org'
@@ -416,6 +416,7 @@ class WgetArgs(object):
 
         wget_args = command + [
             '-v',
+            '--config', ItemInterpolation('%(item_dir)s/.wgetrc'),
             '--host-lookups', 'dns',
             '--hosts-file', '/dev/null',
             '--resolvconf-file', 'resolv.conf',
@@ -464,6 +465,14 @@ class WgetArgs(object):
             #'--header', 'Connection: keep-alive',
             #'--header', 'Accept-Language: en-US;q=0.9, en;q=0.8'
         ]
+
+        with open(os.path.join(item['item_dir'], '.wgetrc'), 'w') as f:
+            for name, value in {
+                'x-wget-at-tracker-signatures-full': item['sigs']['full'],
+                'x-wget-at-tracker-signatures-partial': item['sigs']['partial'],
+                'x-wget-at-tracker-signatures-items': json.dumps(item['sigs']['items']),
+            }.items():
+                f.write('warc_header = {}: {}\n'.format(name, value))
 
         wget_args.extend([
             '--warc-zstd-dict', ItemInterpolation('%(item_dir)s/zstdict'),
