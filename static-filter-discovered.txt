@@ -338,6 +338,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]*wiki[^/]+/wiki/[^:]+:[dD]iff/
 ^https?://[^/]*wiki[^/]+/wiki/[sS]pecial:[a-zA-Z0-9]+/
 ^https?://[^/]*wikipedia%.org/.+[%?&;]action=history
+^https?://[^/]*xing%.com/social
 ^https?://[^/]*xxx%.report/.
 ^https?://[^/]*yahoo%.com/.+%%5C.+at%.atwola%.com
 ^https?://[^/]*yandex%.com%.?[a-z]*/search/
@@ -380,6 +381,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+/[^%?]*%?[0-9a-zA-Z][0-9a-zA-Z][0-9a-zA-Z][0-9a-zA-Z][0-9a-zA-Z][0-9a-zA-Z]&.+=site:.
 ^https?://[^/]+/[^%?]*%?[0-9a-zA-Z][0-9a-zA-Z][0-9a-zA-Z][0-9a-zA-Z][0-9a-zA-Z][0-9a-zA-Z]&.+=www
 ^https?://[^/]+/[a-z%-]*%.?[0-9]*%?x=[^&]+$
+^https?://[^/]+/[a-z]+%-compartir%-
 ^https?://[^/]+/_Incapsula_Resource
 ^https?://[^/]+/bangkokviews/?[a-z]+%.php%?
 ^https?://[^/]+/bangkokviews[a-z%._%-]*%.aspx?%?
@@ -632,7 +634,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.editorialnigeria%.com/[0-9]+%.html$
 ^https?://www%.elcorteingles%.es/descuentos/[^?]+%%2C%%2C[^?]+%%2C%%2C
 ^https?://www%.elcorteingles%.es/descuentos/[^?]+::[^?]+::[^?]+::
-^https?://[^/]+/[a-z]+%-compartir%-
 ^https?://www%.etsy%.com/mobile%?bid=
 ^https?://www%.falk%-ross%.eu[:/].*[%?&;]stoken=[^&]
 ^https?://www%.gescimenet%.com/HFGESCIMENET211/VisuConcess/
@@ -666,7 +667,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://x%.com/home%?status=
 ^https?://x%.com/intent/[a-z]+[/%?]
 ^https?://x%.com/share%?
-^https?://[^/]*xing%.com/social
 ^https?://xsimg%.[^/]+/vod/
 ^https?://zakladki%.yandex%.ru/userarea/links/addfromfav%.asp/?
 _e998d88
