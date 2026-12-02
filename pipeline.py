@@ -88,7 +88,7 @@ WGET_AT_COMMAND = [WGET_AT]
 #
 # Update this each time you make a non-cosmetic change.
 # It will be added to the WARC files and reported to the tracker.
-VERSION = '20261201.11'
+VERSION = '20261202.02'
 #USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36'
 TRACKER_ID = 'urls'
 TRACKER_HOST = 'v1.api.tracker.archiveteam.org'
@@ -426,11 +426,8 @@ class WgetArgs(object):
                 '2606:4700:4700::1111',
                 '2606:4700:4700::1001'
             ]),
-            #'--dns-servers', 'https://doughstack.archiveteam.org/dns-query',
-            #'--doh-header', 'Authorization: Bearer ' + item['sigs']['doh'],
-            '--dns-servers', 'tls://one.one.one.one',
             '--dns-request-flags', 'ad,do',
-            '--dns-edns-option', '3,26',
+            '--dns-edns-option', '3,26,15:0000',
             '--warc-dns-request-response',
             '--shuffle-dns',
             '--reject-reserved-subnets',
@@ -473,6 +470,16 @@ class WgetArgs(object):
                 'x-wget-at-tracker-signatures-items': json.dumps(item['sigs']['items']),
             }.items():
                 f.write('warc_header = {}: {}\n'.format(name, value))
+
+        if random.random() < 0.25:
+            wget_args.extend([
+                '--dns-servers', 'tls://doughstack.archiveteam.org',
+                '--dns-edns-option', '65001:' + item['sigs']['doh'].encode().hex()
+            ])
+        else:
+            wget_args.extend([
+                '--dns-servers', 'tls://one.one.one.one',
+            ])
 
         wget_args.extend([
             '--warc-zstd-dict', ItemInterpolation('%(item_dir)s/zstdict'),
