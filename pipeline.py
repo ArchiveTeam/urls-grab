@@ -69,7 +69,7 @@ WGET_AT = find_executable(
     'Wget+AT',
     HigherVersion(
         r'(GNU Wget 1\.[0-9]{2}\.[0-9]{1}-at\.[0-9]{8}\.[0-9]{2})[^0-9a-zA-Z\.-_]',
-        'GNU Wget 1.21.3-at.20261126.02'
+        'GNU Wget 1.21.3-at.20261202.02'
     ),
     [
         './wget-at',
@@ -88,7 +88,7 @@ WGET_AT_COMMAND = [WGET_AT]
 #
 # Update this each time you make a non-cosmetic change.
 # It will be added to the WARC files and reported to the tracker.
-VERSION = '20261202.02'
+VERSION = '20261203.01'
 #USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36'
 TRACKER_ID = 'urls'
 TRACKER_HOST = 'v1.api.tracker.archiveteam.org'
@@ -436,7 +436,7 @@ class WgetArgs(object):
             '-o', ItemInterpolation('%(item_dir)s/wget.log'),
             #'--no-check-certificate',
             '--ca-certificate', os.path.join(item['data_dir'].rsplit('/', 1)[0], 'ca-certificates.crt'),
-            '--impersonate', 'firefox148-h1',
+            '--impersonate', 'firefox161-h1',
             '--output-document', ItemInterpolation('%(item_dir)s/wget.tmp'),
             '--truncate-output',
             '-e', 'robots=off',
