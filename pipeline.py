@@ -88,7 +88,7 @@ WGET_AT_COMMAND = [WGET_AT]
 #
 # Update this each time you make a non-cosmetic change.
 # It will be added to the WARC files and reported to the tracker.
-VERSION = '20261203.02'
+VERSION = '20261204.01'
 #USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36'
 TRACKER_ID = 'urls'
 TRACKER_HOST = 'v1.api.tracker.archiveteam.org'
@@ -471,7 +471,14 @@ class WgetArgs(object):
             }.items():
                 f.write('warc_header = {}: {}\n'.format(name, value))
 
-        if random.random() <= 0.5:
+        prop = 'doughstack:fraction'
+        if random.random() <= float(requests.get(
+            'https://legacy-api.arpa.li/urls/props',
+            params={
+                'prop': prop
+            },
+            timeout=10
+        ).json()[prop]):
             wget_args.extend([
                 '--dns-servers', 'tls://doughstack.archiveteam.org',
                 '--dns-edns-option', '65001:' + item['sigs']['doh'].encode().hex()
