@@ -277,7 +277,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]*furcadia%.com/.*%.php
 ^https?://[^/]*gemini%.yahoo%.com/.
 ^https?://[^/]*google%-analytics%.com/collect.
-^https?://[^/]*google%.[^/]+/maps/
+^https?://[^/]*google%.[^/]+/maps
 ^https?://[^/]*google%.[^/]+/sorry/
 ^https?://[^/]*google%.[a-z%.]+/amp/s/[^/]+jobs%.info/
 ^https?://[^/]*google%.com/share%.google%?
@@ -442,6 +442,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://connect%.mail%.ru/share/?%?
 ^https?://connect%.ok%.ru/
 ^https?://consensus%.app/sitemaps/
+^https?://consent%.google%.[^/]+/
 ^https?://consents%.prismamedia%.com/[^%?]+%?authId=
 ^https?://cse%.google%.com/cse%?cx=83d95a11b393b4737&
 ^https?://ctn[^/]*library%.org/.*dbtwpub%.dll%?
@@ -514,7 +515,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://mantosdofutebol%.com%.br/.-&quot;
 ^https?://mantosdofutebol%.com%.br/.-[%?&;]title=
 ^https?://map%.hot%-map%.com/.*[%?&;]ctxi?=[a-z0-9]+
-^https?://maps%.google%.com/maps.
 ^https?://maps%.wikimedia%.org/img/osm%-intl.
 ^https?://marifa%.kaust%.edu%.sa/.-%%25252525252525
 ^https?://media%.discordapp%.net/attachments/[^?]+$
@@ -642,7 +642,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.etsy%.com/mobile%?bid=
 ^https?://www%.falk%-ross%.eu[:/].*[%?&;]stoken=[^&]
 ^https?://www%.gescimenet%.com/HFGESCIMENET211/VisuConcess/
-^https?://www%.google%.[a-z]+/maps.
 ^https?://www%.google%.[a-z]+/search.
 ^https?://www%.google%.com/bookmarks/mark/?%?
 ^https?://www%.icris%.upm%.edu%.my/action%.do%?do=.
