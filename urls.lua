@@ -7,9 +7,12 @@ local cjson_safe = require("cjson.safe")
 local minibloom = require("minibloom")
 
 local item_dir = os.getenv("item_dir")
-local item_name = os.getenv("item_name")
-local item_urls = os.getenv("item_urls")
-local custom_items = os.getenv("custom_items")
+local item_data_file = assert(io.open(item_dir .. "/item-data.json"))
+local item_data = cjson.decode(item_data_file:read("*all"))
+item_data_file:close()
+local item_name = item_data["item_name"]
+local item_urls = item_data["item_urls"]
+local custom_items = item_data["custom_items"]
 local warc_file_base = os.getenv("warc_file_base")
 
 local SPECIAL_INTEREST_FROM_MAIN = "special-interest-from-main"
@@ -61,11 +64,11 @@ local urls = {}
 for url in string.gmatch(item_name, "([^\n]+)") do
   urls[normalize_url(string.match(url, "^([^\x1f]+)"))] = true
 end
-for _, url in pairs(cjson.decode(item_urls)) do
+for _, url in pairs(item_urls) do
   urls[normalize_url(url)] = true
 end
 
-local urls_settings = cjson.decode(custom_items)
+local urls_settings = custom_items
 for k, v in pairs(urls_settings) do
   k = normalize_url(k)
   urls_settings[k] = v

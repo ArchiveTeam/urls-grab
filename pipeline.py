@@ -88,7 +88,7 @@ WGET_AT_COMMAND = [WGET_AT]
 #
 # Update this each time you make a non-cosmetic change.
 # It will be added to the WARC files and reported to the tracker.
-VERSION = '20261204.02'
+VERSION = '20261204.03'
 #USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36'
 TRACKER_ID = 'urls'
 TRACKER_HOST = 'v1.api.tracker.archiveteam.org'
@@ -498,7 +498,6 @@ class WgetArgs(object):
                 or item_name.startswith('https://')
         ])
 
-        item['item_name_newline'] = item['item_name'].replace('\0', '\n')
         item_urls = []
         skipped_items = []
         custom_items = {}
@@ -507,7 +506,7 @@ class WgetArgs(object):
 
         for item_name in item['item_name'].split('\0'):
             wget_args_more.append([])
-            wget_args_more[-1].extend(['--warc-header', 'x-wget-at-project-item-name: '+item_name])
+            wget_args_more[-1].extend(['--warc-header', 'x-wget-at-project-item-name: '+item_name.replace('\n', '\\n')])
             wget_args_more[-1].append('item-name://'+item_name)
             item_name_context = None
             if '\x1f' in item_name:
@@ -578,9 +577,13 @@ class WgetArgs(object):
                 wget_args.extend(d)
 
         item['item_urls'] = item_urls
-        item['item_urls_wget'] = json.dumps(item_urls)
         item['skipped_items'] = skipped_items
-        item['custom_items'] = json.dumps(custom_items)
+        with open(os.path.join(item['item_dir'], 'item-data.json'), 'w') as f:
+            json.dump({
+                'item_name': item['item_name'].replace('\0', '\n'),
+                'item_urls': item_urls,
+                'custom_items': custom_items,
+            }, f)
 
         assert len(item_urls) == item['item_name'].count('\0') + 1
 
@@ -626,9 +629,6 @@ pipeline = Pipeline(
         accept_on_exit_code=[0, 4, 8],
         env={
             'item_dir': ItemValue('item_dir'),
-            'item_name': ItemValue('item_name_newline'),
-            'item_urls': ItemValue('item_urls_wget'),
-            'custom_items': ItemValue('custom_items'),
             'warc_file_base': ItemValue('warc_file_base')
         }
     ),
