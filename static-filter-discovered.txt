@@ -106,6 +106,7 @@ UniqueDomainsSessionIdSharingApi
 [%?&;]go=https?://[^%?&]+[%?&;]go=https?://
 [%?&;]idComment=[0-9]+%?idComment=
 [%?&;]product_type_[0-9]+_zone_pt=.+&product_type_[0-9]+_zone_pt=
+[%?&;]replytocom=
 [%?&;]state_uuid=
 [%?&;]text=.-[&;]text=
 [%?&;]title=.-[&;]title=
