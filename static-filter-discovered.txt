@@ -411,6 +411,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://academy%.rawlplug%.com/login%?pcip=
 ^https?://access%.line%.me/.
 ^https?://accounts%.google%.com/.
+^https?://accounts%.softbook%.app/signin
 ^https?://ads%.youtube%.[^/]+/ads/
 ^https?://adssettings%.google%.[^/]+/anonymous
 ^https?://aitoloakarnaniabest%.gr/index%.php/component/k2/item/[0-9]+&
@@ -516,6 +517,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://mantosdofutebol%.com%.br/.-&quot;
 ^https?://mantosdofutebol%.com%.br/.-[%?&;]title=
 ^https?://map%.hot%-map%.com/.*[%?&;]ctxi?=[a-z0-9]+
+^https?://maps%.google%.
 ^https?://maps%.wikimedia%.org/img/osm%-intl.
 ^https?://marifa%.kaust%.edu%.sa/.-%%25252525252525
 ^https?://media%.discordapp%.net/attachments/[^?]+$
@@ -574,6 +576,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://social%-plugins%.line%.me/.
 ^https?://sors%.doc%.ok%.gov/ords/svorp/f%?p=[0-9]*:[0-9]*:[0-9]*:[0-9]*:[0-9]*:[0-9]
 ^https?://spiegel%.werk%.nl/bkaart_via_kaart
+^https?://sso%.softbook%.app
 ^https?://ssoa%.dgb%.sep%.gob%.mx/seguimiento/assets/js/[^?]+%?vJS=
 ^https?://staging%.emediava%.org/.*%%23filter%d+$
 ^https?://standardmedia%.co%.ke/[^%?]+&text=

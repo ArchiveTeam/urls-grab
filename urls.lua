@@ -364,6 +364,13 @@ local filter_pattern_sets = {
       "^https?://[^/]+/html/[0-9]+/[0-9]+%.html$"
     },
     ["newslist"]="^https?://[^/]+/newslist/[0-9]+/$"
+  },{
+    ["numeric-html"]="^https?://[^/]+/[a-z]+/[0-9]+%.html$",
+    ["about"]="^https?://[^/]+/about%.html$",
+    ["software-spam"]={
+      "^https?://[^/]+%-whatsapp%.com[%.:/]",
+      "^https?://[^/]+%-google%.com%.cn/"
+    }
   }},
   ["^http://[^/]+%.[^%./]+%.[a-z]+/"]={{
     ["numbers"]="^http://[0-9][0-9][0-9][0-9][0-9][0-9]%.[^%.]+%.[^%./]+/",
