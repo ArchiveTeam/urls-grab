@@ -505,6 +505,10 @@ local filter_pattern_sets = {
     ["product-detail"]="^https?://[^/]+/shop/category/product/detail/[0-9]+$",
     ["collection-item"]="^https?://[^/]+/store/browse/collection/item/view/[0-9]+$",
     ["numeric-search"]="^https?://[^/]+/%?s=[0-9]+$"
+  },{
+    ["jquerys"]="/dbs/jquerys%.js%?v=",
+    ["tracking"]="/dbs/tj%.js%?v=",
+    ["pages"]="^https?://[^/]+/[a-z]+/[0-9a-f]+%.html$"
   }},
   ["^https?://[^/]+/[a-z]+/[a-z0-9%.]+$"]={{
     ["games"]="^https?://[^/]+/games/[a-z0-9%.]+$",
@@ -2163,14 +2167,22 @@ wget.callbacks.get_urls = function(file, url, is_css, iri)
           end
         end
       end
+      local sitemaps = {}
       for sitemap in string.gmatch(html, "<sitemap>(.-)</sitemap>") do
         local newurl = string.match(sitemap, "<loc>%s*([^%s<]+)%s*</loc>")
-        newurl = html_entities.decode(newurl)
         if newurl then
+          newurl = html_entities.decode(newurl)
           -- should already be absolute
           newurl = urlparse.absolute(url, newurl)
-          queue_monthly_url(newurl)
+          if newurl == url or newurl == current_file_url then
+            print("Skipping self-referencing sitemap.")
+            return nil
+          end
+          table.insert(sitemaps, newurl)
         end
+      end
+      for _, newurl in ipairs(sitemaps) do
+        queue_monthly_url(newurl)
       end
     end
   end

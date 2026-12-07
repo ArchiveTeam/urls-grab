@@ -24,7 +24,9 @@
 /%[[a-zA-Z0-9]+%]/%[[a-zA-Z0-9]+%]/
 /.._latin/.._latin/.._latin/
 //////////////////////
+/AUTH_SSO
 /CSM%.php%?requestID=
+/Cosi/SignOn
 /DNTCaptchaImage/Show%?
 /Dialog%?_=
 /Dispp?layCaptcha%?
@@ -105,6 +107,7 @@ UniqueDomainsSessionIdSharingApi
 [%?&;]force_sid=
 [%?&;]go=https?://[^%?&]+[%?&;]go=https?://
 [%?&;]idComment=[0-9]+%?idComment=
+[%?&;]lastSsoCheck=
 [%?&;]product_type_[0-9]+_zone_pt=.+&product_type_[0-9]+_zone_pt=
 [%?&;]replytocom=
 [%?&;]state_uuid=
@@ -352,7 +355,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+%.doubleclick%.net/.
 ^https?://[^/]+%.edarnuid%.imrworldwide%.com/
 ^https?://[^/]+%.es/conecta;
-^https?://[^/]+%.ibuybarbecues%.com/wishlist/index/add/
 ^https?://[^/]+%.icm%.edu%.pl/.*search/article%.action
 ^https?://[^/]+%.ipshu%.com/
 ^https?://[^/]+%.jtbpbnj%.cn/
@@ -371,6 +373,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+/%?/.+%.[a-z][a-z][a-z]$
 ^https?://[^/]+/%?domain=.+&fp=
 ^https?://[^/]+/%?fp=
+^https?://[^/]+/%?logout=
 ^https?://[^/]+/%?paytype=
 ^https?://[^/]+/&quot;
 ^https?://[^/]+/Identity/Login%?
@@ -393,11 +396,15 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+/idc_[0-9]+_index%.php
 ^https?://[^/]+/index%.php%?[0-9a-f]+=[0-9a-f]+$
 ^https?://[^/]+/inventoryphotos/[0-9]+/[a-z0-9]+/ip/[^%.]+%.jpg%?bg%-color=[^&]+&width=
+^https?://[^/]+/login/oauth2/code/
 ^https?://[^/]+/login/sso/
+^https?://[^/]+/oauth2/authorization/
 ^https?://[^/]+/optiext/optiextension%.dll%?ID=
 ^https?://[^/]+/read/[0-9]+/[0-9]+%.html$
+^https?://[^/]+/session%-refresh
 ^https?://[^/]+/uas/log
 ^https?://[^/]+/video%.php%?[a-z0-9%-]-%-[0-9][0-9][0-9][0-9]$
+^https?://[^/]+/wishlist/index/add/
 ^https?://[^/]+google%.[a-z%.]+/amp/s/.*expertini
 ^https?://[^/]+vokbets%.com/[a-z]*2024[01][0-9][0-3][0-9][^%.]+%.[a-z]+$
 ^https?://[^/]-%.?onlinef[ou][os][ts]ballmanager%.[^%./]+/.-%?tmpId=
@@ -457,8 +464,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://eb2%.3lift%.com/xuid.
 ^https?://edn%-sap%.daihatsu%.astra%.co%.id/index%.php%?t=.
 ^https?://edv%-sps%.de/.*[%?&;]ITServ=
-^https?://eref%.thieme%.de/.-oauth2/
-^https?://eref%.thieme%.de/session%-refresh
 ^https?://etsy%.app%.link/[0-9a-zA-Z]+%?bid=
 ^https?://extranet%.oga%-as%.fr/doc/_affiche_doc%.php
 ^https?://extranet%.ogaloirevelay%.fr/doc/_affiche_doc%.php%?a=
@@ -483,7 +488,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://hotels%.ticino2025%.com/web/home/
 ^https?://hr%.pcl%.ac%.cn/wt/config/logo!img%?
 ^https?://iastarget%.com/loksabha%-videos/
-^https?://ibuybarbecues%.com/wishlist/index/add/
 ^https?://icon[eo]?s8%.[^/]+/.*%-%-fran%%C3%%A7ais%-%-fran%%C3%%A7ais%-%-
 ^https?://id%.atlassian%.com/login%?
 ^https?://id%.google%.com/.
@@ -570,6 +574,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://share%.flipboard%.com/.
 ^https?://shop%.flixbus%.[a-z%-%.]+/user/agency%-login%?
 ^https?://shop%.mu%-mo%.net/avx/sv/list1%?.-&amp;amp;
+^https?://signon%.thomsonreuters%.com
 ^https?://sipd%-ri%.kemendagri%.go%.id/rpjpd/
 ^https?://sjuit%.ac%.tz/home%.php/
 ^https?://smetrics%.elsevier%.com/.
@@ -593,7 +598,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://trattoriaallelanghe%.com/[a-zA-Z0-9]
 ^https?://tumblr%.com/like/
 ^https?://tumblr%.com/reblog/
-^https?://twitter%.com/%?logout=
 ^https?://twitter%.com/home/?%?status=
 ^https?://twitter%.com/intent/tweet[/%?]
 ^https?://twitter%.com/share%?
@@ -670,7 +674,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.viralcovert%.com/%?arsae=
 ^https?://www%.yanginguvenlik%.tr/ads/click%?ads=
 ^https?://www%.yanginguvenlik%.tr/frontend/tema3/assets/[^%?]+%?v=MC4[0-9a-zA-Z%+/=%%]+$
-^https?://x%.com/%?logout=
 ^https?://x%.com/compose/
 ^https?://x%.com/home%?status=
 ^https?://x%.com/intent/[a-z]+[/%?]
