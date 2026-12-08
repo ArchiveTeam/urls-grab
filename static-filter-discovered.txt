@@ -20,7 +20,7 @@
 /%${[^}]+}/
 /%%7B%%7B
 /%([a-zA-Z0-9]+%)/Default%.aspx
-/%+[a-zA-Z_%$][0-9a-zA-Z_%$%.]*%b()[^/%?%+]*%+
+/'?%+[a-zA-Z_%$][0-9a-zA-Z_%$%.]*%b()[^/%?%+]*%+
 /%[[a-zA-Z0-9]+%]/%[[a-zA-Z0-9]+%]/
 /.._latin/.._latin/.._latin/
 //////////////////////
@@ -362,6 +362,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+%.pl/.+:image/.+:image/
 ^https?://[^/]+%.plonter%.co%.il/.*[%?&;]cart=
 ^https?://[^/]+%.proxy%.guilin%.gov%.cn/
+^https?://[^/]+%.queue%-it%.net/
 ^https?://[^/]+%.saljuu4dd%.[cn][oe][mt]/
 ^https?://[^/]+%.skinlookingyounger%.com/
 ^https?://[^/]+%.translate%.goog/
@@ -400,6 +401,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+/login/sso/
 ^https?://[^/]+/oauth2/authorization/
 ^https?://[^/]+/optiext/optiextension%.dll%?ID=
+^https?://[^/]+/queueit/?%?
 ^https?://[^/]+/read/[0-9]+/[0-9]+%.html$
 ^https?://[^/]+/session%-refresh
 ^https?://[^/]+/uas/log
@@ -540,6 +542,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://nbahaircuts%.com/[0-9]+/[0-9]+/
 ^https?://news%-[0-9a-z]+%.[^/%.]+%.pp%.ua/
 ^https?://nnakademia%.pl/login
+^https?://note%.com/cd/sessions
 ^https?://nv%-news%.com/index%.php%?.-[&;]nums=[0-9]+[ %%+][^&;]-%-
 ^https?://oc%.brcclx%.com/t%?
 ^https?://occupyoakland%.org/calendar/action~
