@@ -509,6 +509,17 @@ local filter_pattern_sets = {
     ["jquerys"]="/dbs/jquerys%.js%?v=",
     ["tracking"]="/dbs/tj%.js%?v=",
     ["pages"]="^https?://[^/]+/[a-z]+/[0-9a-f]+%.html$"
+  },{
+    ["heylink"]="^https?://cdn%-f%.heylink%.me/static/dist/js/",
+    ["amptech"]="^https?://amptech%.site/",
+    ["banner"]="^https?://[^/]+/media/banner%.webp"
+  },{
+    ["favicon"]="^https?://[^/]+/static/[a-z]+/favicon%.svg$",
+    ["book"]={
+      "^https?://[^/]+/shu/[0-9]+/index%.html$",
+      "^https?://[^/]+/dir/[0-9]+/$"
+    },
+    ["cover"]="^https?://x?simg%.[^/]+/vod/"
   }},
   ["^https?://[^/]+/[a-z]+/[a-z0-9%.]+$"]={{
     ["games"]="^https?://[^/]+/games/[a-z0-9%.]+$",
@@ -2154,7 +2165,7 @@ wget.callbacks.get_urls = function(file, url, is_css, iri)
       end
       os.remove(temp_file)
     end
-    if is_sitemap then
+    if is_sitemap and status_code == 200 then
       html = read_file(file)
       for prefix, xmlns_url in string.gmatch(html, 'xmlns:([a-z]+)="([^"]+)"') do
         if string.match(xmlns_url, "sitemap%-news")

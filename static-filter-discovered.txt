@@ -20,7 +20,7 @@
 /%${[^}]+}/
 /%%7B%%7B
 /%([a-zA-Z0-9]+%)/Default%.aspx
-/'?%+[a-zA-Z_%$][0-9a-zA-Z_%$%.]*%b()[^/%?%+]*%+
+/'?%+[a-zA-Z_%$][0-9a-zA-Z_%$%.]*%(
 /%[[a-zA-Z0-9]+%]/%[[a-zA-Z0-9]+%]/
 /.._latin/.._latin/.._latin/
 //////////////////////
@@ -59,6 +59,7 @@
 /captcha%?v=
 /captcha/%?code=
 /captcha_code_file%.php
+/cart/add[/%-]
 /conecta;p_p_auth=
 /contact/confirm/%?g=
 /cookies/accept%?
@@ -334,8 +335,10 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]*todesanzeigenportal%.ch/index%.php%?.
 ^https?://[^/]*tsukuba%.ed%.jp/~ict/%?
 ^https?://[^/]*tuinhier%.be/nl/file%?fle=
+^https?://[^/]*tumblr%.com/login
 ^https?://[^/]*tumblr%.com/privacy/consent/.
 ^https?://[^/]*tumblr%.com/share.
+^https?://[^/]*tumblr%.com/widgets/share/
 ^https?://[^/]*ucitelske%-listy%.cz/.
 ^https?://[^/]*villamc%.cl/[^/]+/[^/]+/[^/]+/
 ^https?://[^/]*webreservation%.dyndns%.biz/reservation/PAGE_.
@@ -392,7 +395,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+/bangkokviews/?[a-z]+%.php%?
 ^https?://[^/]+/bangkokviews[a-z%._%-]*%.aspx?%?
 ^https?://[^/]+/checkout/[0-9]+/
-^https?://[^/]+/checkout/cart/add/
 ^https?://[^/]+/checkouts/cn/
 ^https?://[^/]+/idc_[0-9]+_index%.php
 ^https?://[^/]+/index%.php%?[0-9a-f]+=[0-9a-f]+$
@@ -541,6 +543,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://natelinha%.uol%.com%.br/[^%?]+%.php[,&]
 ^https?://nbahaircuts%.com/[0-9]+/[0-9]+/
 ^https?://news%-[0-9a-z]+%.[^/%.]+%.pp%.ua/
+^https?://news%.ycombinator%.com/vote%?
 ^https?://nnakademia%.pl/login
 ^https?://note%.com/cd/sessions
 ^https?://nv%-news%.com/index%.php%?.-[&;]nums=[0-9]+[ %%+][^&;]-%-
@@ -655,6 +658,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.gescimenet%.com/HFGESCIMENET211/VisuConcess/
 ^https?://www%.google%.[a-z]+/search.
 ^https?://www%.google%.com/bookmarks/mark/?%?
+^https?://www%.google%.[^/]+/sgsync
 ^https?://www%.icris%.upm%.edu%.my/action%.do%?do=.
 ^https?://www%.imbabura%.gob%.ec/[^%?]*%%20%%7[Cc]
 ^https?://www%.jobnet%.com%.mm/job/[0-9]+/sl
@@ -681,7 +685,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://x%.com/home%?status=
 ^https?://x%.com/intent/[a-z]+[/%?]
 ^https?://x%.com/share%?
-^https?://xsimg%.[^/]+/vod/
+^https?://x?simg%.[^/]+/vod/
 ^https?://zakladki%.yandex%.ru/userarea/links/addfromfav%.asp/?
 _e998d88
 arrFilter.+arrFilter
