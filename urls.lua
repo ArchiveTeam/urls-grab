@@ -514,11 +514,11 @@ local filter_pattern_sets = {
     ["amptech"]="^https?://amptech%.site/",
     ["banner"]="^https?://[^/]+/media/banner%.webp"
   },{
-    ["favicon"]="^https?://[^/]+/static/[a-z]+/favicon%.svg$",
+    ["favicon"]="^https?://[^/]+/static/[a-z0-9]+/favicon%.svg$",
     ["book"]={
       "^https?://[^/]+/shu/[0-9]+/index%.html$",
-      "^https?://[^/]+/dir/[0-9]+/$",
-      "^https?://[^/]+/txt/[0-9]+%.html$"
+      "^https?://[^/]+/[a-z]+/[0-9]+/$",
+      "^https?://[^/]+/[a-z]+/[0-9]+%.html?$"
     },
     ["cover"]="^https?://x?s?img%.[^/]+/vod/"
   }},
