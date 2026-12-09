@@ -556,6 +556,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://os%.platformstud%.io/chat/[0-9a-f]+$
 ^https?://outlook%.[^/]+/owa/?%?path=[^&]+action[^&]+compose
 ^https?://participant%.empower%-retirement%.com/.*no_?[oO]p%.?d?o?%?param=[0-9%.]+
+^https?://pix%-cdn77%.t8cdn%.com/
 ^https?://plus%.google%.com/share%?
 ^https?://portal%.webdepozit%.sk/webapp%-portal/eborn%-file;jsessionid=[^/;%?#]+%?id=[0-9]+$
 ^https?://portmillennium%.pl/[^%?]*%?d=[0-9]

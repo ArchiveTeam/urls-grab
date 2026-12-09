@@ -517,9 +517,10 @@ local filter_pattern_sets = {
     ["favicon"]="^https?://[^/]+/static/[a-z]+/favicon%.svg$",
     ["book"]={
       "^https?://[^/]+/shu/[0-9]+/index%.html$",
-      "^https?://[^/]+/dir/[0-9]+/$"
+      "^https?://[^/]+/dir/[0-9]+/$",
+      "^https?://[^/]+/txt/[0-9]+%.html$"
     },
-    ["cover"]="^https?://x?simg%.[^/]+/vod/"
+    ["cover"]="^https?://x?s?img%.[^/]+/vod/"
   }},
   ["^https?://[^/]+/[a-z]+/[a-z0-9%.]+$"]={{
     ["games"]="^https?://[^/]+/games/[a-z0-9%.]+$",
