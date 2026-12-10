@@ -1386,6 +1386,14 @@ queue_services = function(url, parenturl)
   end
 end
 
+local function execute(command)
+  local returned = os.execute("pledge -V -F -1 -p 'stdio rpath cpath' " .. command)
+  if returned == 19 or returned == 19 * 256 then
+    error("Running pledge failed.")
+  end
+  return returned
+end
+
 wget.callbacks.download_child_p = function(urlpos, parent, depth, start_url_parsed, iri, verdict, reason)
   local url = urlpos["url"]["url"]
   local parenturl = parent["url"]
@@ -2040,7 +2048,7 @@ wget.callbacks.get_urls = function(file, url, is_css, iri)
         check_file:close()
         os.remove(temp_file)
       end
-      os.execute("pdftohtml -nodrm -hidden -i -s -q " .. filepath)
+      execute("pdftohtml -nodrm -hidden -i -s -q " .. filepath)
       check_file = io.open(temp_file)
       if check_file then
         check_file:close()
@@ -2062,7 +2070,7 @@ wget.callbacks.get_urls = function(file, url, is_css, iri)
         io.stdout:write("Could not process PDF, attempting to repair.\n")
         io.stdout:flush()
         local repaired_file = file .. ".repaired"
-        local returned = os.execute("ghostscript -o " .. repaired_file .. " -dQUIET -sDEVICE=pdfwrite -dPDFSETTINGS=/default " .. file .. " >/dev/null 2>&1")
+        local returned = execute("ghostscript -o " .. repaired_file .. " -dQUIET -sDEVICE=pdfwrite -dPDFSETTINGS=/default " .. file .. " >/dev/null 2>&1")
         if returned == 0 then
           io.stdout:write("Repaired PDF.\n")
           io.stdout:flush()
