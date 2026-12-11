@@ -250,7 +250,6 @@ local filter_pattern_sets = {
       "^https?://[^/]+%.[a-z%-]+/template/news_?[a-z]*/m[0-9]/static/",
       "^https?://[^/]+%.[a-z%-]+/template/[^/]+/boke[0-9]+/",
       "^https?://[^/]+%.[a-z%-]+/template/company/hbshgzx/",
-      "^https?://[^/]+%.[a-z%-]+/template/company/hbshgzx/",
       "^https?://[^/]+%.[a-z%-]+/template/xiaz[ia][ai]",
       "^https?://[^/]+%.[a-z%-]+/template/zzcen",
       "^https?://[^/]+%.[a-z%-]+/template/zouwen",

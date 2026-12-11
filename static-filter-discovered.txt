@@ -6,17 +6,14 @@
 %.php%?c=theme&
 %.tv53%.ru
 %.xcss/DATB/.+%.capp[a-z]+p[0-9]+$
-%?.*=[^&]*[.:]aayyy%.com$
-%?.*=[^&]*[.:]aayyy%.com[/&%%+]
+%?.*=[^&]*[.:]aayyy%.com
 %?cur=[^&]+&from=[^&]+$
 %?firstId=[0-9a-f]+&redirectUri=
 %?wordfence_sync[aA]ttack[dD]ata=
 %[%[pix:
 ' %+
-' *%+ *[a-zA-Z0-9_%.]+ *%+ *'$
-' *%+ *[a-zA-Z0-9_%.]+ *%+ *'%?=[0-9]+$
+' *%+ *[a-zA-Z0-9_%.%$%[%]]+ *%+ *'
 '%%20%+%%20
-'%+si%+'
 /%${[^}]+}/
 /%%7B%%7B
 /%([a-zA-Z0-9]+%)/Default%.aspx
@@ -38,12 +35,10 @@
 /UnifyLogin%.do%?
 /[cC]aptcha%.aspx%?
 /[cC]onfirm%.ashx%?
-/[gG]enerate[cC]aptcha%.aspx%?
-/[gG]enerate[cC]aptcha[sS]earch%.aspx%?
+/[gG]enerate[cC]aptcha[a-zA-Z]*%.aspx%?
 /[iI][eE][lL]ogon%.aspx%?
 /[iI]nvalid[pP]rocess%.aspx%?
-/[kK]eep[aA]live%.aspx%?
-/[kK]eep[sS]ession[aA]live%.aspx%?
+/[kK]eep[a-zA-Z]*[aA]live%.aspx%?
 /[rR]efresh%.aspx%?
 /[sS]cript[cC]hecker%.aspx%?
 /[sS]ession[rR]efresh%.aspx%?
@@ -56,8 +51,7 @@
 /aplicacion%.php[^%?&]*[%?&;]ah=
 /appSettingAction![^%?&]+[%?&;]ck=
 /authorize_client_id:
-/captcha%?v=
-/captcha/%?code=
+/captcha/?%?
 /captcha_code_file%.php
 /cart/add[/%-]
 /conecta;p_p_auth=
@@ -111,6 +105,7 @@ UniqueDomainsSessionIdSharingApi
 [%?&;]lastSsoCheck=
 [%?&;]product_type_[0-9]+_zone_pt=.+&product_type_[0-9]+_zone_pt=
 [%?&;]replytocom=
+[%?&;]source=gbs_word_cloud_r
 [%?&;]state_uuid=
 [%?&;]text=.-[&;]text=
 [%?&;]title=.-[&;]title=
@@ -127,11 +122,11 @@ UniqueDomainsSessionIdSharingApi
 ^http://[a-z][a-z][0-9][0-9][0-9][0-9][0-9][0-9][0-9]%.[^/%.]+%.[a-z][a-z][a-z][a-z]?/
 ^http://arhiva%.vetarhiv%.vef%.unizg%.hr/.+%.pdf%?ci=
 ^http://forum%.free%-gate%.org/do/.
+^https?://[0-9]+%.[0-9]+%.[0-9]+%.[0-9]+/do/
 ^http://go%.nbm%.org/site/Survey;.
 ^http://msongbad%.com/.*%.html$
-^http://villamc%.cl/fonts/
+^http://w?w?w?%.?villamc%.cl/fonts/
 ^http://www%.hobcom%.com/a/news%.php
-^http://www%.villamc%.cl/fonts/
 ^http://ywding%.com/
 ^https://[^%.]+%.ae%-388%.cyou/
 ^https://[^%.]+%.carlospizza%.net/
@@ -168,7 +163,6 @@ UniqueDomainsSessionIdSharingApi
 ^https://v2%.vr%-m%.net%.?/
 ^https://wkz%.landkreis%-neunkirchen%.de:8443/tnv/
 ^https://www%.il%-trust%-in%-italia%.it/[^%?&]*[%?&;]docx=
-^https://www%.irates%.am/
 ^https?://.*[/%?]m[ia][nx][0-9][0-9][0-9][0-9][0-9][0-9]%.html$
 ^https?://.+[%?&;]auth_sess=
 ^https?://.-/obrare?q?%.cgi%?encreply=
@@ -198,10 +192,8 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^%./]+%.wiki[a-z]+%.org/wiki/[^:]+:[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+$
 ^https?://[^%./]+%.wiktionary%.org/wiki/[^:]+:[0-9]+%.[0-9]+%.[0-9]+%.[0-9]+$
 ^https?://[^%./]+%.wiktionary%.org/wiki/[^:]+:[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+%%3A[0-9a-f]+$
-^https?://[^%./]+%.zazzle%.[a-z]+%.[a-z]+/.
-^https?://[^%./]+%.zazzle%.[a-z]+/.
-^https?://[^%./]+%.zcache%.[a-z]+%.[a-z]+/.
-^https?://[^%./]+%.zcache%.[a-z]+/.
+^https?://[^%./]+%.zazzle%.[a-z]+%.?[a-z]*/.
+^https?://[^%./]+%.zcache%.[a-z]+%.?[a-z]*/.
 ^https?://[^%.]+%.economicmanblog%.com
 ^https?://[^%.]+%.keluozifs%.com
 ^https?://[^%.]+%.matuntu%.org/
@@ -271,10 +263,8 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]*expertini%.com/.
 ^https?://[^/]*facebook%.com/dialog/[a-z]+%?
 ^https?://[^/]*facebook%.com/flx/warn/.
-^https?://[^/]*facebook%.com/login%.php%?
-^https?://[^/]*facebook%.com/login/?%?
-^https?://[^/]*facebook%.com/plugins/like[a-z]*%.php%?
-^https?://[^/]*facebook%.com/plugins/post%.php%?
+^https?://[^/]*facebook%.com/login
+^https?://[^/]*facebook%.com/plugins/
 ^https?://[^/]*facebook%.com/sharer?[%.%?/]
 ^https?://[^/]*falk%-ross%.eu/.
 ^https?://[^/]*fb%.watch/login/
@@ -299,9 +289,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]*kk[^/]*121[^/]*%.sbs/
 ^https?://[^/]*kotlinews%.com
 ^https?://[^/]*linkedin%.com/cws/share%?
-^https?://[^/]*linkedin%.com/share%?
-^https?://[^/]*linkedin%.com/share[aA]rticle%?
-^https?://[^/]*linkedin%.com/sharing/.
+^https?://[^/]*linkedin%.com/shar
 ^https?://[^/]*madisonpike%.com/%?domain=
 ^https?://[^/]*mastermag33%.ru/%?pageid=
 ^https?://[^/]*mlgame%.[a-z%-%.]+/[^%?]-%?ref=PARTNER_
@@ -368,6 +356,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://[^/]+%.queue%-it%.net/
 ^https?://[^/]+%.saljuu4dd%.[cn][oe][mt]/
 ^https?://[^/]+%.skinlookingyounger%.com/
+^https?://[^/]+%.strip2%.co/.-[%?&;][Ll]ink_id=
 ^https?://[^/]+%.translate%.goog/
 ^https?://[^/]+%.usersporn%.com/.-[%?&;][Ll]ink_id=
 ^https?://[^/]+%.vn/.*%?[0-9a-zA-Z]+=[0-9a-zA-Z]/[0-9a-zA-Z%-]+%....$
@@ -473,8 +462,6 @@ UniqueDomainsSessionIdSharingApi
 ^https?://extranet%.ogaloirevelay%.fr/doc/_affiche_doc%.php%?a=
 ^https?://f%-mirai%-nyusyo%.jp/jidoclub/.
 ^https?://facebook%.com/cookie/
-^https?://facebook%.com/login%.php
-^https?://facebook%.com/plugins/
 ^https?://farahpahlavi%.org/wp%-content/[^%?]+%?ver=
 ^https?://finance%.yahoo%.com/[^%?]+%%7[Cc]l:
 ^https?://fishmealuae%.com/[a-zA-Z0-9]
@@ -543,6 +530,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://natelinha%.uol%.com%.br/[^%?]+%.php[,&]
 ^https?://nbahaircuts%.com/[0-9]+/[0-9]+/
 ^https?://news%-[0-9a-z]+%.[^/%.]+%.pp%.ua/
+^https?://news%.ycombinator%.com/fave%?
 ^https?://news%.ycombinator%.com/vote%?
 ^https?://nnakademia%.pl/login
 ^https?://note%.com/cd/sessions
@@ -591,7 +579,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://sso%.softbook%.app
 ^https?://ssoa%.dgb%.sep%.gob%.mx/seguimiento/assets/js/[^?]+%?vJS=
 ^https?://staging%.emediava%.org/.*%%23filter%d+$
-^https?://standardmedia%.co%.ke/[^%?]+&text=
+^https?://w?w?w?%.?standardmedia%.co%.ke/[^%?]+&text=
 ^https?://superwszywka%.pl/faq
 ^https?://support%.operationkindness%.org/site/[^%?]+%?[ij]=[0-9a-zA-Z%-_]+$
 ^https?://t%.me/share/.
@@ -603,10 +591,10 @@ UniqueDomainsSessionIdSharingApi
 ^https?://thptnguyenduc%.edu%.vn/images/%?demo=
 ^https?://timesmajira%.co%.tz/.-[%?&;]text=
 ^https?://trattoriaallelanghe%.com/[a-zA-Z0-9]
-^https?://tumblr%.com/like/
-^https?://tumblr%.com/reblog/
+^https?://w?w?w?%.?tumblr%.com/like/
+^https?://w?w?w?%.?tumblr%.com/reblog/
 ^https?://twitter%.com/home/?%?status=
-^https?://twitter%.com/intent/tweet[/%?]
+^https?://w?w?w?%.?twitter%.com/intent/tweet[/%?]
 ^https?://twitter%.com/share%?
 ^https?://ub%.hsu%-hh%.de/DB=1/
 ^https?://univis%.univie%.ac%.at/ausschreibungstellensuche/
@@ -636,8 +624,7 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.alcaldiadevalencia%.gob%.ve/[^%?]+%.html%%
 ^https?://www%.alter%-flugplatz%-karlsruhe%.de/printpdf/%d+%?.*&amp
 ^https?://www%.alter%-flugplatz%-karlsruhe%.de/printpdf/%d+%?.*&ord=[^&]*%%5B[^&]*%%5B
-^https?://www%.amazon%.[a-z]+%.[a-z]+/
-^https?://www%.amazon%.[a-z]+/
+^https?://www%.amazon%.[a-z]+%.?[a-z]*/
 ^https?://www%.anyplication%.com/[^%?]+%?ssid=
 ^https?://www%.audible%.[a-z]+%.?[a-z]*/.+pf_rd_p
 ^https?://www%.bankrate%.com/finance/credit%-cards/pdp/[^/%?]+/%?aid=[^&]+&tid=
@@ -672,13 +659,9 @@ UniqueDomainsSessionIdSharingApi
 ^https?://www%.paris%.cl/.-[%-%+]jar
 ^https?://www%.proquest%.com/.+_csrf=
 ^https?://www%.rcbconline%-corporate%.com/fo/login%?x=
-^https?://www%.standardmedia%.co%.ke/[^%?]+&text=
 ^https?://www%.teacherspayteachers%.com/browse/
 ^https?://www%.tecnm%.mx/dir_escolares/
 ^https?://www%.threads%.[cn][oe][mt]/intent/post%?
-^https?://www%.tumblr%.com/like/
-^https?://www%.tumblr%.com/reblog/
-^https?://www%.twitter%.com/intent/tweet[/%?]
 ^https?://www%.viralcovert%.com/%?arsae=
 ^https?://www%.yanginguvenlik%.tr/ads/click%?ads=
 ^https?://www%.yanginguvenlik%.tr/frontend/tema3/assets/[^%?]+%?v=MC4[0-9a-zA-Z%+/=%%]+$
